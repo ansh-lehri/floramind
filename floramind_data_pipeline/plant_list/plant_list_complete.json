@@ -1,0 +1,1586 @@
+[
+  {
+    "scientific_name": "Monstera deliciosa",
+    "common_name": "Swiss Cheese Plant",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_001",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Epipremnum aureum",
+    "common_name": "Golden Pothos",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_002",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Sansevieria trifasciata",
+    "common_name": "Snake Plant",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_003",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Ficus lyrata",
+    "common_name": "Fiddle Leaf Fig",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_004",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Spathiphyllum wallisii",
+    "common_name": "Peace Lily",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_005",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Zamioculcas zamiifolia",
+    "common_name": "ZZ Plant",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_006",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Chlorophytum comosum",
+    "common_name": "Spider Plant",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_007",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Dracaena marginata",
+    "common_name": "Dragon Tree",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_008",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Philodendron hederaceum",
+    "common_name": "Heartleaf Philodendron",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_009",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Ficus elastica",
+    "common_name": "Rubber Plant",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_010",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Alocasia zebrina",
+    "common_name": "Zebra Alocasia",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_011",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Calathea orbifolia",
+    "common_name": "Orbifolia Prayer Plant",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_012",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Maranta leuconeura",
+    "common_name": "Prayer Plant",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_013",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Pilea peperomioides",
+    "common_name": "Chinese Money Plant",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_014",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Tradescantia zebrina",
+    "common_name": "Wandering Jew",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_015",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Asplenium nidus",
+    "common_name": "Bird's Nest Fern",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_016",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Nephrolepis exaltata",
+    "common_name": "Boston Fern",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_017",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Adiantum raddianum",
+    "common_name": "Maidenhair Fern",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_018",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Dracaena fragrans",
+    "common_name": "Corn Plant",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_019",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Schefflera arboricola",
+    "common_name": "Dwarf Umbrella Tree",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_020",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Dieffenbachia seguine",
+    "common_name": "Dumb Cane",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_021",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Aglaonema commutatum",
+    "common_name": "Chinese Evergreen",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_022",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Syngonium podophyllum",
+    "common_name": "Arrowhead Plant",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_023",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Hoya carnosa",
+    "common_name": "Wax Plant",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_024",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Peperomia obtusifolia",
+    "common_name": "Baby Rubber Plant",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_025",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Anthurium andraeanum",
+    "common_name": "Flamingo Flower",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_026",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Begonia maculata",
+    "common_name": "Polka Dot Begonia",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_027",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Ctenanthe burle-marxii",
+    "common_name": "Fishbone Prayer Plant",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_028",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Philodendron bipinnatifidum",
+    "common_name": "Tree Philodendron",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_029",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Monstera adansonii",
+    "common_name": "Swiss Cheese Vine",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_030",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Scindapsus pictus",
+    "common_name": "Satin Pothos",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_031",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Dracaena sanderiana",
+    "common_name": "Lucky Bamboo",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_032",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Codiaeum variegatum",
+    "common_name": "Croton",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_033",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Chamaedorea elegans",
+    "common_name": "Parlor Palm",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_034",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Dypsis lutescens",
+    "common_name": "Areca Palm",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_035",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Howea forsteriana",
+    "common_name": "Kentia Palm",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_036",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Rhapis excelsa",
+    "common_name": "Lady Palm",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_037",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Asparagus setaceus",
+    "common_name": "Asparagus Fern",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_038",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Crassula ovata",
+    "common_name": "Jade Plant",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_039",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Aloe vera",
+    "common_name": "Aloe Vera",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_040",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Echeveria elegans",
+    "common_name": "Mexican Snowball",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_041",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Haworthia fasciata",
+    "common_name": "Zebra Haworthia",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_042",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Sedum morganianum",
+    "common_name": "Burro's Tail",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_043",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Sempervivum tectorum",
+    "common_name": "Hens and Chicks",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_044",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Kalanchoe blossfeldiana",
+    "common_name": "Flaming Katy",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_045",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Senecio rowleyanus",
+    "common_name": "String of Pearls",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_046",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Lithops salicola",
+    "common_name": "Living Stones",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_047",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Euphorbia tirucalli",
+    "common_name": "Pencil Cactus",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_048",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Pachyphytum oviferum",
+    "common_name": "Moonstones",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_049",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Aeonium arboreum",
+    "common_name": "Tree Aeonium",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_050",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Opuntia microdasys",
+    "common_name": "Bunny Ear Cactus",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_051",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Cereus peruvianus",
+    "common_name": "Peruvian Apple Cactus",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_052",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Mammillaria elongata",
+    "common_name": "Ladyfinger Cactus",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_053",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Gymnocalycium mihanovichii",
+    "common_name": "Moon Cactus",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_054",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Schlumbergera truncata",
+    "common_name": "Christmas Cactus",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_055",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Portulacaria afra",
+    "common_name": "Elephant Bush",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_056",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Senecio herreianus",
+    "common_name": "String of Watermelons",
+    "category": "succulent",
+    "region": "global",
+    "plant_id": "plant_057",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Pelargonium zonale",
+    "common_name": "Zonal Geranium",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_058",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Petunia × atkinsiana",
+    "common_name": "Petunia",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_059",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Calibrachoa parviflora",
+    "common_name": "Million Bells",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_060",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Lobelia erinus",
+    "common_name": "Trailing Lobelia",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_061",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Impatiens walleriana",
+    "common_name": "Busy Lizzie",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_062",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Begonia × semperflorens",
+    "common_name": "Wax Begonia",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_063",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Fuchsia hybrida",
+    "common_name": "Fuchsia",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_064",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Lavandula angustifolia",
+    "common_name": "English Lavender",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_065",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Rosmarinus officinalis",
+    "common_name": "Rosemary",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_066",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Ocimum basilicum",
+    "common_name": "Sweet Basil",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_067",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Mentha spicata",
+    "common_name": "Spearmint",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_068",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Thymus vulgaris",
+    "common_name": "Common Thyme",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_069",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Viola × wittrockiana",
+    "common_name": "Pansy",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_070",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Tagetes patula",
+    "common_name": "French Marigold",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_071",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Verbena × hybrida",
+    "common_name": "Verbena",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_072",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Osteospermum ecklonis",
+    "common_name": "African Daisy",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_073",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Hedera helix",
+    "common_name": "English Ivy",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_074",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Plectranthus scutellarioides",
+    "common_name": "Coleus",
+    "category": "balcony",
+    "region": "global",
+    "plant_id": "plant_075",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Strelitzia reginae",
+    "common_name": "Bird of Paradise",
+    "category": "tropical",
+    "region": "global",
+    "plant_id": "plant_076",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Colocasia esculenta",
+    "common_name": "Elephant Ear",
+    "category": "tropical",
+    "region": "global",
+    "plant_id": "plant_077",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Musa acuminata",
+    "common_name": "Dwarf Banana",
+    "category": "tropical",
+    "region": "global",
+    "plant_id": "plant_078",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Plumeria rubra",
+    "common_name": "Frangipani",
+    "category": "tropical",
+    "region": "global",
+    "plant_id": "plant_079",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Hibiscus rosa-sinensis",
+    "common_name": "Tropical Hibiscus",
+    "category": "tropical",
+    "region": "global",
+    "plant_id": "plant_080",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Bougainvillea glabra",
+    "common_name": "Bougainvillea",
+    "category": "tropical",
+    "region": "global",
+    "plant_id": "plant_081",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Heliconia psittacorum",
+    "common_name": "Parrot's Beak Heliconia",
+    "category": "tropical",
+    "region": "global",
+    "plant_id": "plant_082",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Alocasia macrorrhizos",
+    "common_name": "Giant Taro",
+    "category": "tropical",
+    "region": "global",
+    "plant_id": "plant_083",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Guzmania lingulata",
+    "common_name": "Scarlet Star Bromeliad",
+    "category": "tropical",
+    "region": "global",
+    "plant_id": "plant_084",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Tillandsia ionantha",
+    "common_name": "Sky Plant",
+    "category": "tropical",
+    "region": "global",
+    "plant_id": "plant_085",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Philodendron gloriosum",
+    "common_name": "Velvet Philodendron",
+    "category": "tropical",
+    "region": "global",
+    "plant_id": "plant_086",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Caladium bicolor",
+    "common_name": "Angel Wings",
+    "category": "tropical",
+    "region": "global",
+    "plant_id": "plant_087",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Rosa chinensis",
+    "common_name": "Miniature Rose",
+    "category": "garden",
+    "region": "global",
+    "plant_id": "plant_088",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Hydrangea macrophylla",
+    "common_name": "Bigleaf Hydrangea",
+    "category": "garden",
+    "region": "global",
+    "plant_id": "plant_089",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Gardenia jasminoides",
+    "common_name": "Gardenia",
+    "category": "garden",
+    "region": "global",
+    "plant_id": "plant_090",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Chrysanthemum morifolium",
+    "common_name": "Chrysanthemum",
+    "category": "garden",
+    "region": "global",
+    "plant_id": "plant_091",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Cyclamen persicum",
+    "common_name": "Cyclamen",
+    "category": "garden",
+    "region": "global",
+    "plant_id": "plant_092",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Echinacea purpurea",
+    "common_name": "Purple Coneflower",
+    "category": "garden",
+    "region": "global",
+    "plant_id": "plant_093",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Hemerocallis fulva",
+    "common_name": "Daylily",
+    "category": "garden",
+    "region": "global",
+    "plant_id": "plant_094",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Hosta plantaginea",
+    "common_name": "Fragrant Plantain Lily",
+    "category": "garden",
+    "region": "global",
+    "plant_id": "plant_095",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Salvia officinalis",
+    "common_name": "Common Sage",
+    "category": "garden",
+    "region": "global",
+    "plant_id": "plant_096",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Pennisetum setaceum",
+    "common_name": "Fountain Grass",
+    "category": "garden",
+    "region": "global",
+    "plant_id": "plant_097",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Buxus sempervirens",
+    "common_name": "Common Boxwood",
+    "category": "garden",
+    "region": "global",
+    "plant_id": "plant_098",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Jasminum sambac",
+    "common_name": "Arabian Jasmine",
+    "category": "garden",
+    "region": "global",
+    "plant_id": "plant_099",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Zantedeschia aethiopica",
+    "common_name": "Calla Lily",
+    "category": "garden",
+    "region": "global",
+    "plant_id": "plant_100",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Liriope muscari",
+    "common_name": "Lilyturf",
+    "category": "garden",
+    "region": "global",
+    "plant_id": "plant_101",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Helichrysum bracteatum",
+    "common_name": "Strawflower",
+    "category": "garden",
+    "region": "global",
+    "plant_id": "plant_102",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Streptocarpus ionanthus",
+    "common_name": "African Violet",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_103",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Ceropegia woodii",
+    "common_name": "String of Hearts",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_104",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Oxalis triangularis",
+    "common_name": "Purple Shamrock",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_105",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Aeschynanthus radicans",
+    "common_name": "Lipstick Plant",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_106",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Epiphyllum oxypetalum",
+    "common_name": "Queen of the Night",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_107",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Fittonia albivenis",
+    "common_name": "Nerve Plant",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_108",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Hypoestes phyllostachya",
+    "common_name": "Polka Dot Plant",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_109",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Platycerium bifurcatum",
+    "common_name": "Staghorn Fern",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_110",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Stephanotis floribunda",
+    "common_name": "Madagascar Jasmine",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_111",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Soleirolia soleirolii",
+    "common_name": "Baby's Tears",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_112",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Coffea arabica",
+    "common_name": "Coffee Plant",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_113",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Citrus × microcarpa",
+    "common_name": "Calamondin Orange",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_114",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Pachira aquatica",
+    "common_name": "Money Tree",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_115",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Fatsia japonica",
+    "common_name": "Japanese Aralia",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_116",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Yucca elephantipes",
+    "common_name": "Spineless Yucca",
+    "category": "indoor",
+    "region": "global",
+    "plant_id": "plant_117",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Strelitzia nicolai",
+    "common_name": "Giant Bird of Paradise",
+    "category": "tropical",
+    "region": "global",
+    "plant_id": "plant_118",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Alpinia zerumbet",
+    "common_name": "Shell Ginger",
+    "category": "tropical",
+    "region": "global",
+    "plant_id": "plant_119",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Murraya paniculata",
+    "common_name": "Orange Jasmine",
+    "category": "garden",
+    "region": "south_asia",
+    "plant_id": "plant_120",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Nyctanthes arbor-tristis",
+    "common_name": "Night-flowering Jasmine",
+    "category": "garden",
+    "region": "south_asia",
+    "plant_id": "plant_121",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Crossandra infundibuliformis",
+    "common_name": "Firecracker Flower",
+    "category": "garden",
+    "region": "south_asia",
+    "plant_id": "plant_122",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Ixora coccinea",
+    "common_name": "Jungle Geranium",
+    "category": "garden",
+    "region": "south_asia",
+    "plant_id": "plant_123",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Cestrum nocturnum",
+    "common_name": "Night Blooming Jasmine",
+    "category": "balcony",
+    "region": "south_asia",
+    "plant_id": "plant_124",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Adenium obesum",
+    "common_name": "Desert Rose",
+    "category": "succulent",
+    "region": "south_asia",
+    "plant_id": "plant_125",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Plectranthus amboinicus",
+    "common_name": "Indian Borage",
+    "category": "balcony",
+    "region": "south_asia",
+    "plant_id": "plant_126",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Jasminum grandiflorum",
+    "common_name": "Spanish Jasmine",
+    "category": "garden",
+    "region": "south_asia",
+    "plant_id": "plant_127",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Michelia champaca",
+    "common_name": "Champak",
+    "category": "garden",
+    "region": "south_asia",
+    "plant_id": "plant_128",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Tabernaemontana divaricata",
+    "common_name": "Crape Jasmine",
+    "category": "garden",
+    "region": "south_asia",
+    "plant_id": "plant_129",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Wrightia antidysenterica",
+    "common_name": "Arctic Snow",
+    "category": "garden",
+    "region": "south_asia",
+    "plant_id": "plant_130",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Tecoma stans",
+    "common_name": "Yellow Bells",
+    "category": "garden",
+    "region": "south_asia",
+    "plant_id": "plant_131",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Portulaca grandiflora",
+    "common_name": "Moss Rose",
+    "category": "balcony",
+    "region": "south_asia",
+    "plant_id": "plant_132",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Catharanthus roseus",
+    "common_name": "Periwinkle",
+    "category": "balcony",
+    "region": "south_asia",
+    "plant_id": "plant_133",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Piper betle",
+    "common_name": "Betel Leaf",
+    "category": "indoor",
+    "region": "south_asia",
+    "plant_id": "plant_134",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Saraca asoca",
+    "common_name": "Ashoka Tree",
+    "category": "garden",
+    "region": "south_asia",
+    "plant_id": "plant_135",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Hoya kerrii",
+    "common_name": "Sweetheart Hoya",
+    "category": "indoor",
+    "region": "southeast_asia",
+    "plant_id": "plant_136",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Alocasia sanderiana",
+    "common_name": "Kris Plant",
+    "category": "indoor",
+    "region": "southeast_asia",
+    "plant_id": "plant_137",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Medinilla magnifica",
+    "common_name": "Rose Grape",
+    "category": "tropical",
+    "region": "southeast_asia",
+    "plant_id": "plant_138",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Etlingera elatior",
+    "common_name": "Torch Ginger",
+    "category": "tropical",
+    "region": "southeast_asia",
+    "plant_id": "plant_139",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Pandanus amaryllifolius",
+    "common_name": "Pandan",
+    "category": "balcony",
+    "region": "southeast_asia",
+    "plant_id": "plant_140",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Dendrobium nobile",
+    "common_name": "Noble Dendrobium Orchid",
+    "category": "indoor",
+    "region": "southeast_asia",
+    "plant_id": "plant_141",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Vanda coerulea",
+    "common_name": "Blue Vanda Orchid",
+    "category": "indoor",
+    "region": "southeast_asia",
+    "plant_id": "plant_142",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Phalaenopsis amabilis",
+    "common_name": "Moon Orchid",
+    "category": "indoor",
+    "region": "southeast_asia",
+    "plant_id": "plant_143",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Tacca chantrieri",
+    "common_name": "Black Bat Flower",
+    "category": "tropical",
+    "region": "southeast_asia",
+    "plant_id": "plant_144",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Zingiber spectabile",
+    "common_name": "Beehive Ginger",
+    "category": "tropical",
+    "region": "southeast_asia",
+    "plant_id": "plant_145",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Costus speciosus",
+    "common_name": "Crepe Ginger",
+    "category": "tropical",
+    "region": "southeast_asia",
+    "plant_id": "plant_146",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Ruellia simplex",
+    "common_name": "Mexican Petunia",
+    "category": "garden",
+    "region": "southeast_asia",
+    "plant_id": "plant_147",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Jatropha integerrima",
+    "common_name": "Peregrina",
+    "category": "garden",
+    "region": "southeast_asia",
+    "plant_id": "plant_148",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Pseuderanthemum carruthersii",
+    "common_name": "Shooting Star",
+    "category": "garden",
+    "region": "southeast_asia",
+    "plant_id": "plant_149",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Excoecaria cochinchinensis",
+    "common_name": "Chinese Croton",
+    "category": "garden",
+    "region": "southeast_asia",
+    "plant_id": "plant_150",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Mussaenda philippica",
+    "common_name": "Dona Aurora",
+    "category": "tropical",
+    "region": "southeast_asia",
+    "plant_id": "plant_151",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Digitalis purpurea",
+    "common_name": "Foxglove",
+    "category": "garden",
+    "region": "europe",
+    "plant_id": "plant_152",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Aquilegia vulgaris",
+    "common_name": "European Columbine",
+    "category": "garden",
+    "region": "europe",
+    "plant_id": "plant_153",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Campanula portenschlagiana",
+    "common_name": "Dalmatian Bellflower",
+    "category": "balcony",
+    "region": "europe",
+    "plant_id": "plant_154",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Helleborus niger",
+    "common_name": "Christmas Rose",
+    "category": "garden",
+    "region": "europe",
+    "plant_id": "plant_155",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Primula vulgaris",
+    "common_name": "Common Primrose",
+    "category": "garden",
+    "region": "europe",
+    "plant_id": "plant_156",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Convallaria majalis",
+    "common_name": "Lily of the Valley",
+    "category": "garden",
+    "region": "europe",
+    "plant_id": "plant_157",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Lavandula stoechas",
+    "common_name": "French Lavender",
+    "category": "balcony",
+    "region": "europe",
+    "plant_id": "plant_158",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Pelargonium peltatum",
+    "common_name": "Ivy Geranium",
+    "category": "balcony",
+    "region": "europe",
+    "plant_id": "plant_159",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Wisteria sinensis",
+    "common_name": "Chinese Wisteria",
+    "category": "garden",
+    "region": "europe",
+    "plant_id": "plant_160",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Clematis montana",
+    "common_name": "Mountain Clematis",
+    "category": "garden",
+    "region": "europe",
+    "plant_id": "plant_161",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Lonicera periclymenum",
+    "common_name": "European Honeysuckle",
+    "category": "garden",
+    "region": "europe",
+    "plant_id": "plant_162",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Eryngium bourgatii",
+    "common_name": "Mediterranean Sea Holly",
+    "category": "garden",
+    "region": "europe",
+    "plant_id": "plant_163",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Agapanthus africanus",
+    "common_name": "Lily of the Nile",
+    "category": "balcony",
+    "region": "europe",
+    "plant_id": "plant_164",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Olea europaea",
+    "common_name": "Olive Tree",
+    "category": "balcony",
+    "region": "europe",
+    "plant_id": "plant_165",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Citrus × limon",
+    "common_name": "Lemon Tree",
+    "category": "balcony",
+    "region": "europe",
+    "plant_id": "plant_166",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Echinacea pallida",
+    "common_name": "Pale Purple Coneflower",
+    "category": "garden",
+    "region": "north_america",
+    "plant_id": "plant_167",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Rudbeckia hirta",
+    "common_name": "Black-eyed Susan",
+    "category": "garden",
+    "region": "north_america",
+    "plant_id": "plant_168",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Monarda didyma",
+    "common_name": "Bee Balm",
+    "category": "garden",
+    "region": "north_america",
+    "plant_id": "plant_169",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Asclepias tuberosa",
+    "common_name": "Butterfly Weed",
+    "category": "garden",
+    "region": "north_america",
+    "plant_id": "plant_170",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Phlox paniculata",
+    "common_name": "Garden Phlox",
+    "category": "garden",
+    "region": "north_america",
+    "plant_id": "plant_171",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Coreopsis grandiflora",
+    "common_name": "Large-flowered Tickseed",
+    "category": "garden",
+    "region": "north_america",
+    "plant_id": "plant_172",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Gaillardia × grandiflora",
+    "common_name": "Blanket Flower",
+    "category": "garden",
+    "region": "north_america",
+    "plant_id": "plant_173",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Heuchera americana",
+    "common_name": "Coral Bells",
+    "category": "garden",
+    "region": "north_america",
+    "plant_id": "plant_174",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Ilex verticillata",
+    "common_name": "Winterberry Holly",
+    "category": "garden",
+    "region": "north_america",
+    "plant_id": "plant_175",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Hamamelis virginiana",
+    "common_name": "American Witch Hazel",
+    "category": "garden",
+    "region": "north_america",
+    "plant_id": "plant_176",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Baptisia australis",
+    "common_name": "Blue False Indigo",
+    "category": "garden",
+    "region": "north_america",
+    "plant_id": "plant_177",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Agave americana",
+    "common_name": "Century Plant",
+    "category": "succulent",
+    "region": "north_america",
+    "plant_id": "plant_178",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Dasylirion wheeleri",
+    "common_name": "Desert Spoon",
+    "category": "succulent",
+    "region": "north_america",
+    "plant_id": "plant_179",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Mandevilla sanderi",
+    "common_name": "Brazilian Jasmine",
+    "category": "balcony",
+    "region": "north_america",
+    "plant_id": "plant_180",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Lantana camara",
+    "common_name": "Lantana",
+    "category": "balcony",
+    "region": "north_america",
+    "plant_id": "plant_181",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Salvia guaranitica",
+    "common_name": "Anise-scented Sage",
+    "category": "garden",
+    "region": "north_america",
+    "plant_id": "plant_182",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Grevillea robusta",
+    "common_name": "Silky Oak",
+    "category": "garden",
+    "region": "australia",
+    "plant_id": "plant_183",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Banksia integrifolia",
+    "common_name": "Coast Banksia",
+    "category": "garden",
+    "region": "australia",
+    "plant_id": "plant_184",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Callistemon citrinus",
+    "common_name": "Crimson Bottlebrush",
+    "category": "garden",
+    "region": "australia",
+    "plant_id": "plant_185",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Leptospermum scoparium",
+    "common_name": "Manuka",
+    "category": "garden",
+    "region": "australia",
+    "plant_id": "plant_186",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Westringia fruticosa",
+    "common_name": "Coastal Rosemary",
+    "category": "balcony",
+    "region": "australia",
+    "plant_id": "plant_187",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Syzygium smithii",
+    "common_name": "Lilly Pilly",
+    "category": "garden",
+    "region": "australia",
+    "plant_id": "plant_188",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Correa reflexa",
+    "common_name": "Native Fuchsia",
+    "category": "garden",
+    "region": "australia",
+    "plant_id": "plant_189",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Hardenbergia violacea",
+    "common_name": "Purple Coral Pea",
+    "category": "garden",
+    "region": "australia",
+    "plant_id": "plant_190",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Brachyscome multifida",
+    "common_name": "Cut-leaf Daisy",
+    "category": "balcony",
+    "region": "australia",
+    "plant_id": "plant_191",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Scaevola aemula",
+    "common_name": "Fairy Fan Flower",
+    "category": "balcony",
+    "region": "australia",
+    "plant_id": "plant_192",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Anigozanthos flavidus",
+    "common_name": "Kangaroo Paw",
+    "category": "garden",
+    "region": "australia",
+    "plant_id": "plant_193",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Doryanthes excelsa",
+    "common_name": "Gymea Lily",
+    "category": "tropical",
+    "region": "australia",
+    "plant_id": "plant_194",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Plectranthus argentatus",
+    "common_name": "Silver Spurflower",
+    "category": "balcony",
+    "region": "australia",
+    "plant_id": "plant_195",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Acacia cognata",
+    "common_name": "River Wattle",
+    "category": "garden",
+    "region": "australia",
+    "plant_id": "plant_196",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Lomandra longifolia",
+    "common_name": "Spiny-head Mat-rush",
+    "category": "garden",
+    "region": "australia",
+    "plant_id": "plant_197",
+    "powo_verified": false
+  },
+  {
+    "scientific_name": "Chrysocephalum apiculatum",
+    "common_name": "Common Everlasting",
+    "category": "garden",
+    "region": "australia",
+    "plant_id": "plant_198",
+    "powo_verified": false
+  }
+]

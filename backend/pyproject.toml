@@ -1,0 +1,77 @@
+[project]
+name = "plant-genie-backend"
+version = "1.0.0"
+description = "AI-powered plant recommendation and aesthetic placement platform"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+    {name = "PlantGenie Team"}
+]
+dependencies = [
+    "fastapi>=0.109.0",
+    "uvicorn[standard]>=0.27.0",
+    "sqlalchemy[asyncio]>=2.0.25",
+    "aiomysql>=0.2.0",
+    "alembic>=1.13.0",
+    "redis>=5.0.0",
+    "celery>=5.3.0",
+    "pydantic>=2.5.0",
+    "pydantic-settings>=2.1.0",
+    "python-jose[cryptography]>=3.3.0",
+    "passlib[bcrypt]>=1.7.4",
+    "authlib>=1.3.0",
+    "httpx>=0.26.0",
+    "python-multipart>=0.0.6",
+    "boto3>=1.34.0",
+    "google-cloud-storage>=2.16.0",
+    "pillow>=10.2.0",
+    "langgraph>=0.0.40",
+    "langchain>=0.1.0",
+    "langchain-openai>=0.0.5",
+    "openai>=1.10.0",
+    "itsdangerous>=2.1.0",
+    "starlette>=0.35.0",
+    "pyyaml>=6.0.0",
+    "aiofiles>=23.2.0",
+    "config-loader",
+    "simplemma",
+    "mcp-client-ops",
+    "llm-interface",
+    "replicate",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.23.0",
+    "pytest-cov>=4.1.0",
+    "httpx>=0.26.0",
+    "aiosqlite>=0.19.0",
+    "black>=24.1.0",
+    "ruff>=0.1.0",
+    "mypy>=1.8.0",
+    "isort>=5.13.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "W", "I", "N", "UP", "B", "C4"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

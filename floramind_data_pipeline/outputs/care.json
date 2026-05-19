@@ -1,0 +1,5448 @@
+[
+  {
+    "plant_id": "plant_161",
+    "scientific_name": "Clematis montana",
+    "water_need": "Medium",
+    "light_min": "Medium Light",
+    "light_max": "Direct Sunlight",
+    "care_difficulty": null,
+    "growth_rate": "High",
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "water_need": "perenual",
+      "light_min": "perenual",
+      "light_max": "perenual",
+      "growth_rate": "perenual"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Clematis+montana",
+      "https://trefle.io/api/v1/plants/162251",
+      "https://perenual.com/api/v2/species-list?q=Clematis+montana",
+      "https://perenual.com/api/v2/species/details/1940"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": true,
+    "_perenual_cycle": "Perennial"
+  },
+  {
+    "plant_id": "plant_162",
+    "scientific_name": "Lonicera periclymenum",
+    "water_need": null,
+    "light_min": "Low Light",
+    "light_max": "Medium Light",
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 5.0,
+    "preferred_ph_max": 5.5,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "light_min": "trefle",
+      "light_max": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Lonicera+periclymenum",
+      "https://trefle.io/api/v1/plants/98545",
+      "https://perenual.com/api/v2/species-list?q=Lonicera+periclymenum",
+      "https://perenual.com/api/v2/species/details/4992"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_163",
+    "scientific_name": "Eryngium bourgatii",
+    "water_need": null,
+    "light_min": "High",
+    "light_max": "Direct Sunlight",
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 7.5,
+    "preferred_ph_max": 8.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "light_min": "trefle",
+      "light_max": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Eryngium+bourgatii",
+      "https://trefle.io/api/v1/plants/182666"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_164",
+    "scientific_name": "Agapanthus africanus",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Agapanthus+africanus",
+      "https://trefle.io/api/v1/plants/202917",
+      "https://trefle.io/api/v1/species/202917"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_165",
+    "scientific_name": "Olea europaea",
+    "water_need": null,
+    "light_min": "Medium Light",
+    "light_max": "High",
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 6.5,
+    "preferred_ph_max": 7.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 1,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "light_min": "trefle",
+      "light_max": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Olea+europaea",
+      "https://trefle.io/api/v1/plants/217398"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_166",
+    "scientific_name": "Citrus × limon",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Citrus+%C3%97+limon",
+      "https://trefle.io/api/v1/plants/161718"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_167",
+    "scientific_name": "Echinacea pallida",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 6.5,
+    "preferred_ph_max": 7.2,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Echinacea+pallida",
+      "https://trefle.io/api/v1/plants/5784"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_168",
+    "scientific_name": "Rudbeckia hirta",
+    "water_need": null,
+    "light_min": "Medium Light",
+    "light_max": "High",
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 6.0,
+    "preferred_ph_max": 7.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "light_min": "trefle",
+      "light_max": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Rudbeckia+hirta",
+      "https://trefle.io/api/v1/plants/7894"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_169",
+    "scientific_name": "Monarda didyma",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Monarda+didyma",
+      "https://trefle.io/api/v1/plants/62364"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_170",
+    "scientific_name": "Asclepias tuberosa",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 4.8,
+    "preferred_ph_max": 6.8,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Asclepias+tuberosa",
+      "https://trefle.io/api/v1/plants/147642"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_171",
+    "scientific_name": "Phlox paniculata",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Phlox+paniculata",
+      "https://trefle.io/api/v1/plants/288167"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_172",
+    "scientific_name": "Coreopsis grandiflora",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Coreopsis+grandiflora",
+      "https://trefle.io/api/v1/plants/17190"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_173",
+    "scientific_name": "Gaillardia × grandiflora",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Gaillardia+%C3%97+grandiflora",
+      "https://trefle.io/api/v1/plants/455935"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_174",
+    "scientific_name": "Heuchera americana",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Heuchera+americana",
+      "https://trefle.io/api/v1/plants/298223"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_175",
+    "scientific_name": "Ilex verticillata",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 4.5,
+    "preferred_ph_max": 7.5,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Ilex+verticillata",
+      "https://trefle.io/api/v1/plants/281368"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_176",
+    "scientific_name": "Hamamelis virginiana",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 4.5,
+    "preferred_ph_max": 6.2,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Hamamelis+virginiana",
+      "https://trefle.io/api/v1/plants/277534"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_177",
+    "scientific_name": "Baptisia australis",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Baptisia+australis",
+      "https://trefle.io/api/v1/plants/41004"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_178",
+    "scientific_name": "Agave americana",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 6.0,
+    "preferred_ph_max": 8.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Agave+americana",
+      "https://trefle.io/api/v1/plants/202933"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_179",
+    "scientific_name": "Dasylirion wheeleri",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 6.6,
+    "preferred_ph_max": 9.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Dasylirion+wheeleri",
+      "https://trefle.io/api/v1/plants/206354"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_180",
+    "scientific_name": "Mandevilla sanderi",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Mandevilla+sanderi",
+      "https://trefle.io/api/v1/plants/59628"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_181",
+    "scientific_name": "Lantana camara subsp. glandulosissima",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Lantana+camara+subsp.+glandulosissima"
+    ],
+    "_trefle_found": false,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_182",
+    "scientific_name": "Salvia guaranitica",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Salvia+guaranitica",
+      "https://trefle.io/api/v1/plants/79358"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_183",
+    "scientific_name": "Grevillea robusta",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 5.3,
+    "preferred_ph_max": 7.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Grevillea+robusta",
+      "https://trefle.io/api/v1/plants/190818"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_184",
+    "scientific_name": "Banksia integrifolia",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Banksia+integrifolia",
+      "https://trefle.io/api/v1/plants/149879"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_185",
+    "scientific_name": "Melaleuca citrina",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Melaleuca+citrina",
+      "https://trefle.io/api/v1/plants/61334"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_186",
+    "scientific_name": "Leptospermum scoparium",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Leptospermum+scoparium",
+      "https://trefle.io/api/v1/plants/56642"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_187",
+    "scientific_name": "Westringia fruticosa",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Westringia+fruticosa",
+      "https://trefle.io/api/v1/plants/90013"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_188",
+    "scientific_name": "Syzygium smithii",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Syzygium+smithii",
+      "https://trefle.io/api/v1/plants/85517"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_189",
+    "scientific_name": "Correa reflexa",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Correa+reflexa",
+      "https://trefle.io/api/v1/plants/165847"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_190",
+    "scientific_name": "Hardenbergia violacea",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Hardenbergia+violacea",
+      "https://trefle.io/api/v1/plants/41460"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_191",
+    "scientific_name": "Brachyscome multifida",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Brachyscome+multifida",
+      "https://trefle.io/api/v1/plants/7821"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_192",
+    "scientific_name": "Scaevola aemula",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Scaevola+aemula",
+      "https://trefle.io/api/v1/plants/132125"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_193",
+    "scientific_name": "Anigozanthos flavidus",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Anigozanthos+flavidus",
+      "https://trefle.io/api/v1/plants/92099"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_194",
+    "scientific_name": "Doryanthes excelsa",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Doryanthes+excelsa",
+      "https://trefle.io/api/v1/plants/206553"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_195",
+    "scientific_name": "Coleus argentatus",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Coleus+argentatus",
+      "https://trefle.io/api/v1/plants/397906",
+      "https://trefle.io/api/v1/species/397906"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_196",
+    "scientific_name": "Acacia conniana",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Acacia+conniana",
+      "https://trefle.io/api/v1/plants/48040"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_197",
+    "scientific_name": "Lomandra longifolia",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Lomandra+longifolia",
+      "https://trefle.io/api/v1/plants/202873"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_198",
+    "scientific_name": "Chrysocephalum apiculatum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Chrysocephalum+apiculatum",
+      "https://trefle.io/api/v1/plants/1716"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_001",
+    "scientific_name": "Monstera deliciosa",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Monstera+deliciosa",
+      "https://trefle.io/api/v1/plants/62427",
+      "https://perenual.com/api/v2/species-list?q=Monstera+deliciosa",
+      "https://perenual.com/api/v2/species/details/5257"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_002",
+    "scientific_name": "Epipremnum aureum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Epipremnum+aureum",
+      "https://trefle.io/api/v1/plants/252749"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_003",
+    "scientific_name": "Dracaena trifasciata",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Dracaena+trifasciata",
+      "https://trefle.io/api/v1/plants/375325",
+      "https://trefle.io/api/v1/species/375325"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_004",
+    "scientific_name": "Ficus lyrata",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Ficus+lyrata"
+    ],
+    "_trefle_found": false,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_005",
+    "scientific_name": "Spathiphyllum wallisii",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Spathiphyllum+wallisii",
+      "https://trefle.io/api/v1/plants/82677"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_006",
+    "scientific_name": "Zamioculcas zamiifolia",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Zamioculcas+zamiifolia",
+      "https://trefle.io/api/v1/plants/90353"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_007",
+    "scientific_name": "Chlorophytum comosum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Chlorophytum+comosum",
+      "https://trefle.io/api/v1/plants/205737"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_008",
+    "scientific_name": "Dracaena reflexa var. angustifolia",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 1,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Dracaena+reflexa+var.+angustifolia",
+      "https://trefle.io/api/v1/plants/206562"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_009",
+    "scientific_name": "Philodendron hederaceum var. oxycardium",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Philodendron+hederaceum+var.+oxycardium"
+    ],
+    "_trefle_found": false,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_010",
+    "scientific_name": "Ficus elastica",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Ficus+elastica",
+      "https://trefle.io/api/v1/plants/508537"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_011",
+    "scientific_name": "Alocasia zebrina",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Alocasia+zebrina",
+      "https://trefle.io/api/v1/plants/251958",
+      "https://perenual.com/api/v2/species-list?q=Alocasia+zebrina"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_012",
+    "scientific_name": "Goeppertia orbifolia",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Goeppertia+orbifolia",
+      "https://trefle.io/api/v1/plants/356695",
+      "https://perenual.com/api/v2/species-list?q=Goeppertia+orbifolia"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_013",
+    "scientific_name": "Maranta leuconeura",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Maranta+leuconeura",
+      "https://trefle.io/api/v1/plants/123104",
+      "https://perenual.com/api/v2/species-list?q=Maranta+leuconeura",
+      "https://perenual.com/api/v2/species/details/5159"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_014",
+    "scientific_name": "Pilea peperomioides",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Pilea+peperomioides",
+      "https://trefle.io/api/v1/plants/301472"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_015",
+    "scientific_name": "Tradescantia zebrina",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Tradescantia+zebrina",
+      "https://trefle.io/api/v1/plants/157768"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_016",
+    "scientific_name": "Asplenium nidus",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Asplenium+nidus",
+      "https://trefle.io/api/v1/plants/291096",
+      "https://trefle.io/api/v1/species/291096"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_017",
+    "scientific_name": "Nephrolepis exaltata",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Nephrolepis+exaltata",
+      "https://trefle.io/api/v1/plants/291514"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_018",
+    "scientific_name": "Adiantum raddianum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Adiantum+raddianum",
+      "https://trefle.io/api/v1/plants/291695",
+      "https://trefle.io/api/v1/species/291695"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_019",
+    "scientific_name": "Dracaena fragrans",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Dracaena+fragrans",
+      "https://trefle.io/api/v1/plants/206599",
+      "https://trefle.io/api/v1/species/206599"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_020",
+    "scientific_name": "Heptapleurum arboricola",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Heptapleurum+arboricola",
+      "https://trefle.io/api/v1/plants/399395",
+      "https://trefle.io/api/v1/species/399395"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_021",
+    "scientific_name": "Dieffenbachia seguine",
+    "water_need": "Medium",
+    "light_min": "Medium Light",
+    "light_max": "Medium Light",
+    "care_difficulty": null,
+    "growth_rate": "Medium",
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "water_need": "perenual",
+      "light_min": "perenual",
+      "light_max": "perenual",
+      "growth_rate": "perenual"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Dieffenbachia+seguine",
+      "https://trefle.io/api/v1/plants/249391",
+      "https://perenual.com/api/v2/species-list?q=Dieffenbachia+seguine",
+      "https://perenual.com/api/v2/species/details/2468"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": true,
+    "_perenual_cycle": "Herbaceous Perennial"
+  },
+  {
+    "plant_id": "plant_022",
+    "scientific_name": "Aglaonema commutatum",
+    "water_need": "Medium",
+    "light_min": "Low Light",
+    "light_max": "Medium Light",
+    "care_difficulty": null,
+    "growth_rate": "Low",
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "water_need": "perenual",
+      "light_min": "perenual",
+      "light_max": "perenual",
+      "growth_rate": "perenual"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Aglaonema+commutatum",
+      "https://trefle.io/api/v1/plants/239357",
+      "https://perenual.com/api/v2/species-list?q=Aglaonema+commutatum",
+      "https://perenual.com/api/v2/species/details/625"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": true,
+    "_perenual_cycle": "Herbaceous Perennial"
+  },
+  {
+    "plant_id": "plant_023",
+    "scientific_name": "Syngonium podophyllum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Syngonium+podophyllum",
+      "https://trefle.io/api/v1/plants/84611",
+      "https://perenual.com/api/v2/species-list?q=Syngonium+podophyllum",
+      "https://perenual.com/api/v2/species/details/7639"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_024",
+    "scientific_name": "Hoya carnosa",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Hoya+carnosa",
+      "https://trefle.io/api/v1/plants/195336"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_025",
+    "scientific_name": "Peperomia obtusifolia",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Peperomia+obtusifolia",
+      "https://trefle.io/api/v1/plants/126064"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_026",
+    "scientific_name": "Anthurium andraeanum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Anthurium+andraeanum",
+      "https://trefle.io/api/v1/plants/54361"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_027",
+    "scientific_name": "Begonia maculata",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Begonia+maculata",
+      "https://trefle.io/api/v1/plants/219313"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_028",
+    "scientific_name": "Ctenanthe burle-marxii",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Ctenanthe+burle-marxii",
+      "https://trefle.io/api/v1/plants/97859"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_029",
+    "scientific_name": "Philodendron bipinnatifidum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Philodendron+bipinnatifidum",
+      "https://trefle.io/api/v1/plants/376171"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_030",
+    "scientific_name": "Monstera adansonii",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Monstera+adansonii",
+      "https://trefle.io/api/v1/plants/62423"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_031",
+    "scientific_name": "Scindapsus pictus",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Scindapsus+pictus",
+      "https://trefle.io/api/v1/plants/81346"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_032",
+    "scientific_name": "Dracaena sanderiana",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Dracaena+sanderiana"
+    ],
+    "_trefle_found": false,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_033",
+    "scientific_name": "Codiaeum variegatum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Codiaeum+variegatum",
+      "https://trefle.io/api/v1/plants/236443",
+      "https://trefle.io/api/v1/species/236443"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_034",
+    "scientific_name": "Chamaedorea elegans",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Chamaedorea+elegans",
+      "https://trefle.io/api/v1/plants/223435"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_035",
+    "scientific_name": "Chrysalidocarpus lutescens",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Chrysalidocarpus+lutescens",
+      "https://trefle.io/api/v1/plants/250837"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_036",
+    "scientific_name": "Howea forsteriana",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Howea+forsteriana",
+      "https://trefle.io/api/v1/plants/52461"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_037",
+    "scientific_name": "Rhapis excelsa",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Rhapis+excelsa",
+      "https://trefle.io/api/v1/plants/77832"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_038",
+    "scientific_name": "Asparagus setaceus",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Asparagus+setaceus",
+      "https://trefle.io/api/v1/plants/169752"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_039",
+    "scientific_name": "Crassula sarmentosa var. sarmentosa",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Crassula+sarmentosa+var.+sarmentosa"
+    ],
+    "_trefle_found": false,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_040",
+    "scientific_name": "Aloe vera",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Aloe+vera",
+      "https://trefle.io/api/v1/plants/204705",
+      "https://trefle.io/api/v1/species/204705"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_041",
+    "scientific_name": "Echeveria elegans",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Echeveria+elegans",
+      "https://trefle.io/api/v1/plants/177674",
+      "https://perenual.com/api/v2/species-list?q=Echeveria+elegans"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_042",
+    "scientific_name": "Haworthiopsis fasciata",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Haworthiopsis+fasciata",
+      "https://trefle.io/api/v1/plants/365189",
+      "https://perenual.com/api/v2/species-list?q=Haworthiopsis+fasciata"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_043",
+    "scientific_name": "Sedum morganianum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Sedum+morganianum",
+      "https://trefle.io/api/v1/plants/115311",
+      "https://perenual.com/api/v2/species-list?q=Sedum+morganianum"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_044",
+    "scientific_name": "Sempervivum tectorum",
+    "water_need": null,
+    "light_min": "High",
+    "light_max": "Direct Sunlight",
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 5.5,
+    "preferred_ph_max": 6.5,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "light_min": "trefle",
+      "light_max": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Sempervivum+tectorum",
+      "https://trefle.io/api/v1/plants/116156",
+      "https://perenual.com/api/v2/species-list?q=Sempervivum+tectorum",
+      "https://perenual.com/api/v2/species/details/7344"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_045",
+    "scientific_name": "Kalanchoe blossfeldiana",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Kalanchoe+blossfeldiana",
+      "https://trefle.io/api/v1/plants/354751"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_046",
+    "scientific_name": "Curio rowleyanus",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Curio+rowleyanus",
+      "https://trefle.io/api/v1/plants/11758"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_047",
+    "scientific_name": "Lithops salicola",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Lithops+salicola",
+      "https://trefle.io/api/v1/plants/352721"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_048",
+    "scientific_name": "Euphorbia tirucalli",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Euphorbia+tirucalli",
+      "https://trefle.io/api/v1/plants/256924"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_049",
+    "scientific_name": "Pachyphytum oviferum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Pachyphytum+oviferum",
+      "https://trefle.io/api/v1/plants/354875"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_050",
+    "scientific_name": "Aeonium arboreum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Aeonium+arboreum",
+      "https://trefle.io/api/v1/plants/139656",
+      "https://trefle.io/api/v1/species/139656"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_051",
+    "scientific_name": "Opuntia microdasys",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Opuntia+microdasys",
+      "https://trefle.io/api/v1/plants/102638"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_052",
+    "scientific_name": "Stenocereus griseus",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Stenocereus+griseus",
+      "https://trefle.io/api/v1/plants/115667"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_053",
+    "scientific_name": "Mammillaria elongata",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Mammillaria+elongata",
+      "https://trefle.io/api/v1/plants/351338"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_054",
+    "scientific_name": "Gymnocalycium mihanovichii",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Gymnocalycium+mihanovichii",
+      "https://trefle.io/api/v1/plants/191782"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_055",
+    "scientific_name": "Schlumbergera truncata",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Schlumbergera+truncata",
+      "https://trefle.io/api/v1/plants/115738"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_056",
+    "scientific_name": "Portulacaria afra",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Portulacaria+afra",
+      "https://trefle.io/api/v1/plants/213252"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_057",
+    "scientific_name": "Senecio herreianus",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Senecio+herreianus",
+      "https://trefle.io/api/v1/plants/461776"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_058",
+    "scientific_name": "Pelargonium zonale",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Pelargonium+zonale",
+      "https://trefle.io/api/v1/plants/123157"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_059",
+    "scientific_name": "Petunia × atkinsiana",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Petunia+%C3%97+atkinsiana"
+    ],
+    "_trefle_found": false,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_060",
+    "scientific_name": "Calibrachoa parviflora",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Calibrachoa+parviflora",
+      "https://trefle.io/api/v1/plants/267577"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_061",
+    "scientific_name": "Lobelia erinus",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Lobelia+erinus",
+      "https://trefle.io/api/v1/plants/216903",
+      "https://perenual.com/api/v2/species-list?q=Lobelia+erinus",
+      "https://perenual.com/api/v2/species/details/4947"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_062",
+    "scientific_name": "Impatiens walleriana",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Impatiens+walleriana",
+      "https://trefle.io/api/v1/plants/197619"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_063",
+    "scientific_name": "Begonia cucullata var. hookeri",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Begonia+cucullata+var.+hookeri"
+    ],
+    "_trefle_found": false,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_064",
+    "scientific_name": "Fuchsia × standishii",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Fuchsia+%C3%97+standishii"
+    ],
+    "_trefle_found": false,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_065",
+    "scientific_name": "Lavandula angustifolia",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Lavandula+angustifolia",
+      "https://trefle.io/api/v1/plants/55246",
+      "https://trefle.io/api/v1/species/55246"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_066",
+    "scientific_name": "Salvia rosmarinus",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 5.0,
+    "preferred_ph_max": 7.5,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Salvia+rosmarinus",
+      "https://trefle.io/api/v1/plants/79762"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_067",
+    "scientific_name": "Ocimum basilicum",
+    "water_need": null,
+    "light_min": "Medium Light",
+    "light_max": "High",
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 6.5,
+    "preferred_ph_max": 7.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "light_min": "trefle",
+      "light_max": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Ocimum+basilicum",
+      "https://trefle.io/api/v1/plants/64847"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_068",
+    "scientific_name": "Mentha spicata",
+    "water_need": null,
+    "light_min": "Medium Light",
+    "light_max": "High",
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 6.5,
+    "preferred_ph_max": 7.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "light_min": "trefle",
+      "light_max": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Mentha+spicata",
+      "https://trefle.io/api/v1/plants/61646"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_069",
+    "scientific_name": "Thymus vulgaris",
+    "water_need": null,
+    "light_min": "Medium Light",
+    "light_max": "High",
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 7.5,
+    "preferred_ph_max": 8.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "light_min": "trefle",
+      "light_max": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Thymus+vulgaris",
+      "https://trefle.io/api/v1/plants/87441"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_070",
+    "scientific_name": "Viola × wittrockiana",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Viola+%C3%97+wittrockiana"
+    ],
+    "_trefle_found": false,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_071",
+    "scientific_name": "Tagetes erecta",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Tagetes+erecta",
+      "https://trefle.io/api/v1/plants/20106"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_072",
+    "scientific_name": "Glandularia × hybrida",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Glandularia+%C3%97+hybrida"
+    ],
+    "_trefle_found": false,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_073",
+    "scientific_name": "Dimorphotheca ecklonis",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Dimorphotheca+ecklonis",
+      "https://trefle.io/api/v1/plants/11494",
+      "https://trefle.io/api/v1/species/11494"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_074",
+    "scientific_name": "Hedera helix",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Hedera+helix",
+      "https://trefle.io/api/v1/plants/261115",
+      "https://trefle.io/api/v1/species/261115"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_075",
+    "scientific_name": "Coleus scutellarioides",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Coleus+scutellarioides",
+      "https://trefle.io/api/v1/plants/398033"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_076",
+    "scientific_name": "Strelitzia reginae",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Strelitzia+reginae",
+      "https://trefle.io/api/v1/plants/150762"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_077",
+    "scientific_name": "Colocasia esculenta",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 1,
+    "edible_parts": [
+      "tubers"
+    ],
+    "_sources": {
+      "is_edible": "trefle",
+      "edible_parts": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Colocasia+esculenta",
+      "https://trefle.io/api/v1/plants/240024"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_078",
+    "scientific_name": "Musa acuminata",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Musa+acuminata",
+      "https://trefle.io/api/v1/plants/124894"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_079",
+    "scientific_name": "Plumeria rubra",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Plumeria+rubra",
+      "https://trefle.io/api/v1/plants/72542"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_080",
+    "scientific_name": "Phragmanthera capitata",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Phragmanthera+capitata",
+      "https://trefle.io/api/v1/plants/123288"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_081",
+    "scientific_name": "Bougainvillea glabra",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Bougainvillea+glabra",
+      "https://trefle.io/api/v1/plants/153091",
+      "https://perenual.com/api/v2/species-list?q=Bougainvillea+glabra"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_082",
+    "scientific_name": "Heliconia psittacorum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Heliconia+psittacorum",
+      "https://trefle.io/api/v1/plants/115573",
+      "https://perenual.com/api/v2/species-list?q=Heliconia+psittacorum"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_083",
+    "scientific_name": "Alocasia macrorrhizos",
+    "water_need": "Medium",
+    "light_min": "Medium Light",
+    "light_max": "Medium Light",
+    "care_difficulty": null,
+    "growth_rate": "High",
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "water_need": "perenual",
+      "light_min": "perenual",
+      "light_max": "perenual",
+      "growth_rate": "perenual"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Alocasia+macrorrhizos",
+      "https://trefle.io/api/v1/plants/251475",
+      "https://perenual.com/api/v2/species-list?q=Alocasia+macrorrhizos",
+      "https://perenual.com/api/v2/species/details/715"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": true,
+    "_perenual_cycle": "Perennial"
+  },
+  {
+    "plant_id": "plant_084",
+    "scientific_name": "Guzmania lingulata",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Guzmania+lingulata",
+      "https://trefle.io/api/v1/plants/113775",
+      "https://perenual.com/api/v2/species-list?q=Guzmania+lingulata",
+      "https://perenual.com/api/v2/species/details/3256"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_085",
+    "scientific_name": "Tillandsia ionantha",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Tillandsia+ionantha",
+      "https://trefle.io/api/v1/plants/155467"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_086",
+    "scientific_name": "Philodendron gloriosum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Philodendron+gloriosum",
+      "https://trefle.io/api/v1/plants/69055"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_087",
+    "scientific_name": "Caladium bicolor",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Caladium+bicolor",
+      "https://trefle.io/api/v1/plants/198649"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_088",
+    "scientific_name": "Rosa chinensis",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Rosa+chinensis",
+      "https://trefle.io/api/v1/plants/265833"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_089",
+    "scientific_name": "Hydrangea macrophylla",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 4.5,
+    "preferred_ph_max": 8.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Hydrangea+macrophylla",
+      "https://trefle.io/api/v1/plants/195814"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_090",
+    "scientific_name": "Gardenia jasminoides",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Gardenia+jasminoides",
+      "https://trefle.io/api/v1/plants/258659"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_091",
+    "scientific_name": "Chrysanthemum × morifolium",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Chrysanthemum+%C3%97+morifolium",
+      "https://trefle.io/api/v1/plants/200896",
+      "https://trefle.io/api/v1/species/200896"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_092",
+    "scientific_name": "Cyclamen persicum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Cyclamen+persicum",
+      "https://trefle.io/api/v1/plants/168791"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_093",
+    "scientific_name": "Echinacea purpurea",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 6.5,
+    "preferred_ph_max": 7.2,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Echinacea+purpurea",
+      "https://trefle.io/api/v1/plants/10383"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_094",
+    "scientific_name": "Hemerocallis fulva",
+    "water_need": null,
+    "light_min": "Medium Light",
+    "light_max": "High",
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 4.8,
+    "preferred_ph_max": 8.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 1,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "light_min": "trefle",
+      "light_max": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Hemerocallis+fulva",
+      "https://trefle.io/api/v1/plants/176379"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_095",
+    "scientific_name": "Hosta plantaginea",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Hosta+plantaginea",
+      "https://trefle.io/api/v1/plants/178231"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_096",
+    "scientific_name": "Salvia officinalis",
+    "water_need": null,
+    "light_min": "Medium Light",
+    "light_max": "High",
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 7.5,
+    "preferred_ph_max": 8.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "light_min": "trefle",
+      "light_max": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Salvia+officinalis",
+      "https://trefle.io/api/v1/plants/79591"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_097",
+    "scientific_name": "Cenchrus setaceus",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Cenchrus+setaceus",
+      "https://trefle.io/api/v1/plants/239933"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_098",
+    "scientific_name": "Buxus sempervirens",
+    "water_need": null,
+    "light_min": "Low Light",
+    "light_max": "Medium Light",
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 7.5,
+    "preferred_ph_max": 8.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "light_min": "trefle",
+      "light_max": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Buxus+sempervirens",
+      "https://trefle.io/api/v1/plants/154688"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_099",
+    "scientific_name": "Jasminum sambac",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Jasminum+sambac",
+      "https://trefle.io/api/v1/plants/216192"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_100",
+    "scientific_name": "Zantedeschia aethiopica",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Zantedeschia+aethiopica",
+      "https://trefle.io/api/v1/plants/90354"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_101",
+    "scientific_name": "Liriope muscari",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 5.0,
+    "preferred_ph_max": 8.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Liriope+muscari",
+      "https://trefle.io/api/v1/plants/183705"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_102",
+    "scientific_name": "Xerochrysum bracteatum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Xerochrysum+bracteatum",
+      "https://trefle.io/api/v1/plants/6605"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_103",
+    "scientific_name": "Streptocarpus ionanthus",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Streptocarpus+ionanthus",
+      "https://trefle.io/api/v1/plants/377866"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_104",
+    "scientific_name": "Ceropegia woodii",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Ceropegia+woodii",
+      "https://trefle.io/api/v1/plants/391185",
+      "https://trefle.io/api/v1/species/391185"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_105",
+    "scientific_name": "Oxalis triangularis",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Oxalis+triangularis",
+      "https://trefle.io/api/v1/plants/285529"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_106",
+    "scientific_name": "Aeschynanthus radicans",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Aeschynanthus+radicans",
+      "https://trefle.io/api/v1/plants/139894"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_107",
+    "scientific_name": "Epiphyllum oxypetalum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Epiphyllum+oxypetalum",
+      "https://trefle.io/api/v1/plants/180596"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_108",
+    "scientific_name": "Fittonia albivenis",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Fittonia+albivenis",
+      "https://trefle.io/api/v1/plants/185963"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_109",
+    "scientific_name": "Hypoestes phyllostachya",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Hypoestes+phyllostachya",
+      "https://trefle.io/api/v1/plants/196621"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_110",
+    "scientific_name": "Platycerium bifurcatum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Platycerium+bifurcatum",
+      "https://trefle.io/api/v1/plants/336683"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_111",
+    "scientific_name": "Stephanotis floribunda",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Stephanotis+floribunda",
+      "https://trefle.io/api/v1/plants/464373"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_112",
+    "scientific_name": "Soleirolia soleirolii",
+    "water_need": null,
+    "light_min": "Deep Shade",
+    "light_max": "Low Light",
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 6.5,
+    "preferred_ph_max": 7.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "light_min": "trefle",
+      "light_max": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Soleirolia+soleirolii",
+      "https://trefle.io/api/v1/plants/133200"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_113",
+    "scientific_name": "Coffea arabica",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 4.0,
+    "preferred_ph_max": 7.5,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Coffea+arabica",
+      "https://trefle.io/api/v1/plants/237227"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_114",
+    "scientific_name": "Citrus × microcarpa",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Citrus+%C3%97+microcarpa",
+      "https://trefle.io/api/v1/plants/161710"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_115",
+    "scientific_name": "Pachira aquatica",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Pachira+aquatica",
+      "https://trefle.io/api/v1/plants/105625"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_116",
+    "scientific_name": "Fatsia japonica",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Fatsia+japonica",
+      "https://trefle.io/api/v1/plants/257511"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_117",
+    "scientific_name": "Yucca gigantea",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Yucca+gigantea",
+      "https://trefle.io/api/v1/plants/202726"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_118",
+    "scientific_name": "Strelitzia nicolai",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Strelitzia+nicolai",
+      "https://trefle.io/api/v1/plants/150691"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_119",
+    "scientific_name": "Alpinia zerumbet",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Alpinia+zerumbet",
+      "https://trefle.io/api/v1/plants/91771",
+      "https://trefle.io/api/v1/species/91771"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_120",
+    "scientific_name": "Murraya paniculata",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Murraya+paniculata",
+      "https://trefle.io/api/v1/plants/118891"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_121",
+    "scientific_name": "Nyctanthes arbor-tristis",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Nyctanthes+arbor-tristis",
+      "https://trefle.io/api/v1/plants/217332",
+      "https://perenual.com/api/v2/species-list?q=Nyctanthes+arbor-tristis"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_122",
+    "scientific_name": "Crossandra infundibuliformis",
+    "water_need": "Medium",
+    "light_min": "Medium Light",
+    "light_max": "Medium Light",
+    "care_difficulty": null,
+    "growth_rate": "High",
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {
+      "water_need": "perenual",
+      "light_min": "perenual",
+      "light_max": "perenual",
+      "growth_rate": "perenual"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Crossandra+infundibuliformis",
+      "https://trefle.io/api/v1/plants/167074",
+      "https://trefle.io/api/v1/species/167074",
+      "https://perenual.com/api/v2/species-list?q=Crossandra+infundibuliformis",
+      "https://perenual.com/api/v2/species/details/2242"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": true,
+    "_perenual_cycle": "Perennial"
+  },
+  {
+    "plant_id": "plant_123",
+    "scientific_name": "Ixora coccinea",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Ixora+coccinea",
+      "https://trefle.io/api/v1/plants/53325",
+      "https://perenual.com/api/v2/species-list?q=Ixora+coccinea",
+      "https://perenual.com/api/v2/species/details/4452"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_124",
+    "scientific_name": "Cestrum nocturnum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Cestrum+nocturnum",
+      "https://trefle.io/api/v1/plants/267728"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_125",
+    "scientific_name": "Adenium obesum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Adenium+obesum",
+      "https://trefle.io/api/v1/plants/206030"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_126",
+    "scientific_name": "Coleus amboinicus",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Coleus+amboinicus",
+      "https://trefle.io/api/v1/plants/397896"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_127",
+    "scientific_name": "Jasminum grandiflorum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Jasminum+grandiflorum",
+      "https://trefle.io/api/v1/plants/216274"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_128",
+    "scientific_name": "Magnolia champaca",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Magnolia+champaca",
+      "https://trefle.io/api/v1/plants/58988"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_129",
+    "scientific_name": "Tabernaemontana divaricata",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Tabernaemontana+divaricata",
+      "https://trefle.io/api/v1/plants/85729"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_130",
+    "scientific_name": "Wrightia antidysenterica",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Wrightia+antidysenterica",
+      "https://trefle.io/api/v1/plants/90103"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_131",
+    "scientific_name": "Tecoma stans",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 6.5,
+    "preferred_ph_max": 8.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Tecoma+stans",
+      "https://trefle.io/api/v1/plants/209474"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_132",
+    "scientific_name": "Portulaca grandiflora",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Portulaca+grandiflora",
+      "https://trefle.io/api/v1/plants/129610"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_133",
+    "scientific_name": "Catharanthus roseus",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Catharanthus+roseus",
+      "https://trefle.io/api/v1/plants/218018",
+      "https://trefle.io/api/v1/species/218018"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_134",
+    "scientific_name": "Piper betle",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Piper+betle",
+      "https://trefle.io/api/v1/plants/126735"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_135",
+    "scientific_name": "Saraca asoca",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Saraca+asoca",
+      "https://trefle.io/api/v1/plants/44879"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_136",
+    "scientific_name": "Hoya kerrii",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Hoya+kerrii",
+      "https://trefle.io/api/v1/plants/195424"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_137",
+    "scientific_name": "Alocasia sanderiana",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Alocasia+sanderiana",
+      "https://trefle.io/api/v1/plants/251785"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_138",
+    "scientific_name": "Medinilla magnifica",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Medinilla+magnifica",
+      "https://trefle.io/api/v1/plants/283662"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_139",
+    "scientific_name": "Etlingera elatior",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Etlingera+elatior",
+      "https://trefle.io/api/v1/plants/109217"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_140",
+    "scientific_name": "Pandanus amaryllifolius",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Pandanus+amaryllifolius",
+      "https://trefle.io/api/v1/plants/195970"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_141",
+    "scientific_name": "Dendrobium nobile",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Dendrobium+nobile",
+      "https://trefle.io/api/v1/plants/248154"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_142",
+    "scientific_name": "Vanda coerulea",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Vanda+coerulea",
+      "https://trefle.io/api/v1/plants/89074"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_143",
+    "scientific_name": "Phalaenopsis amabilis",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Phalaenopsis+amabilis",
+      "https://trefle.io/api/v1/plants/68824"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_144",
+    "scientific_name": "Tacca chantrieri",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Tacca+chantrieri",
+      "https://trefle.io/api/v1/plants/152453"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_145",
+    "scientific_name": "Zingiber spectabile",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Zingiber+spectabile",
+      "https://trefle.io/api/v1/plants/164925"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_146",
+    "scientific_name": "Hellenia speciosa",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Hellenia+speciosa",
+      "https://trefle.io/api/v1/plants/358986"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_147",
+    "scientific_name": "Ruellia simplex",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Ruellia+simplex",
+      "https://trefle.io/api/v1/plants/106157"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_148",
+    "scientific_name": "Jatropha integerrima",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Jatropha+integerrima",
+      "https://trefle.io/api/v1/plants/53858"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_149",
+    "scientific_name": "Pseuderanthemum maculatum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Pseuderanthemum+maculatum",
+      "https://trefle.io/api/v1/plants/144542"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_150",
+    "scientific_name": "Excoecaria cochinchinensis",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Excoecaria+cochinchinensis",
+      "https://trefle.io/api/v1/plants/257184"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_151",
+    "scientific_name": "Mussaenda philippica",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Mussaenda+philippica",
+      "https://trefle.io/api/v1/plants/62779"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_152",
+    "scientific_name": "Digitalis purpurea",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": null,
+    "edible_parts": null,
+    "_sources": {},
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Digitalis+purpurea",
+      "https://trefle.io/api/v1/plants/173817",
+      "https://trefle.io/api/v1/species/173817"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_153",
+    "scientific_name": "Aquilegia vulgaris",
+    "water_need": null,
+    "light_min": "Low Light",
+    "light_max": "Medium Light",
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 7.0,
+    "preferred_ph_max": 7.5,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "light_min": "trefle",
+      "light_max": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Aquilegia+vulgaris",
+      "https://trefle.io/api/v1/plants/144925"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_154",
+    "scientific_name": "Campanula portenschlagiana",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Campanula+portenschlagiana",
+      "https://trefle.io/api/v1/plants/220416"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_155",
+    "scientific_name": "Helleborus niger",
+    "water_need": null,
+    "light_min": "Low Light",
+    "light_max": "Medium Light",
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 7.5,
+    "preferred_ph_max": 8.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "light_min": "trefle",
+      "light_max": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Helleborus+niger",
+      "https://trefle.io/api/v1/plants/193539"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_156",
+    "scientific_name": "Primula vulgaris",
+    "water_need": null,
+    "light_min": "Low Light",
+    "light_max": "Medium Light",
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 5.5,
+    "preferred_ph_max": 6.5,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "light_min": "trefle",
+      "light_max": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Primula+vulgaris",
+      "https://trefle.io/api/v1/plants/127600"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_157",
+    "scientific_name": "Eurychone rothschildiana",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Eurychone+rothschildiana",
+      "https://trefle.io/api/v1/plants/257093"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_158",
+    "scientific_name": "Lavandula stoechas",
+    "water_need": null,
+    "light_min": "Medium Light",
+    "light_max": "High",
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 4.5,
+    "preferred_ph_max": 5.0,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "light_min": "trefle",
+      "light_max": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Lavandula+stoechas",
+      "https://trefle.io/api/v1/plants/55289"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_159",
+    "scientific_name": "Pelargonium peltatum",
+    "water_need": null,
+    "light_min": null,
+    "light_max": null,
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": null,
+    "preferred_ph_max": null,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Pelargonium+peltatum",
+      "https://trefle.io/api/v1/plants/123190"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  },
+  {
+    "plant_id": "plant_160",
+    "scientific_name": "Wisteria sinensis",
+    "water_need": null,
+    "light_min": "Medium Light",
+    "light_max": "High",
+    "care_difficulty": null,
+    "growth_rate": null,
+    "absolute_temp_min_c": null,
+    "preferred_ph_min": 5.5,
+    "preferred_ph_max": 6.5,
+    "soil_texture": null,
+    "soil_drainage": null,
+    "humidity_pref": null,
+    "drought_tolerance": null,
+    "is_edible": 0,
+    "edible_parts": null,
+    "_sources": {
+      "is_edible": "trefle",
+      "light_min": "trefle",
+      "light_max": "trefle",
+      "preferred_ph_min": "trefle",
+      "preferred_ph_max": "trefle"
+    },
+    "_evidence_urls": [
+      "https://trefle.io/api/v1/plants/search?q=Wisteria+sinensis",
+      "https://trefle.io/api/v1/plants/52284"
+    ],
+    "_trefle_found": true,
+    "_perenual_found": false
+  }
+]

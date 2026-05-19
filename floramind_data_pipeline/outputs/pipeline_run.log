@@ -1,0 +1,263 @@
+2026-04-01 11:42:19,694 INFO PIPELINE START
+2026-04-01 11:42:19,695 INFO Project root: /Users/anshlehri/Desktop/personal/floramind_data_pipeline
+2026-04-01 11:42:19,695 INFO Workflow stages: taxonomy -> aliases
+2026-04-01 11:42:19,695 INFO Debug log file: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run.log
+2026-04-01 11:42:19,695 INFO STAGE SKIP [curate]: outside start/end window
+2026-04-01 11:42:19,695 INFO STAGE START [taxonomy]
+2026-04-01 11:42:19,695 INFO STAGE PARAMS [taxonomy]: {'input_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'verify_only': False}
+2026-04-01 11:43:13,990 INFO PIPELINE START
+2026-04-01 11:43:13,991 INFO Project root: /Users/anshlehri/Desktop/personal/floramind_data_pipeline
+2026-04-01 11:43:13,991 INFO Workflow stages: taxonomy -> taxonomy
+2026-04-01 11:43:13,991 INFO Debug log file: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run.log
+2026-04-01 11:43:13,991 INFO STAGE SKIP [curate]: outside start/end window
+2026-04-01 11:43:13,992 INFO STAGE START [taxonomy]
+2026-04-01 11:43:13,993 INFO STAGE PARAMS [taxonomy]: {'input_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'verify_only': False}
+2026-04-01 11:43:36,066 INFO STAGE END [taxonomy]: item0_rows=10, item1_rows=3, elapsed=22.07s
+2026-04-01 11:43:36,067 INFO STAGE SKIP [images]: outside start/end window
+2026-04-01 11:43:36,067 INFO STAGE SKIP [care]: outside start/end window
+2026-04-01 11:43:36,067 INFO STAGE SKIP [safety]: outside start/end window
+2026-04-01 11:43:36,067 INFO STAGE SKIP [geography]: outside start/end window
+2026-04-01 11:43:36,067 INFO STAGE SKIP [floramind]: outside start/end window
+2026-04-01 11:43:36,067 INFO STAGE SKIP [aliases]: outside start/end window
+2026-04-01 11:43:36,067 INFO STAGE SKIP [merge]: outside start/end window
+2026-04-01 11:43:36,067 INFO PIPELINE COMPLETE
+2026-04-01 11:43:36,068 INFO Run summary written: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run_summary.json
+2026-04-01 11:44:30,194 INFO PIPELINE START
+2026-04-01 11:44:30,194 INFO Project root: /Users/anshlehri/Desktop/personal/floramind_data_pipeline
+2026-04-01 11:44:30,194 INFO Workflow stages: taxonomy -> aliases
+2026-04-01 11:44:30,194 INFO Debug log file: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run.log
+2026-04-01 11:44:30,195 INFO STAGE SKIP [curate]: outside start/end window
+2026-04-01 11:44:30,195 INFO STAGE START [taxonomy]
+2026-04-01 11:44:30,195 INFO STAGE PARAMS [taxonomy]: {'input_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'verify_only': False}
+2026-04-01 11:45:34,975 INFO PIPELINE START
+2026-04-01 11:45:34,975 INFO Project root: /Users/anshlehri/Desktop/personal/floramind_data_pipeline
+2026-04-01 11:45:34,975 INFO Workflow stages: taxonomy -> aliases
+2026-04-01 11:45:34,976 INFO Debug log file: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run.log
+2026-04-01 11:45:34,976 INFO STAGE SKIP [curate]: outside start/end window
+2026-04-01 11:45:34,979 INFO STAGE START [taxonomy]
+2026-04-01 11:45:34,980 INFO STAGE PARAMS [taxonomy]: {'input_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'verify_only': False}
+2026-04-01 11:45:49,945 INFO STAGE END [taxonomy]: item0_rows=10, item1_rows=0, elapsed=14.97s
+2026-04-01 11:45:49,946 INFO STAGE START [images]
+2026-04-01 11:45:49,946 INFO STAGE PARAMS [images]: {'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'max_attempts': 3, 'min_width': 600, 'min_height': 600}
+2026-04-01 11:47:00,947 INFO STAGE END [images]: rows=10, elapsed=71.00s
+2026-04-01 11:47:00,947 INFO STAGE START [care]
+2026-04-01 11:47:00,948 INFO STAGE PARAMS [care]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'only_missing': False, 'skip_perenual': False, 'plant_id': None, 'trefle_token': 'usr-KpUDjiiVe0isfAvVPX3yRqOrCWidzyKGksEVoZXidoI', 'perenual_key': 'sk-LWAy6944c9ba640da14018', 'verify_only': False, 'exit_on_rate_limit': False}
+2026-04-01 11:47:30,493 INFO STAGE END [care]: rows=10, elapsed=29.55s
+2026-04-01 11:47:30,493 INFO STAGE START [safety]
+2026-04-01 11:47:30,493 INFO STAGE PARAMS [safety]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'lookup_output': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/aspca_lookup.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/safety.json', 'only_missing': False, 'plant_id': None, 'rebuild_lookup': False, 'test_mode': False, 'skip_test_gate': False, 'verify_only': False}
+2026-04-01 11:47:42,121 INFO STAGE END [safety]: item0_keys=2, item1_rows=10, elapsed=11.63s
+2026-04-01 11:47:42,121 INFO STAGE START [geography]
+2026-04-01 11:47:42,121 INFO STAGE PARAMS [geography]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'care_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/geography.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'anthropic_api_key': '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'}
+2026-04-01 11:48:15,207 INFO STAGE END [geography]: rows=10, elapsed=33.09s
+2026-04-01 11:48:15,207 INFO STAGE START [floramind]
+2026-04-01 11:48:15,207 INFO STAGE PARAMS [floramind]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'care_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/floramind_fields.json', 'validation_output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/validation_report.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'skip_6c': False, 'batch_size_6a': 5, 'batch_size_6b_global': 10, 'anthropic_api_key': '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'}
+2026-04-01 11:49:03,174 INFO STAGE END [floramind]: rows=10, elapsed=47.97s
+2026-04-01 11:49:03,174 INFO STAGE START [aliases]
+2026-04-01 11:49:03,174 INFO STAGE PARAMS [aliases]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/aliases.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'skip_claude': False, 'anthropic_api_key': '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'}
+2026-04-01 11:49:48,645 INFO STAGE END [aliases]: rows=10, elapsed=45.47s
+2026-04-01 11:49:48,645 INFO STAGE SKIP [merge]: outside start/end window
+2026-04-01 11:49:48,645 INFO PIPELINE COMPLETE
+2026-04-01 11:49:48,647 INFO Run summary written: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run_summary.json
+2026-04-01 11:54:16,045 INFO PIPELINE START
+2026-04-01 11:54:16,045 INFO Project root: /Users/anshlehri/Desktop/personal/floramind_data_pipeline
+2026-04-01 11:54:16,045 INFO Workflow stages: taxonomy -> aliases
+2026-04-01 11:54:16,045 INFO Debug log file: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run.log
+2026-04-01 11:54:16,045 INFO STAGE SKIP [curate]: outside start/end window
+2026-04-01 11:54:16,046 INFO STAGE START [taxonomy]
+2026-04-01 11:54:16,046 INFO STAGE PARAMS [taxonomy]: {'input_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'verify_only': False}
+2026-04-01 11:54:43,168 INFO STAGE END [taxonomy]: item0_rows=20, item1_rows=2, elapsed=27.12s
+2026-04-01 11:54:43,169 INFO STAGE START [images]
+2026-04-01 11:54:43,169 INFO STAGE PARAMS [images]: {'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'max_attempts': 3, 'min_width': 600, 'min_height': 600}
+2026-04-01 11:55:52,824 INFO STAGE END [images]: rows=20, elapsed=69.65s
+2026-04-01 11:55:52,824 INFO STAGE START [care]
+2026-04-01 11:55:52,824 INFO STAGE PARAMS [care]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'only_missing': False, 'skip_perenual': False, 'plant_id': None, 'trefle_token': 'usr-KpUDjiiVe0isfAvVPX3yRqOrCWidzyKGksEVoZXidoI', 'perenual_key': 'sk-LWAy6944c9ba640da14018', 'verify_only': False, 'exit_on_rate_limit': False}
+2026-04-01 11:56:30,935 INFO STAGE END [care]: rows=20, elapsed=38.11s
+2026-04-01 11:56:30,936 INFO STAGE START [safety]
+2026-04-01 11:56:30,936 INFO STAGE PARAMS [safety]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'lookup_output': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/aspca_lookup.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/safety.json', 'only_missing': False, 'plant_id': None, 'rebuild_lookup': False, 'test_mode': False, 'skip_test_gate': False, 'verify_only': False}
+2026-04-01 11:56:31,047 INFO STAGE END [safety]: item0_keys=2, item1_rows=20, elapsed=0.11s
+2026-04-01 11:56:31,047 INFO STAGE START [geography]
+2026-04-01 11:56:31,047 INFO STAGE PARAMS [geography]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'care_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/geography.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'anthropic_api_key': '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'}
+2026-04-01 11:57:04,825 INFO STAGE END [geography]: rows=20, elapsed=33.78s
+2026-04-01 11:57:04,826 INFO STAGE START [floramind]
+2026-04-01 11:57:04,826 INFO STAGE PARAMS [floramind]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'care_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/floramind_fields.json', 'validation_output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/validation_report.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'skip_6c': False, 'batch_size_6a': 5, 'batch_size_6b_global': 10, 'anthropic_api_key': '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'}
+2026-04-01 11:57:52,723 INFO STAGE END [floramind]: rows=20, elapsed=47.90s
+2026-04-01 11:57:52,723 INFO STAGE START [aliases]
+2026-04-01 11:57:52,723 INFO STAGE PARAMS [aliases]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/aliases.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'skip_claude': False, 'anthropic_api_key': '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'}
+2026-04-01 11:58:36,349 INFO STAGE END [aliases]: rows=20, elapsed=43.63s
+2026-04-01 11:58:36,350 INFO STAGE SKIP [merge]: outside start/end window
+2026-04-01 11:58:36,350 INFO PIPELINE COMPLETE
+2026-04-01 11:58:36,371 INFO Run summary written: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run_summary.json
+2026-04-01 12:09:22,619 INFO PIPELINE START
+2026-04-01 12:09:22,619 INFO Project root: /Users/anshlehri/Desktop/personal/floramind_data_pipeline
+2026-04-01 12:09:22,619 INFO Workflow stages: taxonomy -> aliases
+2026-04-01 12:09:22,619 INFO Debug log file: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run.log
+2026-04-01 12:09:22,619 INFO STAGE SKIP [curate]: outside start/end window
+2026-04-01 12:09:22,620 INFO STAGE START [taxonomy]
+2026-04-01 12:09:22,620 INFO STAGE PARAMS [taxonomy]: {'input_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'verify_only': False}
+2026-04-01 12:10:16,298 INFO STAGE END [taxonomy]: item0_rows=40, item1_rows=4, elapsed=53.68s
+2026-04-01 12:10:16,298 INFO STAGE START [images]
+2026-04-01 12:10:16,298 INFO STAGE PARAMS [images]: {'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'max_attempts': 3, 'min_width': 600, 'min_height': 600}
+2026-04-01 12:12:29,798 INFO STAGE END [images]: rows=40, elapsed=133.50s
+2026-04-01 12:12:29,798 INFO STAGE START [care]
+2026-04-01 12:12:29,798 INFO STAGE PARAMS [care]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'only_missing': False, 'skip_perenual': False, 'plant_id': None, 'trefle_token': 'usr-KpUDjiiVe0isfAvVPX3yRqOrCWidzyKGksEVoZXidoI', 'perenual_key': 'sk-LWAy6944c9ba640da14018', 'verify_only': False, 'exit_on_rate_limit': False}
+2026-04-01 12:13:38,535 INFO STAGE END [care]: rows=40, elapsed=68.74s
+2026-04-01 12:13:38,536 INFO STAGE START [safety]
+2026-04-01 12:13:38,536 INFO STAGE PARAMS [safety]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'lookup_output': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/aspca_lookup.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/safety.json', 'only_missing': False, 'plant_id': None, 'rebuild_lookup': False, 'test_mode': False, 'skip_test_gate': False, 'verify_only': False}
+2026-04-01 12:13:38,751 INFO STAGE END [safety]: item0_keys=2, item1_rows=40, elapsed=0.22s
+2026-04-01 12:13:38,752 INFO STAGE START [geography]
+2026-04-01 12:13:38,752 INFO STAGE PARAMS [geography]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'care_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/geography.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'anthropic_api_key': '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'}
+2026-04-01 12:14:45,136 INFO STAGE END [geography]: rows=40, elapsed=66.38s
+2026-04-01 12:14:45,137 INFO STAGE START [floramind]
+2026-04-01 12:14:45,137 INFO STAGE PARAMS [floramind]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'care_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/floramind_fields.json', 'validation_output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/validation_report.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'skip_6c': False, 'batch_size_6a': 5, 'batch_size_6b_global': 10, 'anthropic_api_key': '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'}
+2026-04-01 12:16:19,123 INFO STAGE END [floramind]: rows=40, elapsed=94.00s
+2026-04-01 12:16:19,123 INFO STAGE START [aliases]
+2026-04-01 12:16:19,123 INFO STAGE PARAMS [aliases]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/aliases.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'skip_claude': False, 'anthropic_api_key': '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'}
+2026-04-01 12:17:57,813 INFO STAGE END [aliases]: rows=40, elapsed=98.69s
+2026-04-01 12:17:57,813 INFO STAGE SKIP [merge]: outside start/end window
+2026-04-01 12:17:57,813 INFO PIPELINE COMPLETE
+2026-04-01 12:17:57,816 INFO Run summary written: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run_summary.json
+2026-04-01 12:21:36,016 INFO PIPELINE START
+2026-04-01 12:21:36,016 INFO Project root: /Users/anshlehri/Desktop/personal/floramind_data_pipeline
+2026-04-01 12:21:36,016 INFO Workflow stages: taxonomy -> aliases
+2026-04-01 12:21:36,016 INFO Debug log file: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run.log
+2026-04-01 12:21:36,016 INFO STAGE SKIP [curate]: outside start/end window
+2026-04-01 12:21:36,017 INFO STAGE START [taxonomy]
+2026-04-01 12:21:36,017 INFO STAGE PARAMS [taxonomy]: {'input_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'verify_only': False}
+2026-04-01 12:22:28,767 INFO STAGE END [taxonomy]: item0_rows=60, item1_rows=7, elapsed=52.75s
+2026-04-01 12:22:28,768 INFO STAGE START [images]
+2026-04-01 12:22:28,768 INFO STAGE PARAMS [images]: {'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'max_attempts': 3, 'min_width': 600, 'min_height': 600}
+2026-04-01 12:24:49,282 INFO STAGE END [images]: rows=60, elapsed=140.52s
+2026-04-01 12:24:49,283 INFO STAGE START [care]
+2026-04-01 12:24:49,283 INFO STAGE PARAMS [care]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'only_missing': False, 'skip_perenual': False, 'plant_id': None, 'trefle_token': 'usr-KpUDjiiVe0isfAvVPX3yRqOrCWidzyKGksEVoZXidoI', 'perenual_key': 'sk-LWAy6944c9ba640da14018', 'verify_only': False, 'exit_on_rate_limit': False}
+2026-04-01 12:25:55,993 INFO STAGE END [care]: rows=60, elapsed=66.71s
+2026-04-01 12:25:55,993 INFO STAGE START [safety]
+2026-04-01 12:25:55,993 INFO STAGE PARAMS [safety]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'lookup_output': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/aspca_lookup.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/safety.json', 'only_missing': False, 'plant_id': None, 'rebuild_lookup': False, 'test_mode': False, 'skip_test_gate': False, 'verify_only': False}
+2026-04-01 12:25:56,203 INFO STAGE END [safety]: item0_keys=2, item1_rows=60, elapsed=0.21s
+2026-04-01 12:25:56,203 INFO STAGE START [geography]
+2026-04-01 12:25:56,203 INFO STAGE PARAMS [geography]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'care_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/geography.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'anthropic_api_key': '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'}
+2026-04-01 12:27:02,649 INFO STAGE END [geography]: rows=60, elapsed=66.45s
+2026-04-01 12:27:02,649 INFO STAGE START [floramind]
+2026-04-01 12:27:02,649 INFO STAGE PARAMS [floramind]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'care_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/floramind_fields.json', 'validation_output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/validation_report.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'skip_6c': False, 'batch_size_6a': 5, 'batch_size_6b_global': 10, 'anthropic_api_key': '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'}
+2026-04-01 12:28:35,655 INFO STAGE END [floramind]: rows=60, elapsed=93.01s
+2026-04-01 12:28:35,655 INFO STAGE START [aliases]
+2026-04-01 12:28:35,655 INFO STAGE PARAMS [aliases]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/aliases.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'skip_claude': False, 'anthropic_api_key': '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'}
+2026-04-01 12:30:07,275 INFO STAGE END [aliases]: rows=60, elapsed=91.62s
+2026-04-01 12:30:07,276 INFO STAGE SKIP [merge]: outside start/end window
+2026-04-01 12:30:07,276 INFO PIPELINE COMPLETE
+2026-04-01 12:30:07,277 INFO Run summary written: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run_summary.json
+2026-04-01 12:33:23,302 INFO PIPELINE START
+2026-04-01 12:33:23,302 INFO Project root: /Users/anshlehri/Desktop/personal/floramind_data_pipeline
+2026-04-01 12:33:23,302 INFO Workflow stages: taxonomy -> aliases
+2026-04-01 12:33:23,302 INFO Debug log file: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run.log
+2026-04-01 12:33:23,302 INFO STAGE SKIP [curate]: outside start/end window
+2026-04-01 12:33:23,303 INFO STAGE START [taxonomy]
+2026-04-01 12:33:23,303 INFO STAGE PARAMS [taxonomy]: {'input_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'verify_only': False}
+2026-04-01 12:34:18,220 INFO STAGE END [taxonomy]: item0_rows=80, item1_rows=15, elapsed=54.92s
+2026-04-01 12:34:18,221 INFO STAGE START [images]
+2026-04-01 12:34:18,221 INFO STAGE PARAMS [images]: {'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'max_attempts': 3, 'min_width': 600, 'min_height': 600}
+2026-04-01 12:36:44,886 INFO STAGE END [images]: rows=80, elapsed=146.67s
+2026-04-01 12:36:44,887 INFO STAGE START [care]
+2026-04-01 12:36:44,887 INFO STAGE PARAMS [care]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'only_missing': False, 'skip_perenual': False, 'plant_id': None, 'trefle_token': 'usr-KpUDjiiVe0isfAvVPX3yRqOrCWidzyKGksEVoZXidoI', 'perenual_key': 'sk-LWAy6944c9ba640da14018', 'verify_only': False, 'exit_on_rate_limit': False}
+2026-04-01 12:37:47,115 INFO STAGE END [care]: rows=80, elapsed=62.23s
+2026-04-01 12:37:47,117 INFO STAGE START [safety]
+2026-04-01 12:37:47,117 INFO STAGE PARAMS [safety]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'lookup_output': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/aspca_lookup.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/safety.json', 'only_missing': False, 'plant_id': None, 'rebuild_lookup': False, 'test_mode': False, 'skip_test_gate': False, 'verify_only': False}
+2026-04-01 12:37:47,407 INFO STAGE END [safety]: item0_keys=2, item1_rows=80, elapsed=0.29s
+2026-04-01 12:37:47,408 INFO STAGE START [geography]
+2026-04-01 12:37:47,408 INFO STAGE PARAMS [geography]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'care_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/geography.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'anthropic_api_key': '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'}
+2026-04-01 12:38:54,287 INFO STAGE END [geography]: rows=80, elapsed=66.88s
+2026-04-01 12:38:54,287 INFO STAGE START [floramind]
+2026-04-01 12:38:54,287 INFO STAGE PARAMS [floramind]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'care_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/floramind_fields.json', 'validation_output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/validation_report.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'skip_6c': False, 'batch_size_6a': 5, 'batch_size_6b_global': 10, 'anthropic_api_key': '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'}
+2026-04-01 12:40:29,453 INFO STAGE END [floramind]: rows=80, elapsed=95.17s
+2026-04-01 12:40:29,453 INFO STAGE START [aliases]
+2026-04-01 12:40:29,453 INFO STAGE PARAMS [aliases]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/aliases.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'skip_claude': False, 'anthropic_api_key': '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'}
+2026-04-01 12:42:04,586 INFO STAGE END [aliases]: rows=80, elapsed=95.13s
+2026-04-01 12:42:04,586 INFO STAGE SKIP [merge]: outside start/end window
+2026-04-01 12:42:04,586 INFO PIPELINE COMPLETE
+2026-04-01 12:42:04,588 INFO Run summary written: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run_summary.json
+2026-04-01 13:55:48,400 INFO PIPELINE START
+2026-04-01 13:55:48,400 INFO Project root: /Users/anshlehri/Desktop/personal/floramind_data_pipeline
+2026-04-01 13:55:48,400 INFO Workflow stages: taxonomy -> aliases
+2026-04-01 13:55:48,400 INFO Debug log file: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run.log
+2026-04-01 13:55:48,400 INFO STAGE SKIP [curate]: outside start/end window
+2026-04-01 13:55:48,401 INFO STAGE START [taxonomy]
+2026-04-01 13:55:48,401 INFO STAGE PARAMS [taxonomy]: {'input_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'verify_only': False}
+2026-04-01 13:57:35,155 INFO STAGE END [taxonomy]: item0_rows=120, item1_rows=19, elapsed=106.75s
+2026-04-01 13:57:35,155 INFO STAGE START [images]
+2026-04-01 13:57:35,155 INFO STAGE PARAMS [images]: {'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'max_attempts': 3, 'min_width': 600, 'min_height': 600}
+2026-04-01 14:02:24,572 INFO STAGE END [images]: rows=120, elapsed=289.41s
+2026-04-01 14:02:24,573 INFO STAGE START [care]
+2026-04-01 14:02:24,573 INFO STAGE PARAMS [care]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'only_missing': False, 'skip_perenual': False, 'plant_id': None, 'trefle_token': 'usr-KpUDjiiVe0isfAvVPX3yRqOrCWidzyKGksEVoZXidoI', 'perenual_key': 'sk-LWAy6944c9ba640da14018', 'verify_only': False, 'exit_on_rate_limit': False}
+2026-04-01 14:04:48,601 INFO STAGE END [care]: rows=120, elapsed=144.03s
+2026-04-01 14:04:48,602 INFO STAGE START [safety]
+2026-04-01 14:04:48,602 INFO STAGE PARAMS [safety]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'lookup_output': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/aspca_lookup.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/safety.json', 'only_missing': False, 'plant_id': None, 'rebuild_lookup': False, 'test_mode': False, 'skip_test_gate': False, 'verify_only': False}
+2026-04-01 14:04:48,967 INFO STAGE END [safety]: item0_keys=2, item1_rows=120, elapsed=0.36s
+2026-04-01 14:04:48,967 INFO STAGE START [geography]
+2026-04-01 14:04:48,967 INFO STAGE PARAMS [geography]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'care_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/geography.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'anthropic_api_key': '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'}
+2026-04-01 14:08:37,919 INFO STAGE END [geography]: rows=120, elapsed=228.95s
+2026-04-01 14:08:37,919 INFO STAGE START [floramind]
+2026-04-01 14:08:37,919 INFO STAGE PARAMS [floramind]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'care_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/floramind_fields.json', 'validation_output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/validation_report.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'skip_6c': False, 'batch_size_6a': 5, 'batch_size_6b_global': 10, 'anthropic_api_key': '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'}
+2026-04-01 14:11:58,883 INFO STAGE END [floramind]: rows=120, elapsed=200.98s
+2026-04-01 14:11:58,884 INFO STAGE START [aliases]
+2026-04-01 14:11:58,884 INFO STAGE PARAMS [aliases]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/aliases.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'skip_claude': False, 'anthropic_api_key': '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'}
+2026-04-01 14:15:11,548 INFO STAGE END [aliases]: rows=120, elapsed=192.66s
+2026-04-01 14:15:11,549 INFO STAGE SKIP [merge]: outside start/end window
+2026-04-01 14:15:11,549 INFO PIPELINE COMPLETE
+2026-04-01 14:15:11,551 INFO Run summary written: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run_summary.json
+2026-04-01 14:26:46,746 INFO PIPELINE START
+2026-04-01 14:26:46,746 INFO Project root: /Users/anshlehri/Desktop/personal/floramind_data_pipeline
+2026-04-01 14:26:46,746 INFO Workflow stages: taxonomy -> aliases
+2026-04-01 14:26:46,746 INFO Debug log file: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run.log
+2026-04-01 14:26:46,746 INFO STAGE SKIP [curate]: outside start/end window
+2026-04-01 14:26:46,747 INFO STAGE START [taxonomy]
+2026-04-01 14:26:46,747 INFO STAGE PARAMS [taxonomy]: {'input_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'verify_only': False}
+2026-04-01 14:28:41,532 INFO STAGE END [taxonomy]: item0_rows=160, item1_rows=24, elapsed=114.78s
+2026-04-01 14:28:41,532 INFO STAGE START [images]
+2026-04-01 14:28:41,533 INFO STAGE PARAMS [images]: {'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'max_attempts': 3, 'min_width': 600, 'min_height': 600}
+2026-04-01 14:33:45,474 INFO STAGE END [images]: rows=160, elapsed=303.94s
+2026-04-01 14:33:45,475 INFO STAGE START [care]
+2026-04-01 14:33:45,475 INFO STAGE PARAMS [care]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'only_missing': False, 'skip_perenual': False, 'plant_id': None, 'trefle_token': 'usr-KpUDjiiVe0isfAvVPX3yRqOrCWidzyKGksEVoZXidoI', 'perenual_key': 'sk-LWAy6944c9ba640da14018', 'verify_only': False, 'exit_on_rate_limit': False}
+2026-04-01 14:36:01,532 INFO STAGE END [care]: rows=160, elapsed=136.06s
+2026-04-01 14:36:01,533 INFO STAGE START [safety]
+2026-04-01 14:36:01,533 INFO STAGE PARAMS [safety]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'lookup_output': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/aspca_lookup.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/safety.json', 'only_missing': False, 'plant_id': None, 'rebuild_lookup': False, 'test_mode': False, 'skip_test_gate': False, 'verify_only': False}
+2026-04-01 14:36:02,264 INFO STAGE END [safety]: item0_keys=2, item1_rows=160, elapsed=0.73s
+2026-04-01 14:36:02,265 INFO STAGE START [geography]
+2026-04-01 14:36:02,265 INFO STAGE PARAMS [geography]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'care_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/geography.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'anthropic_api_key': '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'}
+2026-04-01 14:38:18,022 INFO STAGE END [geography]: rows=160, elapsed=135.76s
+2026-04-01 14:38:18,023 INFO STAGE START [floramind]
+2026-04-01 14:38:18,023 INFO STAGE PARAMS [floramind]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'care_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/floramind_fields.json', 'validation_output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/validation_report.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'skip_6c': False, 'batch_size_6a': 5, 'batch_size_6b_global': 10, 'anthropic_api_key': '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'}
+2026-04-01 14:44:39,293 INFO STAGE END [floramind]: rows=160, elapsed=381.27s
+2026-04-01 14:44:39,294 INFO STAGE START [aliases]
+2026-04-01 14:44:39,294 INFO STAGE PARAMS [aliases]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/aliases.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'skip_claude': False, 'anthropic_api_key': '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'}
+2026-04-01 14:47:53,023 INFO STAGE END [aliases]: rows=160, elapsed=193.73s
+2026-04-01 14:47:53,023 INFO STAGE SKIP [merge]: outside start/end window
+2026-04-01 14:47:53,024 INFO PIPELINE COMPLETE
+2026-04-01 14:47:53,025 INFO Run summary written: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run_summary.json
+2026-04-01 14:50:45,775 INFO PIPELINE START
+2026-04-01 14:50:45,775 INFO Project root: /Users/anshlehri/Desktop/personal/floramind_data_pipeline
+2026-04-01 14:50:45,777 INFO Workflow stages: taxonomy -> aliases
+2026-04-01 14:50:45,777 INFO Debug log file: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run.log
+2026-04-01 14:50:45,777 INFO STAGE SKIP [curate]: outside start/end window
+2026-04-01 14:50:45,786 INFO STAGE START [taxonomy]
+2026-04-01 14:50:45,786 INFO STAGE PARAMS [taxonomy]: {'input_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'verify_only': False}
+2026-04-01 14:52:42,029 INFO STAGE END [taxonomy]: item0_rows=198, item1_rows=28, elapsed=116.24s
+2026-04-01 14:52:42,029 INFO STAGE START [images]
+2026-04-01 14:52:42,029 INFO STAGE PARAMS [images]: {'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'only_missing': False, 'plant_id': None, 'max_attempts': 3, 'min_width': 600, 'min_height': 600}
+2026-04-01 14:58:04,252 INFO STAGE END [images]: rows=198, elapsed=322.22s
+2026-04-01 14:58:04,253 INFO STAGE START [care]
+2026-04-01 14:58:04,253 INFO STAGE PARAMS [care]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'only_missing': False, 'skip_perenual': False, 'plant_id': None, 'trefle_token': 'usr-KpUDjiiVe0isfAvVPX3yRqOrCWidzyKGksEVoZXidoI', 'perenual_key': 'sk-LWAy6944c9ba640da14018', 'verify_only': False, 'exit_on_rate_limit': False}
+2026-04-01 15:00:08,449 INFO STAGE END [care]: rows=198, elapsed=124.20s
+2026-04-01 15:00:08,450 INFO STAGE START [safety]
+2026-04-01 15:00:08,450 INFO STAGE PARAMS [safety]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'lookup_output': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/aspca_lookup.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/safety.json', 'only_missing': False, 'plant_id': None, 'rebuild_lookup': False, 'test_mode': False, 'skip_test_gate': False, 'verify_only': False}
+2026-04-01 15:00:09,088 INFO STAGE END [safety]: item0_keys=2, item1_rows=198, elapsed=0.64s
+2026-04-01 15:00:09,088 INFO STAGE START [geography]
+2026-04-01 15:00:09,088 INFO STAGE PARAMS [geography]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'care_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/geography.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'anthropic_api_key': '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'}
+2026-04-01 15:02:18,595 INFO STAGE END [geography]: rows=198, elapsed=129.51s
+2026-04-01 15:02:18,595 INFO STAGE START [floramind]
+2026-04-01 15:02:18,595 INFO STAGE PARAMS [floramind]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'care_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/floramind_fields.json', 'validation_output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/validation_report.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'skip_6c': False, 'batch_size_6a': 5, 'batch_size_6b_global': 10, 'anthropic_api_key': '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'}
+2026-04-01 15:08:18,988 INFO STAGE END [floramind]: rows=198, elapsed=360.49s
+2026-04-01 15:08:18,989 INFO STAGE START [aliases]
+2026-04-01 15:08:18,989 INFO STAGE PARAMS [aliases]: {'plant_list_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/plant_list/plant_list.json', 'taxonomy_input': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/taxonomy/taxonomy.json', 'output_path': '/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/aliases.json', 'only_missing': False, 'plant_id': None, 'verify_only': False, 'skip_claude': False, 'anthropic_api_key': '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'}
+2026-04-01 15:11:33,412 INFO STAGE END [aliases]: rows=198, elapsed=194.43s
+2026-04-01 15:11:33,413 INFO STAGE SKIP [merge]: outside start/end window
+2026-04-01 15:11:33,413 INFO PIPELINE COMPLETE
+2026-04-01 15:11:33,414 INFO Run summary written: /Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/pipeline_run_summary.json

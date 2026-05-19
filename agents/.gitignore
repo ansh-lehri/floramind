@@ -1,0 +1,7 @@
+image_analyser
+image_processor_tool
+clients
+*.jpg
+*.tar.gz
+.pytest_cache
+**/__pycache__

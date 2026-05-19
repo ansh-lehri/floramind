@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+02_images/images/
+**/checkpoint.json
+*.tmp
+.pytest_cache/
+error_log.json
+conflicts.json

@@ -1,0 +1,51 @@
+Metadata-Version: 2.4
+Name: config-loader
+Version: 0.1.0
+Summary: Portable dynamic config loader for files, env, and runtime maps with thread-safe snapshots.
+Author: config-loader
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: PyYAML>=6.0
+Requires-Dist: tomli>=2.0; python_version < "3.11"
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0.0; extra == "dev"
+Requires-Dist: pytest-cov>=5.0.0; extra == "dev"
+
+# config-loader
+
+A portable dynamic config loader package for instance-based services, container workloads, and Kubernetes pods.
+
+## Highlights
+- Load from files, environment variables, and in-memory maps.
+- Supports `.config`, `.yaml`, `.yml`, `.txt`, `.json`, `.toml`, `.ini`, `.env`.
+- Deterministic multi-source merge with deep merge semantics.
+- Dynamic value resolution with `${...}` references.
+- Thread-safe immutable snapshots with atomic reloads.
+- Works for sync, async, and multithreaded code.
+- No logging dependency in current scope.
+
+## Quick Example
+```python
+from config_loader import ConfigLoader, FileSource, EnvSource
+
+loader = ConfigLoader(
+    sources=[
+        FileSource("./base.yaml"),
+        FileSource("./override.config"),
+        EnvSource(prefix="APP_", delimiter="__"),
+    ]
+)
+
+snapshot = loader.load()
+print(snapshot.get("db.host"))
+```
+
+## Development
+```bash
+cd /Users/anshlehri/Desktop/personal/config_loader_pkg
+python3 -m pytest
+```
+
+## Examples
+See runnable examples in:
+- `examples/README.md`

@@ -1,0 +1,1816 @@
+{
+  "summary": {
+    "total_plants": 198,
+    "auto_load": 198,
+    "load_with_note": 0,
+    "manual_review": 0,
+    "do_not_load": 0,
+    "flag_counts": {
+      "6c_inconsistency": 11,
+      "no_image": 1,
+      "toxicity_kids_no": 130,
+      "unknown_toxicity": 115
+    }
+  },
+  "flags": [
+    {
+      "plant_id": "plant_004",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_006",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_007",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_008",
+      "flag_type": "6c_inconsistency",
+      "issues": [
+        "Contradictory edibility: is_edible=1 but edible_parts is empty array"
+      ]
+    },
+    {
+      "plant_id": "plant_010",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_011",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_012",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_012",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_013",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_014",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_014",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_015",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_016",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_016",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_017",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_018",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_018",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_020",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_024",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_025",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_027",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_027",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_028",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_028",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_032",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_032",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_033",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_034",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_035",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_036",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_037",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_039",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_040",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_041",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_042",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_043",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_044",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_045",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_046",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_046",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_046",
+      "flag_type": "6c_inconsistency",
+      "issues": [
+        "Hanging/support inconsistency: hanging_required=0 but plant has trailing/cascading growth habit and suitable_placements includes 'hanging'; should have hanging_required=1 for proper display"
+      ]
+    },
+    {
+      "plant_id": "plant_047",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_049",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_049",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_050",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_050",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_051",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_051",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_052",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_052",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_053",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_053",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_054",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_054",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_055",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_056",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_056",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_057",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_057",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_058",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_058",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_059",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_060",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_060",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_061",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_061",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_062",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_063",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_063",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_064",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_064",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_065",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_066",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_067",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_068",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_068",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_069",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_070",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_070",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_071",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_071",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_072",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_072",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_073",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_075",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_076",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_078",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_079",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_079",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_080",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_080",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_081",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_081",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_082",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_082",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_083",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_084",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_084",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_085",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_085",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_086",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_086",
+      "flag_type": "6c_inconsistency",
+      "issues": [
+        "Placement impossibility: Large-leaved spreading plant (min_clearance_width_cm=60) with suitable_placements limited to ['shelf', 'tabletop', 'corner'] — shelf and tabletop are typically too small for a 60cm wide plant."
+      ]
+    },
+    {
+      "plant_id": "plant_087",
+      "flag_type": "6c_inconsistency",
+      "issues": [
+        "Placement impossibility: Large-leaved plant (min_clearance_width_cm=50) with suitable_placements limited to ['tabletop', 'shelf', 'corner', 'bathroom'] — tabletop and shelf are typically too small for a 50cm wide plant."
+      ]
+    },
+    {
+      "plant_id": "plant_088",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_088",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_089",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_089",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_090",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_091",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_093",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_093",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_094",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_094",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_095",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_096",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_096",
+      "flag_type": "6c_inconsistency",
+      "issues": [
+        "is_edible=0 but description states 'prized for culinary and medicinal use' - data inconsistency"
+      ]
+    },
+    {
+      "plant_id": "plant_097",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_097",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_098",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_098",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_099",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_099",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_101",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_102",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_103",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_104",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_104",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_105",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_106",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_107",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_108",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_109",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_110",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_111",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_112",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_113",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_114",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_115",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_116",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_117",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_117",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_118",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_118",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_119",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_119",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_120",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_120",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_121",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_121",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_121",
+      "flag_type": "no_image",
+      "issues": [
+        "image_url is missing"
+      ]
+    },
+    {
+      "plant_id": "plant_122",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_122",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_123",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_124",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_126",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_127",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_127",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_128",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_128",
+      "flag_type": "6c_inconsistency",
+      "issues": [
+        "Placement impossibility: Large tree (min_clearance_width_cm=200cm) with mature size incompatible with suitable_placements=['garden', 'corner', 'balcony']; tree requires substantial space unsuitable for typical balconies or corners"
+      ]
+    },
+    {
+      "plant_id": "plant_130",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_130",
+      "flag_type": "6c_inconsistency",
+      "issues": [
+        "Description mismatch: Plant named 'Arctic Snow' but described as native to Sri Lanka and suitable for warm climates; 'Arctic' in name contradicts tropical/warm climate origin and care requirements"
+      ]
+    },
+    {
+      "plant_id": "plant_131",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_131",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_132",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_134",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_134",
+      "flag_type": "6c_inconsistency",
+      "issues": [
+        "Hanging/support inconsistency: hanging_required=0 but 'hanging' is in suitable_placements"
+      ]
+    },
+    {
+      "plant_id": "plant_135",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_135",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_136",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_137",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_138",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_139",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_139",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_140",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_141",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_141",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_142",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_142",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_143",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_144",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_145",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_146",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_147",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_147",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_148",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_149",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_150",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_151",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_153",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_154",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_154",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_156",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_157",
+      "flag_type": "6c_inconsistency",
+      "issues": [
+        "Hanging/support inconsistency: hanging_required=1 but 'hanging' is in suitable_placements (consistent, no issue)"
+      ]
+    },
+    {
+      "plant_id": "plant_158",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_158",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_159",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_160",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_161",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_162",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_163",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_163",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_164",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_165",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_165",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_166",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_167",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_167",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_168",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_168",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_169",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_169",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_170",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_171",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_171",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_172",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_172",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_173",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_173",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_174",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_175",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_176",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_176",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_176",
+      "flag_type": "6c_inconsistency",
+      "issues": [
+        "Placement impossibility: min_clearance_width_cm=200.0 cm (6.5 ft) is incompatible with suitable_placements=['garden', 'corner', 'balcony']; 'balcony' is too restrictive for a plant requiring 200 cm clearance"
+      ]
+    },
+    {
+      "plant_id": "plant_177",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_178",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_179",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_179",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_180",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_180",
+      "flag_type": "6c_inconsistency",
+      "issues": [
+        "Hanging/support inconsistency: climbing_support_required=1 but 'hanging' is in suitable_placements; plant requires climbing support, not hanging placement"
+      ]
+    },
+    {
+      "plant_id": "plant_182",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_182",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_183",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_183",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_184",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_184",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_185",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_186",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_186",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_187",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_187",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_188",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_188",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_189",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_189",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_190",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_191",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_191",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_192",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_192",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_193",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_193",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_194",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_195",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_196",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_197",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    },
+    {
+      "plant_id": "plant_197",
+      "flag_type": "toxicity_kids_no",
+      "issues": [
+        "toxicity_to_kids is \"No\"; review recommended"
+      ]
+    },
+    {
+      "plant_id": "plant_198",
+      "flag_type": "unknown_toxicity",
+      "issues": [
+        "toxicity_to_cats/toxicity_to_dogs includes Unknown"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+You are helping FloraMind build a plant alias table.
+
+For this plant:
+- scientific_name: {scientific_name}
+- common_name: {common_name}
+- region: {region}
+
+Task:
+List only well-known cultivar names and trade names for this exact plant.
+Do not list old scientific names. Do not list generic care phrases.
+
+Return a pure JSON array with objects shaped exactly as:
+[
+  {
+    "alias": "Thai Constellation",
+    "locale": "en-general",
+    "alias_type": "cultivar"
+  }
+]
+
+Rules:
+- alias_type must be one of: cultivar, trade_name
+- locale must be one of: en-IN, en-GB, en-US, en-AU, en-general
+- Use concise alias strings, no extra commentary.
+- Do not duplicate aliases.
+- If an alias is uncertain, omit it.
+- Return [] if you do not know cultivar or trade names for this plant.
+
+A null is correct and expected. A guessed value is a critical error.

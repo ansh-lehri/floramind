@@ -1,0 +1,16 @@
+Review these plant records for obvious inconsistencies.
+
+Check for:
+1. Care inconsistencies: cactus or succulent with High water_need or High humidity_pref.
+   Bog/aquatic plant with drought_tolerance=High.
+2. Placement impossibilities: plant with mature size traits incompatible with only ['desk'] or ['tabletop'].
+3. Outdoor climate mismatch: tropical plant including 'cold'; arctic/cold-only plants including 'tropical'.
+4. Hanging/support inconsistency: hanging_required=1 but 'hanging' not in suitable_placements.
+
+Do NOT modify any values. Only report issues.
+Return JSON array in this shape:
+[{"plant_id":"plant_001","issues":["issue text"]}]
+Empty issues array means no problems found.
+
+Plants:
+{plants_json}

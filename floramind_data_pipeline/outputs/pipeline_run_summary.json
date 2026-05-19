@@ -1,0 +1,117 @@
+{
+  "status": "success",
+  "generated_at": "2026-04-01T09:41:33Z",
+  "config": {
+    "input_path": "/Users/anshlehri/Desktop/personal/floramind_data_pipeline/curated_plant_list.json",
+    "skip_curation": false,
+    "strict_curation": false,
+    "only_missing": false,
+    "plant_id": null,
+    "start_from": "taxonomy",
+    "end_at": "aliases",
+    "outputs": {
+      "images": "/Users/anshlehri/Desktop/personal/floramind_data_pipeline/images/image_index.json",
+      "care": "/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/care.json",
+      "safety": "/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/safety.json",
+      "geography": "/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/geography.json",
+      "floramind": "/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/floramind_fields.json",
+      "aliases": "/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/aliases.json",
+      "final_data": "/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/final_data.json",
+      "final_aliases": "/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/final_aliases.json",
+      "final_validation": "/Users/anshlehri/Desktop/personal/floramind_data_pipeline/outputs/final_validation_report.json"
+    }
+  },
+  "stages": [
+    {
+      "stage": "curate",
+      "status": "skipped",
+      "started_at": "2026-04-01T09:20:45Z",
+      "finished_at": "2026-04-01T09:20:45Z",
+      "duration_seconds": 0.0,
+      "details": {
+        "reason": "outside_start_end_window"
+      }
+    },
+    {
+      "stage": "taxonomy",
+      "status": "completed",
+      "started_at": "2026-04-01T09:20:45Z",
+      "finished_at": "2026-04-01T09:22:42Z",
+      "duration_seconds": 116.243,
+      "details": {
+        "result": "item0_rows=198, item1_rows=28"
+      }
+    },
+    {
+      "stage": "images",
+      "status": "completed",
+      "started_at": "2026-04-01T09:22:42Z",
+      "finished_at": "2026-04-01T09:28:04Z",
+      "duration_seconds": 322.222,
+      "details": {
+        "result": "rows=198"
+      }
+    },
+    {
+      "stage": "care",
+      "status": "completed",
+      "started_at": "2026-04-01T09:28:04Z",
+      "finished_at": "2026-04-01T09:30:08Z",
+      "duration_seconds": 124.196,
+      "details": {
+        "result": "rows=198"
+      }
+    },
+    {
+      "stage": "safety",
+      "status": "completed",
+      "started_at": "2026-04-01T09:30:08Z",
+      "finished_at": "2026-04-01T09:30:09Z",
+      "duration_seconds": 0.638,
+      "details": {
+        "result": "item0_keys=2, item1_rows=198"
+      }
+    },
+    {
+      "stage": "geography",
+      "status": "completed",
+      "started_at": "2026-04-01T09:30:09Z",
+      "finished_at": "2026-04-01T09:32:18Z",
+      "duration_seconds": 129.506,
+      "details": {
+        "result": "rows=198"
+      }
+    },
+    {
+      "stage": "floramind",
+      "status": "completed",
+      "started_at": "2026-04-01T09:32:18Z",
+      "finished_at": "2026-04-01T09:38:18Z",
+      "duration_seconds": 360.486,
+      "details": {
+        "result": "rows=198"
+      }
+    },
+    {
+      "stage": "aliases",
+      "status": "completed",
+      "started_at": "2026-04-01T09:38:18Z",
+      "finished_at": "2026-04-01T09:41:33Z",
+      "duration_seconds": 194.425,
+      "details": {
+        "result": "rows=198"
+      }
+    },
+    {
+      "stage": "merge",
+      "status": "skipped",
+      "started_at": "2026-04-01T09:41:33Z",
+      "finished_at": "2026-04-01T09:41:33Z",
+      "duration_seconds": 0.0,
+      "details": {
+        "reason": "outside_start_end_window"
+      }
+    }
+  ],
+  "error": null
+}

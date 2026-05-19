@@ -1,0 +1,4781 @@
+[
+  {
+    "plant_id": "plant_161",
+    "scientific_name": "Clematis montana",
+    "availability_regions": [
+      "europe",
+      "australia",
+      "north_america"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 687,
+      "australia": 200,
+      "south_asia": 316,
+      "north_america": 58,
+      "southeast_asia": 27
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Clematis+montana&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_162",
+    "scientific_name": "Lonicera periclymenum",
+    "availability_regions": [
+      "europe",
+      "north_america",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 522279,
+      "north_america": 619,
+      "australia": 129
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Lonicera+periclymenum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_163",
+    "scientific_name": "Eryngium bourgatii",
+    "availability_regions": [
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 10245,
+      "north_america": 13,
+      "australia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Eryngium+bourgatii&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_164",
+    "scientific_name": "Agapanthus africanus",
+    "availability_regions": [
+      "australia",
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 127,
+      "north_america": 109,
+      "europe": 70,
+      "southeast_asia": 3,
+      "south_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Agapanthus+africanus&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_165",
+    "scientific_name": "Olea europaea",
+    "availability_regions": [
+      "europe",
+      "australia",
+      "north_america"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 210464,
+      "australia": 21701,
+      "north_america": 2286,
+      "south_asia": 201,
+      "southeast_asia": 6
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Olea+europaea&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_166",
+    "scientific_name": "Citrus × limon",
+    "availability_regions": [
+      "europe",
+      "north_america",
+      "australia",
+      "asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 757,
+      "north_america": 691,
+      "australia": 196,
+      "south_asia": 129,
+      "southeast_asia": 108
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Citrus+%C3%97+limon&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_167",
+    "scientific_name": "Echinacea pallida",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 6075,
+      "europe": 70
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Echinacea+pallida&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_168",
+    "scientific_name": "Rudbeckia hirta",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 60779,
+      "europe": 5457,
+      "australia": 17,
+      "south_asia": 3,
+      "southeast_asia": 3
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Rudbeckia+hirta&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_169",
+    "scientific_name": "Monarda didyma",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 8487,
+      "europe": 199,
+      "australia": 4
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Monarda+didyma&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_170",
+    "scientific_name": "Asclepias tuberosa",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 58875,
+      "europe": 118,
+      "australia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Asclepias+tuberosa&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_171",
+    "scientific_name": "Phlox paniculata",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 14154,
+      "europe": 1810,
+      "australia": 13,
+      "south_asia": 3,
+      "southeast_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Phlox+paniculata&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_172",
+    "scientific_name": "Coreopsis grandiflora",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 3809,
+      "europe": 1264,
+      "australia": 4,
+      "south_asia": 4,
+      "southeast_asia": 3
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Coreopsis+grandiflora&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_173",
+    "scientific_name": "Gaillardia × grandiflora",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 551,
+      "north_america": 188,
+      "australia": 28,
+      "south_asia": 1,
+      "southeast_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Gaillardia+%C3%97+grandiflora&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_174",
+    "scientific_name": "Heuchera americana",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 6837,
+      "europe": 36,
+      "australia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Heuchera+americana&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_175",
+    "scientific_name": "Ilex verticillata",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 28723,
+      "europe": 27,
+      "australia": 3
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Ilex+verticillata&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_176",
+    "scientific_name": "Hamamelis virginiana",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 40093,
+      "europe": 137,
+      "australia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Hamamelis+virginiana&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_177",
+    "scientific_name": "Baptisia australis",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 6225,
+      "europe": 48,
+      "australia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Baptisia+australis&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_178",
+    "scientific_name": "Agave americana",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "europe",
+      "australia",
+      "south_asia"
+    ],
+    "gbif_occurrence_signal": {
+      "europe": 16439,
+      "north_america": 3967,
+      "australia": 1312,
+      "south_asia": 81,
+      "southeast_asia": 9
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Agave+americana&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_179",
+    "scientific_name": "Dasylirion wheeleri",
+    "availability_regions": [
+      "north_america"
+    ],
+    "outdoor_suitable_climates": [
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 5752,
+      "europe": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Dasylirion+wheeleri&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_180",
+    "scientific_name": "Mandevilla sanderi",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 21,
+      "europe": 4,
+      "australia": 3,
+      "southeast_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Mandevilla+sanderi&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_181",
+    "scientific_name": "Lantana camara subsp. glandulosissima",
+    "availability_regions": [
+      "north_america"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "north_america",
+      "australia",
+      "pacific_islands"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 166
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Lantana+camara+subsp.+glandulosissima&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_182",
+    "scientific_name": "Salvia guaranitica",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 52,
+      "europe": 20,
+      "australia": 16
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Salvia+guaranitica&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_183",
+    "scientific_name": "Grevillea robusta",
+    "availability_regions": [
+      "australia",
+      "north_america",
+      "europe",
+      "south_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "tropical",
+      "arid"
+    ],
+    "invasive_in_regions": [
+      "south_africa",
+      "south_asia"
+    ],
+    "gbif_occurrence_signal": {
+      "australia": 6171,
+      "north_america": 1978,
+      "south_asia": 562,
+      "europe": 742,
+      "southeast_asia": 44
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Grevillea+robusta&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_184",
+    "scientific_name": "Banksia integrifolia",
+    "availability_regions": [
+      "australia",
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 16284,
+      "north_america": 30,
+      "europe": 43
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Banksia+integrifolia&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_185",
+    "scientific_name": "Melaleuca citrina",
+    "availability_regions": [
+      "australia",
+      "north_america"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {},
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Melaleuca+citrina&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_186",
+    "scientific_name": "Leptospermum scoparium",
+    "availability_regions": [
+      "Australia",
+      "New Zealand",
+      "Europe",
+      "North America"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 22849,
+      "europe": 386,
+      "north_america": 347,
+      "south_asia": 9,
+      "southeast_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Leptospermum+scoparium&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_187",
+    "scientific_name": "Westringia fruticosa",
+    "availability_regions": [
+      "Australia",
+      "North America"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 2936,
+      "north_america": 39,
+      "europe": 29
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Westringia+fruticosa&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_188",
+    "scientific_name": "Syzygium smithii",
+    "availability_regions": [
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 13638,
+      "north_america": 40,
+      "europe": 5,
+      "south_asia": 1,
+      "southeast_asia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Syzygium+smithii&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_189",
+    "scientific_name": "Correa reflexa",
+    "availability_regions": [
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 21501,
+      "north_america": 23,
+      "europe": 21
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Correa+reflexa&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_190",
+    "scientific_name": "Hardenbergia violacea",
+    "availability_regions": [
+      "Australia",
+      "North America"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 38624,
+      "north_america": 39,
+      "europe": 12,
+      "southeast_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Hardenbergia+violacea&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_191",
+    "scientific_name": "Brachyscome multifida",
+    "availability_regions": [
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 3714,
+      "north_america": 12
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Brachyscome+multifida&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_192",
+    "scientific_name": "Scaevola aemula",
+    "availability_regions": [
+      "australia",
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 1877,
+      "north_america": 53,
+      "europe": 62,
+      "southeast_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Scaevola+aemula&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_193",
+    "scientific_name": "Anigozanthos flavidus",
+    "availability_regions": [
+      "australia",
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 774,
+      "north_america": 6,
+      "europe": 9
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Anigozanthos+flavidus&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_194",
+    "scientific_name": "Doryanthes excelsa",
+    "availability_regions": [
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 4973,
+      "north_america": 4,
+      "europe": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Doryanthes+excelsa&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_195",
+    "scientific_name": "Coleus argentatus",
+    "availability_regions": [
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 221,
+      "north_america": 21,
+      "europe": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Coleus+argentatus&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_196",
+    "scientific_name": "Acacia conniana",
+    "availability_regions": [
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 109
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Acacia+conniana&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_197",
+    "scientific_name": "Lomandra longifolia",
+    "availability_regions": [
+      "australia",
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 77883,
+      "north_america": 15,
+      "europe": 4
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Lomandra+longifolia&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_198",
+    "scientific_name": "Chrysocephalum apiculatum",
+    "availability_regions": [
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 31127,
+      "north_america": 7,
+      "europe": 4
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Chrysocephalum+apiculatum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_001",
+    "scientific_name": "Monstera deliciosa",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [
+      "Australia",
+      "Hawaii"
+    ],
+    "gbif_occurrence_signal": {
+      "australia": 1320,
+      "north_america": 1515,
+      "europe": 67,
+      "south_asia": 53,
+      "southeast_asia": 54
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Monstera+deliciosa&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_002",
+    "scientific_name": "Epipremnum aureum",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [
+      "Hawaii",
+      "Florida",
+      "Australia",
+      "Southeast Asia"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 2422,
+      "south_asia": 382,
+      "southeast_asia": 811,
+      "australia": 91,
+      "europe": 13
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Epipremnum+aureum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_003",
+    "scientific_name": "Dracaena trifasciata",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 360,
+      "north_america": 431,
+      "south_asia": 191,
+      "southeast_asia": 186,
+      "europe": 67
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Dracaena+trifasciata&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_004",
+    "scientific_name": "Ficus lyrata",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 302,
+      "north_america": 110,
+      "australia": 28,
+      "south_asia": 17,
+      "southeast_asia": 37
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Ficus+lyrata&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_005",
+    "scientific_name": "Spathiphyllum wallisii",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 94,
+      "southeast_asia": 39,
+      "south_asia": 9,
+      "europe": 10,
+      "australia": 5
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Spathiphyllum+wallisii&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_006",
+    "scientific_name": "Zamioculcas zamiifolia",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Asia",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 38,
+      "europe": 29,
+      "south_asia": 6,
+      "southeast_asia": 4,
+      "australia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Zamioculcas+zamiifolia&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_007",
+    "scientific_name": "Chlorophytum comosum",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Asia",
+      "Australia",
+      "Africa"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "Australia"
+    ],
+    "gbif_occurrence_signal": {
+      "australia": 1503,
+      "europe": 154,
+      "north_america": 79,
+      "south_asia": 17,
+      "southeast_asia": 8
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Chlorophytum+comosum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_008",
+    "scientific_name": "Dracaena reflexa var. angustifolia",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Asia",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 51,
+      "australia": 28,
+      "southeast_asia": 13,
+      "europe": 13
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Dracaena+reflexa+var.+angustifolia&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_009",
+    "scientific_name": "Philodendron hederaceum var. oxycardium",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 33,
+      "southeast_asia": 3,
+      "australia": 2,
+      "europe": 3
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Philodendron+hederaceum+var.+oxycardium&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_010",
+    "scientific_name": "Ficus elastica",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Asia",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 1132,
+      "north_america": 319,
+      "southeast_asia": 339,
+      "australia": 163,
+      "south_asia": 153
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Ficus+elastica&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_011",
+    "scientific_name": "Alocasia zebrina",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Southeast Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 36,
+      "australia": 4
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Alocasia+zebrina&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_012",
+    "scientific_name": "Goeppertia orbifolia",
+    "availability_regions": [
+      "North America",
+      "Europe"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 5,
+      "europe": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Goeppertia+orbifolia&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_013",
+    "scientific_name": "Maranta leuconeura",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Southeast Asia",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 71,
+      "southeast_asia": 16,
+      "europe": 7,
+      "south_asia": 4
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Maranta+leuconeura&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_014",
+    "scientific_name": "Pilea peperomioides",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 11,
+      "north_america": 2,
+      "australia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Pilea+peperomioides&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_015",
+    "scientific_name": "Tradescantia zebrina",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Southeast Asia",
+      "South Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "Australia",
+      "Southeast Asia",
+      "South Asia"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 1504,
+      "australia": 321,
+      "southeast_asia": 283,
+      "south_asia": 103,
+      "europe": 65
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Tradescantia+zebrina&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_016",
+    "scientific_name": "Asplenium nidus",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "australia",
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 1927,
+      "north_america": 459,
+      "australia": 364,
+      "south_asia": 133,
+      "europe": 39
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Asplenium+nidus&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_017",
+    "scientific_name": "Nephrolepis exaltata",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "australia",
+      "hawaii"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 1990,
+      "europe": 109,
+      "southeast_asia": 47,
+      "south_asia": 48,
+      "australia": 21
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Nephrolepis+exaltata&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_018",
+    "scientific_name": "Adiantum raddianum",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "australia",
+      "south_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 1184,
+      "australia": 900,
+      "europe": 332,
+      "south_asia": 145,
+      "southeast_asia": 53
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Adiantum+raddianum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_019",
+    "scientific_name": "Dracaena fragrans",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "southeast_asia",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 298,
+      "europe": 155,
+      "southeast_asia": 319,
+      "south_asia": 60,
+      "australia": 54
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Dracaena+fragrans&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_020",
+    "scientific_name": "Heptapleurum arboricola",
+    "availability_regions": [
+      "north_america",
+      "australia",
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "australia",
+      "hawaii"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 266,
+      "australia": 198,
+      "southeast_asia": 81,
+      "south_asia": 16,
+      "europe": 5
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Heptapleurum+arboricola&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_021",
+    "scientific_name": "Dieffenbachia seguine",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Southeast Asia",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 448,
+      "southeast_asia": 587,
+      "south_asia": 55,
+      "australia": 26,
+      "europe": 42
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Dieffenbachia+seguine&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_022",
+    "scientific_name": "Aglaonema commutatum",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Southeast Asia",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 190,
+      "north_america": 104,
+      "europe": 12,
+      "south_asia": 11,
+      "australia": 6
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Aglaonema+commutatum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_023",
+    "scientific_name": "Syngonium podophyllum",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Southeast Asia",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [
+      "Australia",
+      "Southeast Asia"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 2485,
+      "australia": 272,
+      "southeast_asia": 189,
+      "south_asia": 57,
+      "europe": 20
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Syngonium+podophyllum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_024",
+    "scientific_name": "Hoya carnosa",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Southeast Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 82,
+      "australia": 22,
+      "europe": 33,
+      "south_asia": 13,
+      "southeast_asia": 31
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Hoya+carnosa&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_025",
+    "scientific_name": "Peperomia obtusifolia",
+    "availability_regions": [
+      "North America",
+      "Europe"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 1853,
+      "europe": 5,
+      "south_asia": 2,
+      "australia": 2,
+      "southeast_asia": 3
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Peperomia+obtusifolia&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_026",
+    "scientific_name": "Anthurium andraeanum",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Southeast Asia",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 40,
+      "south_asia": 31,
+      "southeast_asia": 58,
+      "australia": 3,
+      "europe": 6
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Anthurium+andraeanum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_027",
+    "scientific_name": "Begonia maculata",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 84,
+      "south_asia": 6,
+      "europe": 13,
+      "australia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Begonia+maculata&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_028",
+    "scientific_name": "Ctenanthe burle-marxii",
+    "availability_regions": [
+      "North America",
+      "Europe"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 18,
+      "southeast_asia": 5,
+      "europe": 3
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Ctenanthe+burle-marxii&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_029",
+    "scientific_name": "Philodendron bipinnatifidum",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "Australia"
+    ],
+    "gbif_occurrence_signal": {
+      "australia": 98,
+      "north_america": 8,
+      "europe": 4,
+      "southeast_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Philodendron+bipinnatifidum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_030",
+    "scientific_name": "Monstera adansonii",
+    "availability_regions": [
+      "North America",
+      "Europe"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 90,
+      "europe": 39,
+      "south_asia": 8,
+      "southeast_asia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Monstera+adansonii&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_031",
+    "scientific_name": "Scindapsus pictus",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 402,
+      "north_america": 10,
+      "australia": 3,
+      "south_asia": 2,
+      "europe": 3
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Scindapsus+pictus&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_032",
+    "scientific_name": "Dracaena sanderiana",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Asia",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 25,
+      "southeast_asia": 45,
+      "south_asia": 15,
+      "europe": 16,
+      "australia": 6
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Dracaena+sanderiana&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_033",
+    "scientific_name": "Codiaeum variegatum",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Asia",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 1547,
+      "australia": 629,
+      "north_america": 424,
+      "south_asia": 292,
+      "europe": 129
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Codiaeum+variegatum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_034",
+    "scientific_name": "Chamaedorea elegans",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 849,
+      "europe": 5,
+      "australia": 3,
+      "south_asia": 1,
+      "southeast_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Chamaedorea+elegans&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_035",
+    "scientific_name": "Chrysalidocarpus lutescens",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Asia",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "south_asia": 184,
+      "north_america": 209,
+      "southeast_asia": 154,
+      "australia": 39,
+      "europe": 5
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Chrysalidocarpus+lutescens&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_036",
+    "scientific_name": "Howea forsteriana",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 662,
+      "north_america": 23,
+      "europe": 7,
+      "south_asia": 2,
+      "southeast_asia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Howea+forsteriana&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_037",
+    "scientific_name": "Rhapis excelsa",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Asia",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 112,
+      "southeast_asia": 188,
+      "south_asia": 35,
+      "europe": 25,
+      "australia": 3
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Rhapis+excelsa&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_038",
+    "scientific_name": "Asparagus setaceus",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Africa"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "Australia",
+      "New Zealand",
+      "United States"
+    ],
+    "gbif_occurrence_signal": {
+      "australia": 1983,
+      "north_america": 1710,
+      "europe": 366,
+      "south_asia": 22,
+      "southeast_asia": 32
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Asparagus+setaceus&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_039",
+    "scientific_name": "Crassula sarmentosa var. sarmentosa",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 96
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Crassula+sarmentosa+var.+sarmentosa&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_040",
+    "scientific_name": "Aloe vera",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Asia",
+      "Australia",
+      "Africa"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 1366,
+      "europe": 867,
+      "south_asia": 231,
+      "australia": 124,
+      "southeast_asia": 125
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Aloe+vera&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_041",
+    "scientific_name": "Echeveria elegans",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 90,
+      "australia": 3,
+      "europe": 4,
+      "south_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Echeveria+elegans&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_042",
+    "scientific_name": "Haworthiopsis fasciata",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "South Africa"
+    ],
+    "outdoor_suitable_climates": [
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 12,
+      "europe": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Haworthiopsis+fasciata&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_043",
+    "scientific_name": "Sedum morganianum",
+    "availability_regions": [
+      "North America",
+      "Europe"
+    ],
+    "outdoor_suitable_climates": [
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 49,
+      "europe": 5,
+      "south_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Sedum+morganianum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_044",
+    "scientific_name": "Sempervivum tectorum",
+    "availability_regions": [
+      "Europe",
+      "North America",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 33310,
+      "north_america": 110,
+      "australia": 3
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Sempervivum+tectorum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_045",
+    "scientific_name": "Kalanchoe blossfeldiana",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Asia",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 100,
+      "europe": 39,
+      "south_asia": 14,
+      "southeast_asia": 15,
+      "australia": 4
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Kalanchoe+blossfeldiana&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_046",
+    "scientific_name": "Curio rowleyanus",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 13,
+      "europe": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Curio+rowleyanus&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_047",
+    "scientific_name": "Lithops salicola",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {},
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Lithops+salicola&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_048",
+    "scientific_name": "Euphorbia tirucalli",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "australia",
+      "south_asia",
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "arid"
+    ],
+    "invasive_in_regions": [
+      "australia"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 303,
+      "south_asia": 218,
+      "europe": 127,
+      "australia": 53,
+      "southeast_asia": 128
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Euphorbia+tirucalli&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_049",
+    "scientific_name": "Pachyphytum oviferum",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 31,
+      "europe": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Pachyphytum+oviferum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_050",
+    "scientific_name": "Aeonium arboreum",
+    "availability_regions": [
+      "europe",
+      "north_america",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 3655,
+      "australia": 477,
+      "north_america": 276
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Aeonium+arboreum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_051",
+    "scientific_name": "Opuntia microdasys",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "Australia"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 1398,
+      "europe": 464,
+      "australia": 245,
+      "south_asia": 3
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Opuntia+microdasys&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_052",
+    "scientific_name": "Stenocereus griseus",
+    "availability_regions": [
+      "North America"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 317,
+      "europe": 3
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Stenocereus+griseus&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_053",
+    "scientific_name": "Mammillaria elongata",
+    "availability_regions": [
+      "North America",
+      "Europe"
+    ],
+    "outdoor_suitable_climates": [
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 357,
+      "europe": 10,
+      "australia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Mammillaria+elongata&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_054",
+    "scientific_name": "Gymnocalycium mihanovichii",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 3,
+      "north_america": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Gymnocalycium+mihanovichii&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_055",
+    "scientific_name": "Schlumbergera truncata",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 48,
+      "europe": 18,
+      "australia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Schlumbergera+truncata&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_056",
+    "scientific_name": "Portulacaria afra",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "arid",
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 249,
+      "australia": 65,
+      "north_america": 67,
+      "south_asia": 6
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Portulacaria+afra&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_057",
+    "scientific_name": "Senecio herreianus",
+    "availability_regions": [
+      "North America",
+      "Europe"
+    ],
+    "outdoor_suitable_climates": [
+      "arid",
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Senecio+herreianus&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_058",
+    "scientific_name": "Pelargonium zonale",
+    "availability_regions": [
+      "Europe",
+      "North America",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 270,
+      "north_america": 52,
+      "australia": 2,
+      "southeast_asia": 1,
+      "south_asia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Pelargonium+zonale&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_059",
+    "scientific_name": "Petunia × atkinsiana",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 1845,
+      "north_america": 1211,
+      "australia": 85,
+      "south_asia": 17,
+      "southeast_asia": 6
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Petunia+%C3%97+atkinsiana&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_060",
+    "scientific_name": "Calibrachoa parviflora",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 3361,
+      "europe": 210,
+      "australia": 53,
+      "south_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Calibrachoa+parviflora&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_061",
+    "scientific_name": "Lobelia erinus",
+    "availability_regions": [
+      "Europe",
+      "North America",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 8393,
+      "north_america": 634,
+      "australia": 358,
+      "south_asia": 3,
+      "southeast_asia": 4
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Lobelia+erinus&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_062",
+    "scientific_name": "Impatiens walleriana",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Southeast Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 1180,
+      "australia": 335,
+      "southeast_asia": 497,
+      "south_asia": 157,
+      "europe": 174
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Impatiens+walleriana&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_063",
+    "scientific_name": "Begonia cucullata var. hookeri",
+    "availability_regions": [
+      "North America"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 352,
+      "south_asia": 38,
+      "australia": 45,
+      "southeast_asia": 48,
+      "europe": 35
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Begonia+cucullata+var.+hookeri&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_064",
+    "scientific_name": "Fuchsia × standishii",
+    "availability_regions": [
+      "Europe",
+      "North America"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 121,
+      "north_america": 27,
+      "south_asia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Fuchsia+%C3%97+standishii&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_065",
+    "scientific_name": "Lavandula angustifolia",
+    "availability_regions": [
+      "Europe",
+      "North America",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 46517,
+      "north_america": 410,
+      "australia": 62,
+      "south_asia": 5
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Lavandula+angustifolia&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_066",
+    "scientific_name": "Salvia rosmarinus",
+    "availability_regions": [
+      "Europe",
+      "North America",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 411066,
+      "north_america": 840,
+      "australia": 433,
+      "southeast_asia": 52,
+      "south_asia": 18
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Salvia+rosmarinus&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_067",
+    "scientific_name": "Ocimum basilicum",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Asia",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 1444,
+      "europe": 827,
+      "south_asia": 248,
+      "southeast_asia": 388,
+      "australia": 101
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Ocimum+basilicum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_068",
+    "scientific_name": "Mentha spicata",
+    "availability_regions": [
+      "Europe",
+      "North America",
+      "Australia",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [
+      "North America",
+      "Australia"
+    ],
+    "gbif_occurrence_signal": {
+      "europe": 19887,
+      "north_america": 5213,
+      "australia": 656,
+      "south_asia": 92,
+      "southeast_asia": 25
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Mentha+spicata&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_069",
+    "scientific_name": "Thymus vulgaris",
+    "availability_regions": [
+      "Europe",
+      "North America",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 117812,
+      "australia": 298,
+      "north_america": 141,
+      "south_asia": 6,
+      "southeast_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Thymus+vulgaris&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_070",
+    "scientific_name": "Viola × wittrockiana",
+    "availability_regions": [
+      "Europe",
+      "North America",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 1905,
+      "north_america": 176,
+      "australia": 95,
+      "south_asia": 5
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Viola+%C3%97+wittrockiana&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_071",
+    "scientific_name": "Tagetes erecta",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Asia",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 4249,
+      "europe": 3126,
+      "south_asia": 414,
+      "australia": 134,
+      "southeast_asia": 178
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Tagetes+erecta&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_072",
+    "scientific_name": "Glandularia × hybrida",
+    "availability_regions": [
+      "North America",
+      "Europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 154,
+      "europe": 237,
+      "south_asia": 6,
+      "southeast_asia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Glandularia+%C3%97+hybrida&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_073",
+    "scientific_name": "Dimorphotheca ecklonis",
+    "availability_regions": [
+      "Australia",
+      "Europe",
+      "North America"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 737,
+      "europe": 530,
+      "north_america": 158,
+      "south_asia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Dimorphotheca+ecklonis&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_074",
+    "scientific_name": "Hedera helix",
+    "availability_regions": [
+      "Europe",
+      "North America",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [
+      "North America",
+      "Australia",
+      "New Zealand"
+    ],
+    "gbif_occurrence_signal": {
+      "europe": 907133,
+      "north_america": 32892,
+      "australia": 6981,
+      "south_asia": 30,
+      "southeast_asia": 7
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Hedera+helix&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_075",
+    "scientific_name": "Coleus scutellarioides",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Asia",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 1147,
+      "southeast_asia": 1206,
+      "north_america": 411,
+      "south_asia": 190,
+      "europe": 90
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Coleus+scutellarioides&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_076",
+    "scientific_name": "Strelitzia reginae",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 266,
+      "north_america": 167,
+      "australia": 81,
+      "south_asia": 12,
+      "southeast_asia": 6
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Strelitzia+reginae&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_077",
+    "scientific_name": "Colocasia esculenta",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "North America",
+      "Australia"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 5892,
+      "australia": 1078,
+      "south_asia": 638,
+      "southeast_asia": 1215,
+      "europe": 442
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Colocasia+esculenta&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_078",
+    "scientific_name": "Musa acuminata",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 565,
+      "southeast_asia": 1272,
+      "north_america": 393,
+      "south_asia": 209,
+      "europe": 176
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Musa+acuminata&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_079",
+    "scientific_name": "Plumeria rubra",
+    "availability_regions": [
+      "North America",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 5015,
+      "south_asia": 1903,
+      "southeast_asia": 245,
+      "australia": 12,
+      "europe": 19
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Plumeria+rubra&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_080",
+    "scientific_name": "Phragmanthera capitata",
+    "availability_regions": [],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {},
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Phragmanthera+capitata&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_081",
+    "scientific_name": "Bougainvillea glabra",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "South Asia",
+      "Southeast Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "Australia",
+      "Pacific Islands"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 871,
+      "europe": 508,
+      "south_asia": 92,
+      "australia": 94,
+      "southeast_asia": 59
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Bougainvillea+glabra&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_082",
+    "scientific_name": "Heliconia psittacorum",
+    "availability_regions": [
+      "North America",
+      "Southeast Asia",
+      "South Asia",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 763,
+      "southeast_asia": 552,
+      "south_asia": 155,
+      "australia": 54,
+      "europe": 4
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Heliconia+psittacorum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_083",
+    "scientific_name": "Alocasia macrorrhizos",
+    "availability_regions": [
+      "North America",
+      "Southeast Asia",
+      "Australia",
+      "South Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [
+      "Pacific Islands",
+      "Australia"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 309,
+      "southeast_asia": 641,
+      "australia": 83,
+      "south_asia": 81,
+      "europe": 13
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Alocasia+macrorrhizos&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_084",
+    "scientific_name": "Guzmania lingulata",
+    "availability_regions": [
+      "North America",
+      "Europe"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 48,
+      "europe": 5,
+      "southeast_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Guzmania+lingulata&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_085",
+    "scientific_name": "Tillandsia ionantha",
+    "availability_regions": [
+      "North America",
+      "Europe"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 1489,
+      "europe": 14,
+      "southeast_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Tillandsia+ionantha&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_086",
+    "scientific_name": "Philodendron gloriosum",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Southeast Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 35,
+      "southeast_asia": 8,
+      "europe": 3
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Philodendron+gloriosum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_087",
+    "scientific_name": "Caladium bicolor",
+    "availability_regions": [
+      "North America",
+      "South Asia",
+      "Southeast Asia",
+      "Europe"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "south_asia": 779,
+      "southeast_asia": 545,
+      "north_america": 248,
+      "australia": 30,
+      "europe": 13
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Caladium+bicolor&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_088",
+    "scientific_name": "Rosa chinensis",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 510,
+      "south_asia": 28,
+      "europe": 79,
+      "australia": 35,
+      "southeast_asia": 18
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Rosa+chinensis&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_089",
+    "scientific_name": "Hydrangea macrophylla",
+    "availability_regions": [
+      "Europe",
+      "North America",
+      "Australia",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 4170,
+      "australia": 952,
+      "north_america": 484,
+      "south_asia": 62,
+      "southeast_asia": 18
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Hydrangea+macrophylla&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_090",
+    "scientific_name": "Gardenia jasminoides",
+    "availability_regions": [
+      "North America",
+      "Southeast Asia",
+      "South Asia",
+      "Europe"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 239,
+      "south_asia": 68,
+      "southeast_asia": 154,
+      "australia": 20,
+      "europe": 11
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Gardenia+jasminoides&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_091",
+    "scientific_name": "Chrysanthemum × morifolium",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "australia",
+      "east_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 391,
+      "europe": 63,
+      "southeast_asia": 7,
+      "australia": 9,
+      "south_asia": 6
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Chrysanthemum+%C3%97+morifolium&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_092",
+    "scientific_name": "Cyclamen persicum",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 142,
+      "north_america": 58,
+      "australia": 20,
+      "south_asia": 4
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Cyclamen+persicum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_093",
+    "scientific_name": "Echinacea purpurea",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 14654,
+      "europe": 726,
+      "australia": 4,
+      "south_asia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Echinacea+purpurea&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_094",
+    "scientific_name": "Hemerocallis fulva",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "australia",
+      "east_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [
+      "north_america",
+      "europe",
+      "australia"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 12341,
+      "europe": 9703,
+      "south_asia": 66,
+      "australia": 72,
+      "southeast_asia": 7
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Hemerocallis+fulva&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_095",
+    "scientific_name": "Hosta plantaginea",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "east_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 502,
+      "europe": 173
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Hosta+plantaginea&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_096",
+    "scientific_name": "Salvia officinalis",
+    "availability_regions": [
+      "Europe",
+      "North America",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 25184,
+      "north_america": 1362,
+      "australia": 45,
+      "south_asia": 5
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Salvia+officinalis&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_097",
+    "scientific_name": "Cenchrus setaceus",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "arid",
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "Hawaii",
+      "Australia",
+      "South Africa",
+      "California"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 13884,
+      "europe": 3342,
+      "australia": 2679,
+      "southeast_asia": 34,
+      "south_asia": 13
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Cenchrus+setaceus&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_098",
+    "scientific_name": "Buxus sempervirens",
+    "availability_regions": [
+      "Europe",
+      "North America",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 147060,
+      "north_america": 799,
+      "australia": 122,
+      "south_asia": 39,
+      "southeast_asia": 8
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Buxus+sempervirens&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_099",
+    "scientific_name": "Jasminum sambac",
+    "availability_regions": [
+      "South Asia",
+      "Southeast Asia",
+      "North America"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "south_asia": 522,
+      "southeast_asia": 265,
+      "north_america": 227,
+      "europe": 16,
+      "australia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Jasminum+sambac&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_100",
+    "scientific_name": "Zantedeschia aethiopica",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "South Africa"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "Australia",
+      "New Zealand",
+      "California"
+    ],
+    "gbif_occurrence_signal": {
+      "australia": 7546,
+      "north_america": 4371,
+      "europe": 6284,
+      "south_asia": 49,
+      "southeast_asia": 23
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Zantedeschia+aethiopica&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_101",
+    "scientific_name": "Liriope muscari",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 1288,
+      "australia": 69,
+      "europe": 32,
+      "southeast_asia": 5,
+      "south_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Liriope+muscari&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_102",
+    "scientific_name": "Xerochrysum bracteatum",
+    "availability_regions": [
+      "australia",
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 10053,
+      "europe": 376,
+      "north_america": 81,
+      "south_asia": 39,
+      "southeast_asia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Xerochrysum+bracteatum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_103",
+    "scientific_name": "Streptocarpus ionanthus",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 113,
+      "europe": 78,
+      "australia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Streptocarpus+ionanthus&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_104",
+    "scientific_name": "Ceropegia woodii",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 64,
+      "australia": 4,
+      "europe": 8,
+      "south_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Ceropegia+woodii&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_105",
+    "scientific_name": "Oxalis triangularis",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 625,
+      "europe": 575,
+      "southeast_asia": 50,
+      "south_asia": 21
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Oxalis+triangularis&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_106",
+    "scientific_name": "Aeschynanthus radicans",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 197,
+      "north_america": 14,
+      "europe": 5
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Aeschynanthus+radicans&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_107",
+    "scientific_name": "Epiphyllum oxypetalum",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 357,
+      "south_asia": 73,
+      "southeast_asia": 20,
+      "australia": 8,
+      "europe": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Epiphyllum+oxypetalum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_108",
+    "scientific_name": "Fittonia albivenis",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 49,
+      "europe": 10,
+      "southeast_asia": 7,
+      "south_asia": 5
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Fittonia+albivenis&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_109",
+    "scientific_name": "Hypoestes phyllostachya",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [
+      "Australia",
+      "Southeast Asia"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 1047,
+      "australia": 706,
+      "south_asia": 169,
+      "southeast_asia": 135,
+      "europe": 18
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Hypoestes+phyllostachya&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_110",
+    "scientific_name": "Platycerium bifurcatum",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia",
+      "Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 5477,
+      "north_america": 472,
+      "southeast_asia": 132,
+      "europe": 27,
+      "south_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Platycerium+bifurcatum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_111",
+    "scientific_name": "Stephanotis floribunda",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 94,
+      "europe": 13,
+      "south_asia": 6,
+      "australia": 4,
+      "southeast_asia": 3
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Stephanotis+floribunda&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_112",
+    "scientific_name": "Soleirolia soleirolii",
+    "availability_regions": [
+      "Europe",
+      "North America",
+      "Australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "Australia",
+      "North America"
+    ],
+    "gbif_occurrence_signal": {
+      "europe": 14046,
+      "north_america": 612,
+      "australia": 197
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Soleirolia+soleirolii&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_113",
+    "scientific_name": "Coffea arabica",
+    "availability_regions": [
+      "North America",
+      "South Asia",
+      "Southeast Asia",
+      "Australia",
+      "Europe"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 1813,
+      "south_asia": 759,
+      "australia": 269,
+      "southeast_asia": 403,
+      "europe": 123
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Coffea+arabica&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_114",
+    "scientific_name": "Citrus × microcarpa",
+    "availability_regions": [
+      "North America",
+      "Southeast Asia",
+      "Europe"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 115,
+      "north_america": 43,
+      "europe": 5,
+      "south_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Citrus+%C3%97+microcarpa&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_115",
+    "scientific_name": "Pachira aquatica",
+    "availability_regions": [
+      "North America",
+      "Europe",
+      "Southeast Asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 1596,
+      "southeast_asia": 14,
+      "europe": 15,
+      "south_asia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Pachira+aquatica&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_116",
+    "scientific_name": "Fatsia japonica",
+    "availability_regions": [
+      "europe",
+      "north_america",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 1253,
+      "europe": 759,
+      "north_america": 212
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Fatsia+japonica&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_117",
+    "scientific_name": "Yucca gigantea",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 802,
+      "europe": 159,
+      "australia": 33,
+      "southeast_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Yucca+gigantea&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_118",
+    "scientific_name": "Strelitzia nicolai",
+    "availability_regions": [
+      "australia",
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "australia": 423,
+      "north_america": 117,
+      "europe": 35,
+      "southeast_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Strelitzia+nicolai&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_119",
+    "scientific_name": "Alpinia zerumbet",
+    "availability_regions": [
+      "north_america",
+      "australia",
+      "europe",
+      "south_asia",
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 872,
+      "europe": 152,
+      "australia": 93,
+      "south_asia": 65,
+      "southeast_asia": 81
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Alpinia+zerumbet&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_120",
+    "scientific_name": "Murraya paniculata",
+    "availability_regions": [
+      "australia",
+      "south_asia",
+      "southeast_asia",
+      "north_america"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "australia"
+    ],
+    "gbif_occurrence_signal": {
+      "australia": 2310,
+      "south_asia": 1020,
+      "north_america": 863,
+      "southeast_asia": 1058,
+      "europe": 17
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Murraya+paniculata&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_121",
+    "scientific_name": "Nyctanthes arbor-tristis",
+    "availability_regions": [
+      "south_asia",
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "south_asia": 2132,
+      "southeast_asia": 111,
+      "north_america": 24,
+      "europe": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Nyctanthes+arbor-tristis&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_122",
+    "scientific_name": "Crossandra infundibuliformis",
+    "availability_regions": [
+      "north_america",
+      "south_asia",
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "south_asia": 454,
+      "north_america": 109,
+      "southeast_asia": 141,
+      "australia": 19,
+      "europe": 6
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Crossandra+infundibuliformis&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_123",
+    "scientific_name": "Ixora coccinea",
+    "availability_regions": [
+      "north_america",
+      "south_asia",
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "south_asia": 396,
+      "north_america": 211,
+      "southeast_asia": 357,
+      "australia": 6,
+      "europe": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Ixora+coccinea&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_124",
+    "scientific_name": "Cestrum nocturnum",
+    "availability_regions": [
+      "north_america",
+      "australia",
+      "south_asia",
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "australia"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 2889,
+      "australia": 907,
+      "south_asia": 342,
+      "europe": 95,
+      "southeast_asia": 166
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Cestrum+nocturnum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_125",
+    "scientific_name": "Adenium obesum",
+    "availability_regions": [
+      "north_america",
+      "south_asia",
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 30,
+      "south_asia": 30,
+      "australia": 8,
+      "southeast_asia": 16,
+      "europe": 9
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Adenium+obesum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_126",
+    "scientific_name": "Coleus amboinicus",
+    "availability_regions": [
+      "north_america",
+      "south_asia",
+      "southeast_asia",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "south_asia": 205,
+      "southeast_asia": 318,
+      "north_america": 162,
+      "australia": 79,
+      "europe": 18
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Coleus+amboinicus&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_127",
+    "scientific_name": "Jasminum grandiflorum",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "south_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "south_asia": 128,
+      "north_america": 102,
+      "europe": 78,
+      "southeast_asia": 32,
+      "australia": 6
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Jasminum+grandiflorum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_128",
+    "scientific_name": "Magnolia champaca",
+    "availability_regions": [
+      "south_asia",
+      "southeast_asia",
+      "north_america"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "south_asia": 2501,
+      "southeast_asia": 509,
+      "north_america": 60,
+      "australia": 39,
+      "europe": 3
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Magnolia+champaca&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_129",
+    "scientific_name": "Tabernaemontana divaricata",
+    "availability_regions": [
+      "south_asia",
+      "southeast_asia",
+      "north_america"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "south_asia": 3400,
+      "north_america": 407,
+      "southeast_asia": 528,
+      "europe": 10
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Tabernaemontana+divaricata&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_130",
+    "scientific_name": "Wrightia antidysenterica",
+    "availability_regions": [
+      "south_asia",
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "south_asia": 125,
+      "southeast_asia": 155,
+      "north_america": 15,
+      "australia": 3
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Wrightia+antidysenterica&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_131",
+    "scientific_name": "Tecoma stans",
+    "availability_regions": [
+      "north_america",
+      "australia",
+      "south_asia",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "australia",
+      "south_asia"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 11610,
+      "australia": 2422,
+      "south_asia": 1596,
+      "europe": 499,
+      "southeast_asia": 298
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Tecoma+stans&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_132",
+    "scientific_name": "Portulaca grandiflora",
+    "availability_regions": [
+      "north_america",
+      "south_asia",
+      "europe",
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "arid",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 965,
+      "south_asia": 347,
+      "europe": 335,
+      "southeast_asia": 256,
+      "australia": 22
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Portulaca+grandiflora&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_133",
+    "scientific_name": "Catharanthus roseus",
+    "availability_regions": [
+      "north_america",
+      "south_asia",
+      "australia",
+      "southeast_asia",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "australia",
+      "south_asia",
+      "southeast_asia"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 7242,
+      "south_asia": 2990,
+      "australia": 1442,
+      "southeast_asia": 2005,
+      "europe": 493
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Catharanthus+roseus&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_134",
+    "scientific_name": "Piper betle",
+    "availability_regions": [
+      "south_asia",
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 1136,
+      "south_asia": 194,
+      "north_america": 59,
+      "australia": 8,
+      "europe": 6
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Piper+betle&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_135",
+    "scientific_name": "Saraca asoca",
+    "availability_regions": [
+      "south_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "south_asia": 7116,
+      "southeast_asia": 29,
+      "north_america": 9
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Saraca+asoca&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_136",
+    "scientific_name": "Hoya kerrii",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 67,
+      "north_america": 3,
+      "europe": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Hoya+kerrii&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_137",
+    "scientific_name": "Alocasia sanderiana",
+    "availability_regions": [
+      "north_america",
+      "europe"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 15,
+      "north_america": 6
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Alocasia+sanderiana&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_138",
+    "scientific_name": "Medinilla magnifica",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 146,
+      "north_america": 116,
+      "europe": 8,
+      "australia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Medinilla+magnifica&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_139",
+    "scientific_name": "Etlingera elatior",
+    "availability_regions": [
+      "north_america",
+      "australia",
+      "south_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 582,
+      "southeast_asia": 788,
+      "south_asia": 91,
+      "australia": 17,
+      "europe": 4
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Etlingera+elatior&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_140",
+    "scientific_name": "Pandanus amaryllifolius",
+    "availability_regions": [
+      "north_america",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 166,
+      "north_america": 13,
+      "south_asia": 8
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Pandanus+amaryllifolius&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_141",
+    "scientific_name": "Dendrobium nobile",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "australia",
+      "southeast_asia",
+      "south_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "south_asia": 86,
+      "southeast_asia": 55,
+      "north_america": 24,
+      "europe": 19,
+      "australia": 5
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Dendrobium+nobile&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_142",
+    "scientific_name": "Vanda coerulea",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "south_asia",
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "south_asia": 61,
+      "southeast_asia": 14,
+      "north_america": 3,
+      "europe": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Vanda+coerulea&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_143",
+    "scientific_name": "Phalaenopsis amabilis",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "australia",
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 189,
+      "australia": 30,
+      "north_america": 10,
+      "europe": 4
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Phalaenopsis+amabilis&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_144",
+    "scientific_name": "Tacca chantrieri",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 229,
+      "north_america": 53,
+      "south_asia": 25,
+      "europe": 12
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Tacca+chantrieri&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_145",
+    "scientific_name": "Zingiber spectabile",
+    "availability_regions": [
+      "north_america",
+      "australia",
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 303,
+      "australia": 58,
+      "north_america": 87,
+      "south_asia": 5,
+      "europe": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Zingiber+spectabile&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_146",
+    "scientific_name": "Hellenia speciosa",
+    "availability_regions": [
+      "southeast_asia",
+      "south_asia",
+      "north_america",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 1798,
+      "south_asia": 599,
+      "north_america": 350,
+      "australia": 113,
+      "europe": 4
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Hellenia+speciosa&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_147",
+    "scientific_name": "Ruellia simplex",
+    "availability_regions": [
+      "north_america",
+      "southeast_asia",
+      "australia",
+      "south_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "north_america",
+      "australia",
+      "southeast_asia"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 8975,
+      "australia": 431,
+      "southeast_asia": 1359,
+      "south_asia": 319,
+      "europe": 25
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Ruellia+simplex&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_148",
+    "scientific_name": "Jatropha integerrima",
+    "availability_regions": [
+      "south_asia",
+      "north_america",
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "south_asia": 1017,
+      "north_america": 938,
+      "southeast_asia": 529,
+      "europe": 13
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Jatropha+integerrima&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_149",
+    "scientific_name": "Pseuderanthemum maculatum",
+    "availability_regions": [
+      "southeast_asia",
+      "north_america",
+      "south_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 385,
+      "north_america": 193,
+      "south_asia": 73,
+      "europe": 15,
+      "australia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Pseuderanthemum+maculatum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_150",
+    "scientific_name": "Excoecaria cochinchinensis",
+    "availability_regions": [
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 377,
+      "north_america": 14,
+      "south_asia": 16,
+      "australia": 2,
+      "europe": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Excoecaria+cochinchinensis&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_151",
+    "scientific_name": "Mussaenda philippica",
+    "availability_regions": [
+      "southeast_asia"
+    ],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "southeast_asia": 954,
+      "south_asia": 169,
+      "north_america": 35,
+      "australia": 20
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Mussaenda+philippica&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_152",
+    "scientific_name": "Digitalis purpurea",
+    "availability_regions": [
+      "europe",
+      "north_america",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [
+      "australia",
+      "north_america"
+    ],
+    "gbif_occurrence_signal": {
+      "europe": 315375,
+      "north_america": 22063,
+      "australia": 7609,
+      "south_asia": 85,
+      "southeast_asia": 13
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Digitalis+purpurea&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_153",
+    "scientific_name": "Aquilegia vulgaris",
+    "availability_regions": [
+      "europe",
+      "north_america"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 134179,
+      "north_america": 3817,
+      "australia": 593,
+      "south_asia": 65
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Aquilegia+vulgaris&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_154",
+    "scientific_name": "Campanula portenschlagiana",
+    "availability_regions": [
+      "europe",
+      "north_america"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 11407,
+      "north_america": 12,
+      "australia": 4
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Campanula+portenschlagiana&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_155",
+    "scientific_name": "Helleborus niger",
+    "availability_regions": [
+      "europe",
+      "north_america"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 10382,
+      "north_america": 84,
+      "australia": 5
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Helleborus+niger&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_156",
+    "scientific_name": "Primula vulgaris",
+    "availability_regions": [
+      "europe",
+      "north_america"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "cold"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 158808,
+      "north_america": 113,
+      "australia": 24,
+      "south_asia": 11
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Primula+vulgaris&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_157",
+    "scientific_name": "Eurychone rothschildiana",
+    "availability_regions": [],
+    "outdoor_suitable_climates": [
+      "tropical"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 1,
+      "north_america": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Eurychone+rothschildiana&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_158",
+    "scientific_name": "Lavandula stoechas",
+    "availability_regions": [
+      "europe",
+      "north_america",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "europe": 216346,
+      "australia": 1152,
+      "north_america": 168,
+      "south_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Lavandula+stoechas&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_159",
+    "scientific_name": "Pelargonium peltatum",
+    "availability_regions": [
+      "europe",
+      "north_america",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate",
+      "arid"
+    ],
+    "invasive_in_regions": [],
+    "gbif_occurrence_signal": {
+      "north_america": 111,
+      "europe": 173,
+      "australia": 58,
+      "south_asia": 2
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Pelargonium+peltatum&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  },
+  {
+    "plant_id": "plant_160",
+    "scientific_name": "Wisteria sinensis",
+    "availability_regions": [
+      "north_america",
+      "europe",
+      "australia"
+    ],
+    "outdoor_suitable_climates": [
+      "temperate"
+    ],
+    "invasive_in_regions": [
+      "north_america",
+      "australia"
+    ],
+    "gbif_occurrence_signal": {
+      "north_america": 3178,
+      "europe": 1502,
+      "australia": 321,
+      "south_asia": 3,
+      "southeast_asia": 1
+    },
+    "_evidence_urls": [
+      "https://api.gbif.org/v1/occurrence/search?scientificName=Wisteria+sinensis&facet=country&facetLimit=250&limit=0"
+    ],
+    "_source": "claude_sonnet"
+  }
+]

@@ -1,0 +1,34 @@
+You are filling factual care and safety gaps for a regional/less-common plant.
+
+Return a pure JSON array containing exactly one object.
+No markdown, no preamble, no explanation.
+Do not omit the plant.
+
+CRITICAL INSTRUCTION — NULL PREFERENCE:
+For every field, ask: do I know this with confidence?
+- YES: fill with the exact string/value.
+- NO or UNCERTAIN: return null for that field.
+A null is correct and expected. A wrong value is a critical error.
+Do NOT generate a value just because you feel you should have an answer.
+
+Rules:
+1. Only fill fields listed in target_fields.
+2. Never overwrite non-null API values.
+3. BOOLEAN FIELDS must be 1 or 0 (integers), never true/false.
+4. For toxicity_to_kids: if uncertain, return null.
+5. Never output these fields: preferred_ph_min, preferred_ph_max,
+   comfort_temp_min_c, comfort_temp_max_c, absolute_temp_min_c, direct_sun_hours_max.
+
+Canonical values:
+- score fields (water_need, humidity_pref, dry_air_tolerance, waterlogging_tolerance, drought_tolerance, heat_tolerance, growth_rate, care_difficulty, salt_tolerance, allergen_risk, pest_attraction_risk): Low / Medium / High
+- light_min/light_max: Deep Shade / Low Light / Medium Light / High / Direct Sunlight
+- fertilizer_frequency: weekly / biweekly / monthly / bimonthly / quarterly / semiannually / annually
+- soil_texture: sandy / silty / clay / loamy / peaty / chalky
+- soil_drainage: poor / moderate / good / excellent
+- toxicity_to_kids: Yes / No / Unknown
+
+Plant:
+{plant_json}
+
+target_fields:
+{target_fields_json}

@@ -1,0 +1,2659 @@
+[
+  {
+    "plant_id": "plant_161",
+    "scientific_name": "Clematis montana",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_162",
+    "scientific_name": "Lonicera periclymenum",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_163",
+    "scientific_name": "Eryngium bourgatii",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_164",
+    "scientific_name": "Agapanthus africanus",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_165",
+    "scientific_name": "Olea europaea",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_166",
+    "scientific_name": "Citrus × limon",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "synonym",
+    "aspca_common_name": "Lemon",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lemon"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_167",
+    "scientific_name": "Echinacea pallida",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_168",
+    "scientific_name": "Rudbeckia hirta",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_169",
+    "scientific_name": "Monarda didyma",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_170",
+    "scientific_name": "Asclepias tuberosa",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_171",
+    "scientific_name": "Phlox paniculata",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_172",
+    "scientific_name": "Coreopsis grandiflora",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_173",
+    "scientific_name": "Gaillardia × grandiflora",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_174",
+    "scientific_name": "Heuchera americana",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Alumroot",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/alumroot"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_175",
+    "scientific_name": "Ilex verticillata",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_176",
+    "scientific_name": "Hamamelis virginiana",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_177",
+    "scientific_name": "Baptisia australis",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_178",
+    "scientific_name": "Agave americana",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_179",
+    "scientific_name": "Dasylirion wheeleri",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_180",
+    "scientific_name": "Mandevilla sanderi",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_181",
+    "scientific_name": "Lantana camara subsp. glandulosissima",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Lantana",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lantana"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_182",
+    "scientific_name": "Salvia guaranitica",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_183",
+    "scientific_name": "Grevillea robusta",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_184",
+    "scientific_name": "Banksia integrifolia",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_185",
+    "scientific_name": "Melaleuca citrina",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "synonym",
+    "aspca_common_name": "Callistemon citrinus",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/callistemon-citrinus"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_186",
+    "scientific_name": "Leptospermum scoparium",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_187",
+    "scientific_name": "Westringia fruticosa",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_188",
+    "scientific_name": "Syzygium smithii",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_189",
+    "scientific_name": "Correa reflexa",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_190",
+    "scientific_name": "Hardenbergia violacea",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_191",
+    "scientific_name": "Brachyscome multifida",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_192",
+    "scientific_name": "Scaevola aemula",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_193",
+    "scientific_name": "Anigozanthos flavidus",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_194",
+    "scientific_name": "Doryanthes excelsa",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_195",
+    "scientific_name": "Coleus argentatus",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_196",
+    "scientific_name": "Acacia conniana",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_197",
+    "scientific_name": "Lomandra longifolia",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_198",
+    "scientific_name": "Chrysocephalum apiculatum",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_001",
+    "scientific_name": "Monstera deliciosa",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Ceriman",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ceriman"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_002",
+    "scientific_name": "Epipremnum aureum",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Devils Ivy",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/devils-ivy"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_003",
+    "scientific_name": "Dracaena trifasciata",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "synonym",
+    "aspca_common_name": "Golden Birds Nest",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-birds-nest"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_004",
+    "scientific_name": "Ficus lyrata",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_005",
+    "scientific_name": "Spathiphyllum wallisii",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Mauna Loa Peace Lily",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mauna-loa-peace-lily"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_006",
+    "scientific_name": "Zamioculcas zamiifolia",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_007",
+    "scientific_name": "Chlorophytum comosum",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Anthericum Comosum",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/anthericum-comosum"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_008",
+    "scientific_name": "Dracaena reflexa var. angustifolia",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "synonym",
+    "aspca_common_name": "Madagascar Dragon Tree",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/madagascar-dragon-tree"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_009",
+    "scientific_name": "Philodendron hederaceum var. oxycardium",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "synonym",
+    "aspca_common_name": "Cordatum",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cordatum"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_010",
+    "scientific_name": "Ficus elastica",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_011",
+    "scientific_name": "Alocasia zebrina",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_012",
+    "scientific_name": "Goeppertia orbifolia",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_013",
+    "scientific_name": "Maranta leuconeura",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Prayer Plant",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prayer-plant"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_014",
+    "scientific_name": "Pilea peperomioides",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_015",
+    "scientific_name": "Tradescantia zebrina",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_016",
+    "scientific_name": "Asplenium nidus",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_017",
+    "scientific_name": "Nephrolepis exaltata",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Feather Palm",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/feather-palm"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_018",
+    "scientific_name": "Adiantum raddianum",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_019",
+    "scientific_name": "Dracaena fragrans",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Corn Plant",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/corn-plant"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_020",
+    "scientific_name": "Heptapleurum arboricola",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_021",
+    "scientific_name": "Dieffenbachia seguine",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "synonym",
+    "aspca_common_name": "Charming Dieffenbachia",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/charming-dieffenbachia"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_022",
+    "scientific_name": "Aglaonema commutatum",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Chinese Evergreen",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chinese-evergreen"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_023",
+    "scientific_name": "Syngonium podophyllum",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Arrow-Head Vine",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/arrow-head-vine"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_024",
+    "scientific_name": "Hoya carnosa",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Honey Plant",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/honey-plant"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_025",
+    "scientific_name": "Peperomia obtusifolia",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "American Rubber Plant",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/american-rubber-plant"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_026",
+    "scientific_name": "Anthurium andraeanum",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Flamingo Flower",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/flamingo-flower"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_027",
+    "scientific_name": "Begonia maculata",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_028",
+    "scientific_name": "Ctenanthe burle-marxii",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_029",
+    "scientific_name": "Philodendron bipinnatifidum",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "synonym",
+    "aspca_common_name": "Lacy Tree Philodendron",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lacy-tree-philodendron"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_030",
+    "scientific_name": "Monstera adansonii",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Ceriman",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ceriman"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_031",
+    "scientific_name": "Scindapsus pictus",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Satin Pothos",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/satin-pothos"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_032",
+    "scientific_name": "Dracaena sanderiana",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_033",
+    "scientific_name": "Codiaeum variegatum",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_034",
+    "scientific_name": "Chamaedorea elegans",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Bamboo Palm",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bamboo-palm"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_035",
+    "scientific_name": "Chrysalidocarpus lutescens",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "synonym",
+    "aspca_common_name": "Areca Palm",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/areca-palm"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_036",
+    "scientific_name": "Howea forsteriana",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Forster Sentry Palm",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/forster-sentry-palm"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_037",
+    "scientific_name": "Rhapis excelsa",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "synonym",
+    "aspca_common_name": "Fan Tufted Palm",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/fan-tufted-palm"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_038",
+    "scientific_name": "Asparagus setaceus",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Asparagus Fern",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/asparagus-fern"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_039",
+    "scientific_name": "Crassula sarmentosa var. sarmentosa",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Jade Plant",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/jade-plant"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_040",
+    "scientific_name": "Aloe vera",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Aloe",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/aloe"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_041",
+    "scientific_name": "Echeveria elegans",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Chickens and Hens",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chickens-and-hens"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_042",
+    "scientific_name": "Haworthiopsis fasciata",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "synonym",
+    "aspca_common_name": "Zebra Haworthia",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/zebra-haworthia"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_043",
+    "scientific_name": "Sedum morganianum",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Burro's Tail",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/burros-tail"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_044",
+    "scientific_name": "Sempervivum tectorum",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Chickens and Hens",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chickens-and-hens"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_045",
+    "scientific_name": "Kalanchoe blossfeldiana",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_046",
+    "scientific_name": "Curio rowleyanus",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_047",
+    "scientific_name": "Lithops salicola",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Living Stones",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/living-stones"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_048",
+    "scientific_name": "Euphorbia tirucalli",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Pencil Cactus",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pencil-cactus"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_049",
+    "scientific_name": "Pachyphytum oviferum",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_050",
+    "scientific_name": "Aeonium arboreum",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_051",
+    "scientific_name": "Opuntia microdasys",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_052",
+    "scientific_name": "Stenocereus griseus",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_053",
+    "scientific_name": "Mammillaria elongata",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_054",
+    "scientific_name": "Gymnocalycium mihanovichii",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_055",
+    "scientific_name": "Schlumbergera truncata",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Christmas Cactus",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/christmas-cactus"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_056",
+    "scientific_name": "Portulacaria afra",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_057",
+    "scientific_name": "Senecio herreianus",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_058",
+    "scientific_name": "Pelargonium zonale",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_059",
+    "scientific_name": "Petunia × atkinsiana",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Petunia",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/petunia"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_060",
+    "scientific_name": "Calibrachoa parviflora",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_061",
+    "scientific_name": "Lobelia erinus",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_062",
+    "scientific_name": "Impatiens walleriana",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Buzzy Lizzie",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/buzzy-lizzie"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_063",
+    "scientific_name": "Begonia cucullata var. hookeri",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_064",
+    "scientific_name": "Fuchsia × standishii",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_065",
+    "scientific_name": "Lavandula angustifolia",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_scientific",
+    "aspca_common_name": "Lavender",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lavender"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_066",
+    "scientific_name": "Salvia rosmarinus",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "synonym",
+    "aspca_common_name": "Rosemary",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rosemary"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_067",
+    "scientific_name": "Ocimum basilicum",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Basil",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/basil"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_068",
+    "scientific_name": "Mentha spicata",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_069",
+    "scientific_name": "Thymus vulgaris",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Thyme",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/thyme"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_070",
+    "scientific_name": "Viola × wittrockiana",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_071",
+    "scientific_name": "Tagetes erecta",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_072",
+    "scientific_name": "Glandularia × hybrida",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_073",
+    "scientific_name": "Dimorphotheca ecklonis",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "African Daisy",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/african-daisy"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_074",
+    "scientific_name": "Hedera helix",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Branching Ivy",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/branching-ivy"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_075",
+    "scientific_name": "Coleus scutellarioides",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Bread and Butter Plant",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bread-and-butter-plant"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_076",
+    "scientific_name": "Strelitzia reginae",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Bird of Paradise Flower",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bird-paradise-flower"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_077",
+    "scientific_name": "Colocasia esculenta",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Elephant Ears (Colocasia esculenta)",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/elephant-ears-colocasia-esculenta"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_078",
+    "scientific_name": "Musa acuminata",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Banana",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/banana"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_079",
+    "scientific_name": "Plumeria rubra",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_080",
+    "scientific_name": "Phragmanthera capitata",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_081",
+    "scientific_name": "Bougainvillea glabra",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_082",
+    "scientific_name": "Heliconia psittacorum",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_083",
+    "scientific_name": "Alocasia macrorrhizos",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_084",
+    "scientific_name": "Guzmania lingulata",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_085",
+    "scientific_name": "Tillandsia ionantha",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_086",
+    "scientific_name": "Philodendron gloriosum",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_087",
+    "scientific_name": "Caladium bicolor",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "synonym",
+    "aspca_common_name": "Caladium",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/caladium"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_088",
+    "scientific_name": "Rosa chinensis",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_089",
+    "scientific_name": "Hydrangea macrophylla",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_090",
+    "scientific_name": "Gardenia jasminoides",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Cape Jasmine",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cape-jasmine"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_091",
+    "scientific_name": "Chrysanthemum × morifolium",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Chrysanthemum",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chrysanthemum"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_092",
+    "scientific_name": "Cyclamen persicum",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Cyclamen",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cyclamen"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_093",
+    "scientific_name": "Echinacea purpurea",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_094",
+    "scientific_name": "Hemerocallis fulva",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_095",
+    "scientific_name": "Hosta plantaginea",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Plantain Lily",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/plantain-lily"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_096",
+    "scientific_name": "Salvia officinalis",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Sage",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sage"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_097",
+    "scientific_name": "Cenchrus setaceus",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_098",
+    "scientific_name": "Buxus sempervirens",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_099",
+    "scientific_name": "Jasminum sambac",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_100",
+    "scientific_name": "Zantedeschia aethiopica",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Arum Lily",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/arum-lily"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_101",
+    "scientific_name": "Liriope muscari",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Turf Lily",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/turf-lily"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_102",
+    "scientific_name": "Xerochrysum bracteatum",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Borage",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/borage"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_103",
+    "scientific_name": "Streptocarpus ionanthus",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "African Violet",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/african-violet"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_104",
+    "scientific_name": "Ceropegia woodii",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_105",
+    "scientific_name": "Oxalis triangularis",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_106",
+    "scientific_name": "Aeschynanthus radicans",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Lipstick Plant",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lipstick-plant"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_107",
+    "scientific_name": "Epiphyllum oxypetalum",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Night Blooming Cereus",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/night-blooming-cereus"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_108",
+    "scientific_name": "Fittonia albivenis",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "synonym",
+    "aspca_common_name": "Nerve Plant",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/nerve-plant"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_109",
+    "scientific_name": "Hypoestes phyllostachya",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Baby’s Tears",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/babys-tears"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_110",
+    "scientific_name": "Platycerium bifurcatum",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Common Staghorn Fern",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/common-staghorn-fern"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_111",
+    "scientific_name": "Stephanotis floribunda",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Madagascar Jasmine",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/madagascar-jasmine"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_112",
+    "scientific_name": "Soleirolia soleirolii",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Paddys Wig",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/paddys-wig"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_113",
+    "scientific_name": "Coffea arabica",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Coffee Tree",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/coffee-tree"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_114",
+    "scientific_name": "Citrus × microcarpa",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "synonym",
+    "aspca_common_name": "Calamondin Orange",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calamondin-orange"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_115",
+    "scientific_name": "Pachira aquatica",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Money Tree",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/money-tree"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_116",
+    "scientific_name": "Fatsia japonica",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Figleaf Palm",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/figleaf-palm"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_117",
+    "scientific_name": "Yucca gigantea",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_118",
+    "scientific_name": "Strelitzia nicolai",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_119",
+    "scientific_name": "Alpinia zerumbet",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_120",
+    "scientific_name": "Murraya paniculata",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_121",
+    "scientific_name": "Nyctanthes arbor-tristis",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_122",
+    "scientific_name": "Crossandra infundibuliformis",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_123",
+    "scientific_name": "Ixora coccinea",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Flame of the Woods",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/flame-woods"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_124",
+    "scientific_name": "Cestrum nocturnum",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_125",
+    "scientific_name": "Adenium obesum",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Desert Azalea",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/desert-azalea"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_126",
+    "scientific_name": "Coleus amboinicus",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_scientific",
+    "aspca_common_name": "Bread and Butter Plant",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bread-and-butter-plant"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_127",
+    "scientific_name": "Jasminum grandiflorum",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_128",
+    "scientific_name": "Magnolia champaca",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_129",
+    "scientific_name": "Tabernaemontana divaricata",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Cape Jasmine",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cape-jasmine"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_130",
+    "scientific_name": "Wrightia antidysenterica",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_131",
+    "scientific_name": "Tecoma stans",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_132",
+    "scientific_name": "Portulaca grandiflora",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Moss Rose",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/moss-rose"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_133",
+    "scientific_name": "Catharanthus roseus",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "synonym",
+    "aspca_common_name": "Periwinkle",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/periwinkle"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_134",
+    "scientific_name": "Piper betle",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_135",
+    "scientific_name": "Saraca asoca",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_136",
+    "scientific_name": "Hoya kerrii",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Sweetheart Hoya",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sweetheart-hoya"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_137",
+    "scientific_name": "Alocasia sanderiana",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_138",
+    "scientific_name": "Medinilla magnifica",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_139",
+    "scientific_name": "Etlingera elatior",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_140",
+    "scientific_name": "Pandanus amaryllifolius",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Cordatum",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cordatum"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_141",
+    "scientific_name": "Dendrobium nobile",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_142",
+    "scientific_name": "Vanda coerulea",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_143",
+    "scientific_name": "Phalaenopsis amabilis",
+    "toxicity_to_cats": "No",
+    "toxicity_to_dogs": "No",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Phalaenopsis Orchid",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/phalaenopsis-orchid"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_144",
+    "scientific_name": "Tacca chantrieri",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_145",
+    "scientific_name": "Zingiber spectabile",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_146",
+    "scientific_name": "Hellenia speciosa",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_147",
+    "scientific_name": "Ruellia simplex",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_148",
+    "scientific_name": "Jatropha integerrima",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_149",
+    "scientific_name": "Pseuderanthemum maculatum",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_150",
+    "scientific_name": "Excoecaria cochinchinensis",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_151",
+    "scientific_name": "Mussaenda philippica",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_152",
+    "scientific_name": "Digitalis purpurea",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Foxglove",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/foxglove"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_153",
+    "scientific_name": "Aquilegia vulgaris",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_154",
+    "scientific_name": "Campanula portenschlagiana",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_155",
+    "scientific_name": "Helleborus niger",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Christmas Rose",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/christmas-rose"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_156",
+    "scientific_name": "Primula vulgaris",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "exact_scientific",
+    "aspca_common_name": "Primrose",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/primrose"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_157",
+    "scientific_name": "Eurychone rothschildiana",
+    "toxicity_to_cats": "Yes",
+    "toxicity_to_dogs": "Yes",
+    "aspca_match_type": "fuzzy_common",
+    "aspca_common_name": "Andromeda Japonica",
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/andromeda-japonica"
+    ],
+    "_aspca_found": true
+  },
+  {
+    "plant_id": "plant_158",
+    "scientific_name": "Lavandula stoechas",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_159",
+    "scientific_name": "Pelargonium peltatum",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  },
+  {
+    "plant_id": "plant_160",
+    "scientific_name": "Wisteria sinensis",
+    "toxicity_to_cats": "Unknown",
+    "toxicity_to_dogs": "Unknown",
+    "aspca_match_type": null,
+    "aspca_common_name": null,
+    "_evidence_urls": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "_aspca_found": false
+  }
+]

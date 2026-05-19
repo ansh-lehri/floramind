@@ -1,0 +1,3 @@
+from .air_quality_analyser import analyse_air_quality
+from .soil_analyser import analyse_soil_quality
+from .water_quality_analyser import analyse_water_quality

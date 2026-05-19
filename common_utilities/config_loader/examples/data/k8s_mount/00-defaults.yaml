@@ -1,0 +1,6 @@
+service:
+  name: payments
+  replicas: 2
+resources:
+  cpu: 200m
+  memory: 256Mi

@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FloraMind — Final UI Design</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+<style>
+  /* ===== THEME DEFINITIONS ===== */
+
+  /* LIGHT (default) — matches the existing FloraMind screenshot */
+  [data-theme="light"] {
+    --bg-page: #F5F2EE;
+    --bg: #FFFFFF;
+    --bg-card: #FFFFFF;
+    --bg-card-hover: #F7FAF8;
+    --bg-surface: #F3F7F5;
+    --bg-surface-alt: #EDF2EF;
+    --bg-chat-bot: #FFFFFF;
+    --bg-chat-user: #2D6A4F;
+    --bg-input: #FFFFFF;
+    --bg-room: #E8EDE9;
+    --green-primary: #2D6A4F;
+    --green-light: #40916C;
+    --green-bright: #52B788;
+    --green-muted: #74C69D;
+    --green-pale: #D8F3DC;
+    --gold: #B8860B;
+    --orange: #C4652A;
+    --red-soft: #C0392B;
+    --blue-soft: #2E86C1;
+    --text-primary: #1A1A1A;
+    --text-secondary: #5A6B60;
+    --text-dim: #8A9B90;
+    --text-on-green: #FFFFFF;
+    --border: #DDE5DF;
+    --border-light: #E8EDE9;
+    --card-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    --phone-shadow: 0 8px 40px rgba(0,0,0,0.12);
+    --phone-border: #D0D8D3;
+  }
+
+  /* DARK — deep botanical night mode */
+  [data-theme="dark"] {
+    --bg-page: #080E0B;
+    --bg: #0D1F17;
+    --bg-card: #132A1E;
+    --bg-card-hover: #1A3628;
+    --bg-surface: #0F2419;
+    --bg-surface-alt: #162E21;
+    --bg-chat-bot: #1A3225;
+    --bg-chat-user: #2D6A4F;
+    --bg-input: #132A1E;
+    --bg-room: #1A2E23;
+    --green-primary: #2D6A4F;
+    --green-light: #52B788;
+    --green-bright: #74D4A0;
+    --green-muted: #40916C;
+    --green-pale: #B7E4C7;
+    --gold: #E6B44C;
+    --orange: #E07C3F;
+    --red-soft: #E06B63;
+    --blue-soft: #5B9BD5;
+    --text-primary: #E8F0EC;
+    --text-secondary: #8AAFA0;
+    --text-dim: #5C7D6E;
+    --text-on-green: #FFFFFF;
+    --border: #1E3D2E;
+    --border-light: #2A4D3A;
+    --card-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    --phone-shadow: 0 8px 40px rgba(0,0,0,0.5);
+    --phone-border: #2A4D3A;
+  }
+
+  /* WARM — soft earthy tones, terracotta accent */
+  [data-theme="warm"] {
+    --bg-page: #F7F3EF;
+    --bg: #FFFCF8;
+    --bg-card: #FFFCF8;
+    --bg-card-hover: #FDF8F2;
+    --bg-surface: #F5F0EA;
+    --bg-surface-alt: #EDE7E0;
+    --bg-chat-bot: #FFFCF8;
+    --bg-chat-user: #5E7A56;
+    --bg-input: #FFFCF8;
+    --bg-room: #EDE7E0;
+    --green-primary: #5E7A56;
+    --green-light: #6B8C62;
+    --green-bright: #7DA074;
+    --green-muted: #8FB586;
+    --green-pale: #D5E5D0;
+    --gold: #B5884E;
+    --orange: #C4774A;
+    --red-soft: #B85C52;
+    --blue-soft: #6A8EA0;
+    --text-primary: #2C2420;
+    --text-secondary: #6E5F54;
+    --text-dim: #9E8E82;
+    --text-on-green: #FFFFFF;
+    --border: #E0D8D0;
+    --border-light: #EBE4DC;
+    --card-shadow: 0 1px 4px rgba(80,50,20,0.06);
+    --phone-shadow: 0 8px 40px rgba(80,50,20,0.10);
+    --phone-border: #D5CCC3;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg-page);
+    color: var(--text-primary);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    transition: background 0.3s, color 0.3s;
+  }
+
+  /* ===== THEME SWITCHER ===== */
+  .theme-bar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+    padding: 10px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background 0.3s;
+  }
+  .theme-bar-label {
+    font-size: 11px;
+    color: var(--text-dim);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 600;
+    margin-right: 8px;
+  }
+  .theme-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 16px;
+    border-radius: 20px;
+    border: 1.5px solid var(--border);
+    background: var(--bg-surface);
+    color: var(--text-secondary);
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.2s;
+  }
+  .theme-btn.active {
+    border-color: var(--green-primary);
+    background: var(--green-pale);
+    color: var(--green-primary);
+    font-weight: 600;
+  }
+  .theme-swatch {
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    border: 1.5px solid var(--border);
+  }
+
+  /* ===== PAGE LAYOUT ===== */
+  .page-header {
+    text-align: center;
+    padding: 48px 24px 32px;
+    border-bottom: 1px solid var(--border);
+  }
+  .page-header h1 {
+    font-family: 'Fraunces', serif;
+    font-size: 32px;
+    font-weight: 500;
+    color: var(--green-primary);
+    letter-spacing: -0.5px;
+  }
+  .page-header p {
+    margin-top: 8px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .screen-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 48px 24px;
+    border-bottom: 1px solid var(--border);
+  }
+  .screen-section:last-child { border-bottom: none; }
+  .section-label {
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--green-light);
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  .section-title {
+    font-family: 'Fraunces', serif;
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 6px;
+  }
+  .section-desc {
+    color: var(--text-secondary);
+    font-size: 13px;
+    margin-bottom: 32px;
+    max-width: 560px;
+  }
+
+  /* ===== PHONE FRAME ===== */
+  .phones-row {
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+  .phone-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    max-width: 340px;
+  }
+  .phone-col-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--text-dim);
+    font-weight: 600;
+  }
+  .phone {
+    width: 320px;
+    background: var(--bg);
+    border-radius: 24px;
+    border: 1.5px solid var(--phone-border);
+    overflow: hidden;
+    box-shadow: var(--phone-shadow);
+    display: flex;
+    flex-direction: column;
+    transition: background 0.3s, border-color 0.3s;
+  }
+
+  /* ===== NAVBAR ===== */
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border);
+  }
+  .logo { display: flex; align-items: center; gap: 8px; }
+  .logo-icon {
+    width: 26px; height: 26px;
+    background: var(--green-primary);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .logo-icon svg { width: 15px; height: 15px; }
+  .logo-name {
+    font-family: 'Fraunces', serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+  .nav-btn {
+    font-size: 12px;
+    padding: 6px 16px;
+    border-radius: 20px;
+    border: none;
+    background: var(--green-primary);
+    color: var(--text-on-green);
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 500;
+  }
+
+  /* ===== TABS ===== */
+  .tab-bar {
+    display: flex;
+    border-bottom: 1px solid var(--border);
+    background: var(--bg-surface);
+  }
+  .tab {
+    flex: 1;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    color: var(--text-dim);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+  .tab.active {
+    color: var(--green-primary);
+    border-bottom-color: var(--green-primary);
+    background: var(--bg);
+  }
+
+  /* ===== MY SPACE ===== */
+  .space-header { padding: 20px 16px 16px; }
+  .space-header h2 {
+    font-family: 'Fraunces', serif;
+    font-size: 20px;
+    font-weight: 500;
+  }
+  .space-header h2 em { color: var(--green-light); font-style: normal; }
+  .space-header p { font-size: 12px; color: var(--text-secondary); margin-top: 4px; }
+
+  .room-photo {
+    margin: 0 16px;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    background: var(--bg-room);
+    height: 160px;
+    border: 1px solid var(--border);
+  }
+  .room-photo-inner {
+    width: 100%; height: 100%;
+    background: linear-gradient(135deg, var(--bg-surface) 0%, var(--bg-room) 40%, var(--bg-surface-alt) 70%, var(--bg-room) 100%);
+    position: relative;
+  }
+  .room-window {
+    position: absolute; right: 20px; top: 15px;
+    width: 70px; height: 55px;
+    border: 2px solid var(--border);
+    border-radius: 4px;
+    background: var(--bg-surface-alt);
+  }
+  .room-sofa {
+    position: absolute; left: 30px; bottom: 15px;
+    width: 120px; height: 35px;
+    background: var(--border);
+    border-radius: 6px 6px 3px 3px;
+  }
+  .room-shelf {
+    position: absolute; left: 15px; top: 25px;
+    width: 50px; height: 8px;
+    background: var(--border);
+    border-radius: 2px;
+  }
+  .room-close {
+    position: absolute; top: 8px; right: 8px;
+    font-size: 10px;
+    background: rgba(0,0,0,0.35);
+    color: #fff;
+    padding: 3px 8px;
+    border-radius: 10px;
+  }
+
+  /* Light badges on room photo */
+  .light-badge {
+    position: absolute;
+    display: flex; align-items: center; gap: 4px;
+    padding: 4px 10px;
+    border-radius: 14px;
+    font-size: 10px;
+    font-weight: 600;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.25);
+  }
+  .light-badge.bright {
+    background: rgba(45,106,79,0.85);
+    color: #D8F3DC;
+    left: 25px; bottom: 60px;
+  }
+  .light-badge.low {
+    background: rgba(140,120,80,0.85);
+    color: #F0E6C8;
+    right: 15px; bottom: 15px;
+  }
+  .badge-dot { width: 6px; height: 6px; border-radius: 50%; }
+  .light-badge.bright .badge-dot { background: #F0E040; }
+  .light-badge.low .badge-dot { background: #C0A870; }
+
+  /* Plant section header */
+  .plants-section-header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 16px 10px;
+  }
+  .plants-section-title { font-size: 14px; font-weight: 600; }
+  .plants-count {
+    font-size: 11px; padding: 3px 10px; border-radius: 10px;
+    background: var(--green-pale); color: var(--green-primary); font-weight: 600;
+  }
+
+  /* Plant cards */
+  .plant-cards {
+    display: flex; gap: 10px; padding: 0 16px 16px; overflow-x: auto;
+  }
+  .plant-card {
+    min-width: 135px;
+    background: var(--bg-card);
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    flex-shrink: 0;
+    box-shadow: var(--card-shadow);
+  }
+  .pcard-img {
+    height: 80px;
+    background: var(--bg-surface);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 32px;
+    position: relative;
+  }
+  .care-chip {
+    position: absolute; top: 6px; right: 6px;
+    font-size: 9px; font-weight: 600;
+    padding: 2px 8px; border-radius: 8px;
+  }
+  .care-easy { background: #D8F3DC; color: #1B4332; }
+  .care-med { background: #FFF3CD; color: #664D03; }
+  .care-hard { background: #F8D7DA; color: #721C24; }
+
+  .pcard-body { padding: 10px; }
+  .pcard-name { font-size: 12px; font-weight: 600; margin-bottom: 1px; }
+  .pcard-sci { font-size: 10px; color: var(--text-dim); font-style: italic; margin-bottom: 6px; }
+  .pcard-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 5px; }
+  .pcard-tag {
+    font-size: 9px; padding: 2px 6px; border-radius: 6px;
+    background: var(--bg-surface); color: var(--text-secondary);
+  }
+  .pcard-safety { display: flex; flex-wrap: wrap; gap: 3px; margin-bottom: 5px; }
+  .pcard-safety-tag {
+    font-size: 8px; font-weight: 600; padding: 2px 6px; border-radius: 6px;
+  }
+  .pcard-safety-tag.toxic { background: #F8D7DA; color: #721C24; }
+  .pcard-safety-tag.safe { background: #D8F3DC; color: #1B4332; }
+
+  .pcard-desc { font-size: 10px; color: var(--text-secondary); margin-bottom: 8px; line-height: 1.4; }
+  .pcard-footer { display: flex; align-items: center; justify-content: space-between; }
+  .pcard-price { font-size: 11px; color: var(--text-dim); }
+  .save-btn {
+    font-size: 10px; font-weight: 600; padding: 5px 12px;
+    border-radius: 8px; background: var(--green-primary);
+    color: var(--text-on-green); border: none; cursor: pointer; font-family: inherit;
+  }
+  .tip-bar { padding: 8px 16px 14px; font-size: 10px; color: var(--text-dim); text-align: center; }
+
+  /* ===== CHAT ===== */
+  .agent-header {
+    display: flex; align-items: center; gap: 10px;
+    padding: 12px 16px; border-bottom: 1px solid var(--border);
+  }
+  .agent-av {
+    width: 32px; height: 32px;
+    background: var(--green-primary);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px;
+  }
+  .agent-name { font-size: 13px; font-weight: 600; }
+  .agent-role { font-size: 10px; color: var(--green-light); font-weight: 500; }
+
+  .chat-area {
+    padding: 12px 16px;
+    display: flex; flex-direction: column; gap: 10px;
+    flex: 1; overflow-y: auto;
+    background: var(--bg-surface);
+  }
+  .msg { max-width: 85%; }
+  .msg-bot { align-self: flex-start; }
+  .msg-user { align-self: flex-end; }
+  .bubble { padding: 10px 14px; border-radius: 14px; font-size: 12px; line-height: 1.5; }
+  .bubble-bot {
+    background: var(--bg-chat-bot);
+    color: var(--text-primary);
+    border-bottom-left-radius: 4px;
+    border: 1px solid var(--border);
+  }
+  .bubble-user {
+    background: var(--bg-chat-user);
+    color: var(--text-on-green);
+    border-bottom-right-radius: 4px;
+  }
+
+  .img-attach {
+    display: flex; align-items: center; gap: 8px;
+    padding: 6px 10px; background: var(--bg-surface);
+    border-radius: 8px; margin-bottom: 6px;
+    font-size: 11px; color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .img-attach-icon {
+    width: 16px; height: 16px; background: var(--green-primary);
+    border-radius: 4px; display: flex; align-items: center; justify-content: center;
+    font-size: 9px;
+  }
+  .img-attach-status { font-size: 9px; color: var(--green-light); font-weight: 500; }
+
+  /* Reco card */
+  .reco-card {
+    background: var(--bg-card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 12px; margin-top: 4px;
+    box-shadow: var(--card-shadow);
+  }
+  .reco-title { font-size: 12px; font-weight: 600; margin-bottom: 8px; display: flex; align-items: center; gap: 6px; }
+  .reco-avatars { display: flex; margin-bottom: 10px; }
+  .reco-av {
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--bg-surface); border: 2px solid var(--bg-card);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; margin-left: -4px;
+  }
+  .reco-av:first-child { margin-left: 0; }
+  .reco-more {
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--border); border: 2px solid var(--bg-card);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 9px; color: var(--text-secondary); margin-left: -4px;
+  }
+  .reco-list { display: flex; flex-direction: column; gap: 6px; }
+  .reco-item { display: flex; align-items: center; gap: 8px; font-size: 11px; flex-wrap: wrap; }
+  .reco-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+  .reco-dot.easy { background: var(--green-bright); }
+  .reco-dot.med { background: var(--gold); }
+  .reco-dot.hard { background: var(--orange); }
+  .reco-item-name { font-weight: 500; }
+  .reco-item-info { color: var(--text-dim); }
+  .reco-item-safety { font-size: 8px; font-weight: 600; color: var(--red-soft); }
+  .reco-item-safe { font-size: 8px; font-weight: 600; color: var(--green-light); }
+  .reco-link { margin-top: 8px; font-size: 11px; color: var(--green-light); cursor: pointer; }
+
+  /* Chat input */
+  .chat-input {
+    padding: 10px 16px 14px; border-top: 1px solid var(--border);
+    display: flex; align-items: center; gap: 8px;
+    background: var(--bg);
+  }
+  .input-icon {
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--bg-surface); border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px; color: var(--text-dim); cursor: pointer; flex-shrink: 0;
+  }
+  .input-field {
+    flex: 1; padding: 8px 14px; border-radius: 20px;
+    background: var(--bg-surface); border: 1px solid var(--border);
+    color: var(--text-dim); font-size: 12px; font-family: inherit;
+  }
+  .send-btn-chat {
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--green-primary); border: none;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; flex-shrink: 0;
+  }
+  .send-btn-chat svg { width: 14px; height: 14px; }
+
+  /* ===== ZONE SELECTION ===== */
+  .zone-cards { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+  .zone-card {
+    background: var(--bg-card); border: 1.5px solid var(--border);
+    border-radius: 12px; padding: 12px 14px;
+    display: flex; align-items: center; justify-content: space-between;
+    cursor: pointer; transition: all 0.2s;
+    box-shadow: var(--card-shadow);
+  }
+  .zone-card:hover { border-color: var(--green-muted); background: var(--bg-card-hover); }
+  .zone-card-left { display: flex; align-items: center; gap: 10px; }
+  .zone-icon {
+    width: 36px; height: 36px; border-radius: 10px;
+    background: var(--bg-surface); display: flex; align-items: center; justify-content: center;
+    font-size: 16px;
+  }
+  .zone-label { font-size: 13px; font-weight: 600; }
+  .zone-meta { font-size: 10px; color: var(--text-dim); margin-top: 1px; }
+  .zone-select-btn {
+    font-size: 11px; font-weight: 600; padding: 6px 14px;
+    border-radius: 8px; background: var(--green-primary);
+    color: var(--text-on-green); border: none; cursor: pointer; font-family: inherit;
+  }
+
+  /* Pending zone chips */
+  .zone-chips { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+  .zone-chip {
+    display: flex; align-items: center; gap: 6px;
+    padding: 6px 14px; border-radius: 20px;
+    background: var(--bg-card); border: 1px solid var(--border);
+    font-size: 12px; font-weight: 500; cursor: pointer;
+    color: var(--text-secondary); box-shadow: var(--card-shadow);
+  }
+  .zone-chip:hover { border-color: var(--green-muted); color: var(--text-primary); }
+
+  /* Clarification buttons */
+  .clarification-btns { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+  .clarification-btn {
+    display: flex; align-items: center; gap: 8px;
+    padding: 10px 14px; border-radius: 10px;
+    background: var(--bg-card); border: 1px solid var(--border);
+    cursor: pointer; font-size: 12px; color: var(--text-primary);
+    font-family: inherit; text-align: left; box-shadow: var(--card-shadow);
+  }
+  .clarification-btn:hover { border-color: var(--green-muted); background: var(--bg-card-hover); }
+
+  /* Follow-up pills */
+  .followup-pills { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .followup-pill {
+    padding: 6px 12px; border-radius: 16px;
+    background: var(--bg-card); border: 1px solid var(--border);
+    font-size: 11px; color: var(--text-secondary); cursor: pointer;
+    font-family: inherit; box-shadow: var(--card-shadow);
+  }
+  .followup-pill:hover { border-color: var(--green-muted); color: var(--text-primary); }
+
+  /* ===== DETAIL PANEL ===== */
+  .detail-panel {
+    width: 320px; background: var(--bg);
+    border-radius: 24px; border: 1.5px solid var(--phone-border);
+    overflow: hidden; box-shadow: var(--phone-shadow);
+  }
+  .detail-hero {
+    height: 120px; background: var(--bg-surface);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 52px; position: relative;
+  }
+  .detail-hero .care-chip { top: 10px; right: 10px; }
+  .detail-back {
+    position: absolute; top: 10px; left: 10px;
+    font-size: 10px; background: rgba(0,0,0,0.3); color: #fff;
+    padding: 4px 10px; border-radius: 10px; cursor: pointer;
+  }
+  .detail-content { padding: 16px; }
+  .detail-name { font-family: 'Fraunces', serif; font-size: 18px; font-weight: 500; }
+  .detail-sci { font-size: 12px; color: var(--text-dim); font-style: italic; margin-bottom: 10px; }
+  .detail-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 14px; }
+  .detail-tag {
+    font-size: 10px; padding: 3px 8px; border-radius: 8px;
+    background: var(--bg-surface); color: var(--text-secondary);
+  }
+  .detail-section-title {
+    font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em;
+    color: var(--text-dim); font-weight: 600;
+    margin: 14px 0 8px; padding-top: 10px; border-top: 1px solid var(--border);
+    display: flex; align-items: center; gap: 6px;
+  }
+  .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .detail-field { padding: 8px 10px; background: var(--bg-surface); border-radius: 8px; }
+  .detail-field-label { font-size: 9px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.05em; }
+  .detail-field-value { font-size: 12px; font-weight: 500; margin-top: 2px; }
+  .detail-field-value.green { color: var(--green-light); }
+  .detail-field-value.gold { color: var(--gold); }
+  .detail-field-value.red { color: var(--red-soft); }
+
+  .safety-tags { display: flex; flex-wrap: wrap; gap: 5px; }
+  .safety-tag { font-size: 10px; padding: 3px 8px; border-radius: 8px; font-weight: 500; }
+  .safety-tag.danger { background: #F8D7DA; color: #721C24; }
+  .safety-tag.safe { background: #D8F3DC; color: #1B4332; }
+  .safety-tag.warn { background: #FFF3CD; color: #664D03; }
+
+  /* Verification badges */
+  .verify-badge {
+    display: inline-flex; align-items: center; gap: 3px;
+    font-size: 8px; font-weight: 600; padding: 1px 5px;
+    border-radius: 5px; letter-spacing: 0.03em;
+    text-transform: uppercase; vertical-align: middle;
+  }
+  .verify-badge.verified { background: #D8F3DC; color: #1B4332; }
+  .verify-badge.estimated { background: #FFF3CD; color: #664D03; }
+  .vb-dot { width: 4px; height: 4px; border-radius: 50%; }
+  .verify-badge.verified .vb-dot { background: #2D6A4F; }
+  .verify-badge.estimated .vb-dot { background: #B8860B; }
+
+  .detail-legend {
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 12px; padding: 8px 10px;
+    background: var(--bg-surface); border-radius: 8px;
+  }
+  .detail-legend-item { display: flex; align-items: center; gap: 4px; font-size: 9px; color: var(--text-dim); }
+
+  /* ===== ANNOTATIONS ===== */
+  .annotation {
+    margin-top: 12px; padding: 10px 14px; border-radius: 10px;
+    border-left: 3px solid var(--green-light);
+    background: var(--bg-surface); font-size: 11px;
+    color: var(--text-secondary); line-height: 1.5;
+    max-width: 340px;
+  }
+  .annotation strong { color: var(--text-primary); }
+  .annotation.design-note { border-left-color: var(--gold); }
+
+  /* ===== DESIGN RULES SUMMARY CARDS ===== */
+  .rules-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+  }
+  .rule-card {
+    background: var(--bg-card); border-radius: 12px; padding: 20px;
+    border: 1px solid var(--border); box-shadow: var(--card-shadow);
+  }
+  .rule-card-title {
+    font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
+    font-weight: 600; margin-bottom: 12px;
+  }
+  .rule-card-body { font-size: 12px; color: var(--text-secondary); line-height: 2; }
+  .rule-card-body strong { color: var(--text-primary); }
+
+  @media (max-width: 768px) {
+    .phones-row { flex-direction: column; align-items: center; }
+    .page-header h1 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- THEME SWITCHER -->
+<div class="theme-bar">
+  <span class="theme-bar-label">Theme</span>
+  <button class="theme-btn active" onclick="setTheme('light')" id="btn-light">
+    <span class="theme-swatch" style="background:#FFFFFF; border-color:#D0D8D3"></span>
+    Light
+  </button>
+  <button class="theme-btn" onclick="setTheme('dark')" id="btn-dark">
+    <span class="theme-swatch" style="background:#0D1F17; border-color:#2A4D3A"></span>
+    Dark
+  </button>
+  <button class="theme-btn" onclick="setTheme('warm')" id="btn-warm">
+    <span class="theme-swatch" style="background:#FFFCF8; border-color:#D5CCC3"></span>
+    Warm
+  </button>
+</div>
+
+<div class="page-header">
+  <h1>FloraMind — Final UI Design</h1>
+  <p>Consolidated from all flow discussions. Every screen, interaction state, and design decision. Switch themes above to preview light, dark, and warm variants.</p>
+</div>
+
+<!-- ===================================================================== -->
+<!-- SECTION 1: MY SPACE + CHAT TABS -->
+<!-- ===================================================================== -->
+<div class="screen-section">
+  <div class="section-label">Core Layout</div>
+  <div class="section-title">Two tabs — My Space + Chat</div>
+  <div class="section-desc">Mobile: tab bar, one visible at a time. Desktop: side-by-side. Default theme is light — calm, clean, botanical.</div>
+
+  <div class="phones-row">
+    <!-- MY SPACE TAB -->
+    <div class="phone-col">
+      <div class="phone-col-label">My Space Tab</div>
+      <div class="phone">
+        <div class="nav">
+          <div class="logo">
+            <div class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 22c-4-4-8-7.5-8-12a8 8 0 0 1 16 0c0 4.5-4 8-8 12z"/><path d="M12 10a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg></div>
+            <span class="logo-name">FloraMind</span>
+          </div>
+          <button class="nav-btn">Sign In</button>
+        </div>
+        <div class="tab-bar">
+          <div class="tab active"><span>🌿</span> My Space</div>
+          <div class="tab"><span>💬</span> Chat</div>
+        </div>
+        <div class="space-header">
+          <h2>Your <em>Green</em> Space</h2>
+          <p>Share a photo of your space — Flora will find the right plants for it.</p>
+        </div>
+        <div class="room-photo">
+          <div class="room-photo-inner">
+            <div class="room-window"></div>
+            <div class="room-sofa"></div>
+            <div class="room-shelf"></div>
+            <div class="room-close">✕ Close</div>
+            <div class="light-badge bright"><div class="badge-dot"></div>Bright indirect</div>
+            <div class="light-badge low"><div class="badge-dot"></div>Low light</div>
+          </div>
+        </div>
+        <div class="plants-section-header">
+          <span class="plants-section-title">Plants for This Space</span>
+          <span class="plants-count">4 Plants Found</span>
+        </div>
+        <div class="plant-cards">
+          <div class="plant-card">
+            <div class="pcard-img">🌿<div class="care-chip care-med">Moderate</div></div>
+            <div class="pcard-body">
+              <div class="pcard-name">Monstera</div>
+              <div class="pcard-sci">M. deliciosa</div>
+              <div class="pcard-tags">
+                <span class="pcard-tag">☀ Bright</span>
+                <span class="pcard-tag">💧 Medium</span>
+              </div>
+              <div class="pcard-safety">
+                <span class="pcard-safety-tag toxic">⚠ Toxic to pets</span>
+              </div>
+              <div class="pcard-desc">Thrives in indirect light. Great for living rooms.</div>
+              <div class="pcard-footer">
+                <span class="pcard-price">$45</span>
+                <button class="save-btn">Save Plant</button>
+              </div>
+            </div>
+          </div>
+          <div class="plant-card">
+            <div class="pcard-img">🪴<div class="care-chip care-easy">Easy</div></div>
+            <div class="pcard-body">
+              <div class="pcard-name">Spider Plant</div>
+              <div class="pcard-sci">C. comosum</div>
+              <div class="pcard-tags">
+                <span class="pcard-tag">☀ Any</span>
+                <span class="pcard-tag">💧 Low</span>
+              </div>
+              <div class="pcard-safety">
+                <span class="pcard-safety-tag safe">✓ Pet safe</span>
+              </div>
+              <div class="pcard-desc">Non-toxic and nearly impossible to kill.</div>
+              <div class="pcard-footer">
+                <span class="pcard-price">$15</span>
+                <button class="save-btn">Save Plant</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tip-bar">Tap a plant to see full care guide</div>
+      </div>
+      <div class="annotation">
+        <strong>Card shows 6 things:</strong> name, care level, light, water, <strong>safety/toxicity</strong>, price. Toxicity is visible immediately — user with pets sees the warning before anything else.
+      </div>
+    </div>
+
+    <!-- CHAT TAB -->
+    <div class="phone-col">
+      <div class="phone-col-label">Chat Tab</div>
+      <div class="phone">
+        <div class="nav">
+          <div class="logo">
+            <div class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 22c-4-4-8-7.5-8-12a8 8 0 0 1 16 0c0 4.5-4 8-8 12z"/><path d="M12 10a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg></div>
+            <span class="logo-name">FloraMind</span>
+          </div>
+          <button class="nav-btn">Sign In</button>
+        </div>
+        <div class="tab-bar">
+          <div class="tab"><span>🌿</span> My Space</div>
+          <div class="tab active"><span>💬</span> Chat</div>
+        </div>
+        <div class="agent-header">
+          <div class="agent-av">🌱</div>
+          <div><div class="agent-name">Flora Assistant</div><div class="agent-role">Plant Expert</div></div>
+        </div>
+        <div class="chat-area">
+          <div class="msg msg-bot">
+            <div class="bubble bubble-bot">Hi! I'm Flora, your plant advisor. Share a photo of your space and I'll find plants that thrive in your light and space.</div>
+          </div>
+          <div class="msg msg-user">
+            <div class="img-attach"><div class="img-attach-icon">🖼</div> living_room.jpg <span class="img-attach-status">· Active</span></div>
+            <div class="bubble bubble-user">Can you recommend plants for this space?</div>
+          </div>
+          <div class="msg msg-bot">
+            <div class="bubble bubble-bot">I've analyzed your space — great natural light near that window! Here are plants well-suited to your conditions.</div>
+            <div class="reco-card">
+              <div class="reco-title"><span>🌱</span> Your Plant Matches</div>
+              <div class="reco-avatars">
+                <div class="reco-av">🌿</div>
+                <div class="reco-av">🪴</div>
+                <div class="reco-av">🌱</div>
+                <div class="reco-more">+1</div>
+              </div>
+              <div class="reco-list">
+                <div class="reco-item"><div class="reco-dot med"></div><span class="reco-item-name">Monstera</span><span class="reco-item-info"> · Bright indirect · Medium</span> <span class="reco-item-safety">⚠ Pets</span></div>
+                <div class="reco-item"><div class="reco-dot easy"></div><span class="reco-item-name">Spider Plant</span><span class="reco-item-info"> · Any light · Easy</span> <span class="reco-item-safe">✓ Safe</span></div>
+                <div class="reco-item"><div class="reco-dot hard"></div><span class="reco-item-name">Fiddle Leaf Fig</span><span class="reco-item-info"> · Bright · Hard</span> <span class="reco-item-safety">⚠ Pets</span></div>
+              </div>
+              <div class="reco-link">View all in My Space →</div>
+            </div>
+          </div>
+        </div>
+        <div class="chat-input">
+          <div class="input-icon">⚙</div>
+          <div class="input-icon">📎</div>
+          <div class="input-field">Use filters or tell me your needs</div>
+          <div class="send-btn-chat"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        </div>
+      </div>
+      <div class="annotation">
+        <strong>Reco card shows safety per plant.</strong> Red "⚠ Pets" or green "✓ Safe" inline. User doesn't have to tap into detail view to check toxicity.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- SECTION 2: ZONE SELECTION + PENDING CHIPS -->
+<!-- ===================================================================== -->
+<div class="screen-section">
+  <div class="section-label">Interaction Pattern 1</div>
+  <div class="section-title">Zone Selection + Pending Zone Chips</div>
+  <div class="section-desc">Multiple spaces detected → structured zone cards. After recommendation → pending zone chips at completion point only.</div>
+
+  <div class="phones-row">
+    <div class="phone-col">
+      <div class="phone-col-label">Zone selection prompt</div>
+      <div class="phone">
+        <div class="nav">
+          <div class="logo"><div class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 22c-4-4-8-7.5-8-12a8 8 0 0 1 16 0c0 4.5-4 8-8 12z"/><path d="M12 10a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg></div><span class="logo-name">FloraMind</span></div>
+          <button class="nav-btn">Sign In</button>
+        </div>
+        <div class="tab-bar"><div class="tab"><span>🌿</span> My Space</div><div class="tab active"><span>💬</span> Chat</div></div>
+        <div class="agent-header"><div class="agent-av">🌱</div><div><div class="agent-name">Flora Assistant</div><div class="agent-role">Plant Expert</div></div></div>
+        <div class="chat-area">
+          <div class="msg msg-user"><div class="bubble bubble-user">I need plants for my living room and office. Living room gets lots of sun, office is dark.</div></div>
+          <div class="msg msg-bot">
+            <div class="bubble bubble-bot">I can see two spaces — which would you like to start with?</div>
+            <div class="zone-cards">
+              <div class="zone-card"><div class="zone-card-left"><div class="zone-icon">🛋</div><div><div class="zone-label">Living Room</div><div class="zone-meta">Bright light · from message</div></div></div><button class="zone-select-btn">Start</button></div>
+              <div class="zone-card"><div class="zone-card-left"><div class="zone-icon">💼</div><div><div class="zone-label">Office</div><div class="zone-meta">Low light · from message</div></div></div><button class="zone-select-btn">Start</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="chat-input"><div class="input-icon">⚙</div><div class="input-icon">📎</div><div class="input-field">Type a message...</div><div class="send-btn-chat"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div></div>
+      </div>
+      <div class="annotation design-note"><strong>Structured cards, not text.</strong> Click → sends <code>zone_selected:living_room_1</code>. Route bypasses extraction. Zero wasted LLM calls.</div>
+    </div>
+
+    <div class="phone-col">
+      <div class="phone-col-label">After recommendation — pending chips</div>
+      <div class="phone">
+        <div class="nav">
+          <div class="logo"><div class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 22c-4-4-8-7.5-8-12a8 8 0 0 1 16 0c0 4.5-4 8-8 12z"/><path d="M12 10a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg></div><span class="logo-name">FloraMind</span></div>
+          <button class="nav-btn">Sign In</button>
+        </div>
+        <div class="tab-bar"><div class="tab"><span>🌿</span> My Space</div><div class="tab active"><span>💬</span> Chat</div></div>
+        <div class="agent-header"><div class="agent-av">🌱</div><div><div class="agent-name">Flora Assistant</div><div class="agent-role">Plant Expert</div></div></div>
+        <div class="chat-area">
+          <div class="msg msg-bot">
+            <div class="bubble bubble-bot">Here are your matches for the living room! The bright light is perfect for a Monstera and Bird of Paradise.</div>
+            <div class="reco-card">
+              <div class="reco-title"><span>🌱</span> Your Plant Matches — Living Room</div>
+              <div class="reco-list">
+                <div class="reco-item"><div class="reco-dot med"></div><span class="reco-item-name">Monstera</span><span class="reco-item-info"> · Bright · Medium</span> <span class="reco-item-safety">⚠ Pets</span></div>
+                <div class="reco-item"><div class="reco-dot med"></div><span class="reco-item-name">Bird of Paradise</span><span class="reco-item-info"> · Bright · Medium</span> <span class="reco-item-safety">⚠ Pets</span></div>
+                <div class="reco-item"><div class="reco-dot easy"></div><span class="reco-item-name">Pothos</span><span class="reco-item-info"> · Any · Easy</span> <span class="reco-item-safety">⚠ Pets</span></div>
+              </div>
+              <div class="reco-link">View all in My Space →</div>
+            </div>
+          </div>
+          <div class="msg msg-bot" style="margin-top:2px">
+            <div class="bubble bubble-bot">Your office is ready whenever you'd like.</div>
+            <div class="zone-chips"><div class="zone-chip"><span>💼</span> Office</div></div>
+          </div>
+        </div>
+        <div class="chat-input"><div class="input-icon">⚙</div><div class="input-icon">📎</div><div class="input-field">Type a message...</div><div class="send-btn-chat"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div></div>
+      </div>
+      <div class="annotation design-note"><strong>Chips only at completion.</strong> Never mid-refinement. Never repeated. User can ignore and keep refining current zone.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- SECTION 3: CLARIFICATION + FOLLOW-UPS -->
+<!-- ===================================================================== -->
+<div class="screen-section">
+  <div class="section-label">Interaction Pattern 2</div>
+  <div class="section-title">Clarification questions + follow-up suggestions</div>
+  <div class="section-desc">Quick-reply buttons for common answers. Follow-up pills for refinement. Both optional — user can always type.</div>
+
+  <div class="phones-row">
+    <div class="phone-col">
+      <div class="phone-col-label">Clarification with quick replies</div>
+      <div class="phone">
+        <div class="nav"><div class="logo"><div class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 22c-4-4-8-7.5-8-12a8 8 0 0 1 16 0c0 4.5-4 8-8 12z"/><path d="M12 10a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg></div><span class="logo-name">FloraMind</span></div><button class="nav-btn">Sign In</button></div>
+        <div class="tab-bar"><div class="tab"><span>🌿</span> My Space</div><div class="tab active"><span>💬</span> Chat</div></div>
+        <div class="agent-header"><div class="agent-av">🌱</div><div><div class="agent-name">Flora Assistant</div><div class="agent-role">Plant Expert</div></div></div>
+        <div class="chat-area">
+          <div class="msg msg-user"><div class="bubble bubble-user">I want plants for my bedroom</div></div>
+          <div class="msg msg-bot">
+            <div class="bubble bubble-bot">Great! One thing that'll help me find the best match — do you have pets or young children?</div>
+            <div class="clarification-btns">
+              <button class="clarification-btn"><span>🐱</span> Yes, cats or dogs</button>
+              <button class="clarification-btn"><span>👶</span> Yes, young children</button>
+              <button class="clarification-btn"><span>🐱👶</span> Both pets and kids</button>
+              <button class="clarification-btn"><span>✓</span> No safety concerns</button>
+            </div>
+          </div>
+        </div>
+        <div class="chat-input"><div class="input-icon">⚙</div><div class="input-icon">📎</div><div class="input-field">Or just type your answer...</div><div class="send-btn-chat"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div></div>
+      </div>
+      <div class="annotation"><strong>Quick replies are shortcuts.</strong> User can always free-text instead. Distinct from zone cards (which are mandatory selections).</div>
+    </div>
+
+    <div class="phone-col">
+      <div class="phone-col-label">Follow-up suggestion pills</div>
+      <div class="phone">
+        <div class="nav"><div class="logo"><div class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 22c-4-4-8-7.5-8-12a8 8 0 0 1 16 0c0 4.5-4 8-8 12z"/><path d="M12 10a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg></div><span class="logo-name">FloraMind</span></div><button class="nav-btn">Sign In</button></div>
+        <div class="tab-bar"><div class="tab"><span>🌿</span> My Space</div><div class="tab active"><span>💬</span> Chat</div></div>
+        <div class="agent-header"><div class="agent-av">🌱</div><div><div class="agent-name">Flora Assistant</div><div class="agent-role">Plant Expert</div></div></div>
+        <div class="chat-area">
+          <div class="msg msg-bot">
+            <div class="bubble bubble-bot">Here are your matches! The Monstera goes near the window, the Spider Plant works great on that shelf.</div>
+            <div class="reco-card">
+              <div class="reco-title"><span>🌱</span> Your Plant Matches</div>
+              <div class="reco-list">
+                <div class="reco-item"><div class="reco-dot med"></div><span class="reco-item-name">Monstera</span><span class="reco-item-info"> · Bright · Medium</span> <span class="reco-item-safety">⚠ Pets</span></div>
+                <div class="reco-item"><div class="reco-dot easy"></div><span class="reco-item-name">Spider Plant</span><span class="reco-item-info"> · Any · Easy</span> <span class="reco-item-safe">✓ Safe</span></div>
+              </div>
+              <div class="reco-link">View all in My Space →</div>
+            </div>
+            <div class="followup-pills">
+              <button class="followup-pill">Only pet-safe options</button>
+              <button class="followup-pill">Something more colourful?</button>
+              <button class="followup-pill">Replace Monstera with trailing plant</button>
+              <button class="followup-pill">Show placement preview</button>
+            </div>
+          </div>
+        </div>
+        <div class="chat-input"><div class="input-icon">⚙</div><div class="input-icon">📎</div><div class="input-field">Or ask anything about these plants...</div><div class="send-btn-chat"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div></div>
+      </div>
+      <div class="annotation"><strong>Contextual suggestions</strong> generated by supervisor after recommendation. Tap or ignore and type something else.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- SECTION 4: DETAIL VIEW + VERIFICATION -->
+<!-- ===================================================================== -->
+<div class="screen-section">
+  <div class="section-label">Detail View + Data Verification</div>
+  <div class="section-title">Full plant profile with source indicators</div>
+  <div class="section-desc">Every field shows <span class="verify-badge verified"><span class="vb-dot"></span>Verified</span> (ASPCA, Trefle, POWO) or <span class="verify-badge estimated"><span class="vb-dot"></span>Estimated</span> (Claude qualitative). Safety is always ASPCA-verified.</div>
+
+  <div class="phones-row">
+    <div class="phone-col">
+      <div class="phone-col-label">Plant Detail Panel</div>
+      <div class="detail-panel">
+        <div class="detail-hero">🌿<div class="detail-back">← Back</div><div class="care-chip care-med">Moderate Care</div></div>
+        <div class="detail-content">
+          <div class="detail-name">Monstera Deliciosa</div>
+          <div class="detail-sci">Monstera deliciosa · Tropical Aroid</div>
+          <div class="detail-tags">
+            <span class="detail-tag">Tropical</span>
+            <span class="detail-tag">Statement plant</span>
+            <span class="detail-tag">Air purifying</span>
+            <span class="detail-tag">Fast grower</span>
+          </div>
+
+          <div class="detail-legend">
+            <div class="detail-legend-item"><span class="verify-badge verified" style="margin:0"><span class="vb-dot"></span>Verified</span> = authoritative source</div>
+            <div class="detail-legend-item"><span class="verify-badge estimated" style="margin:0"><span class="vb-dot"></span>Estimated</span> = AI-generated</div>
+          </div>
+
+          <div class="detail-section-title">Care Requirements</div>
+          <div class="detail-grid">
+            <div class="detail-field"><div class="detail-field-label">Light <span class="verify-badge verified"><span class="vb-dot"></span>Verified</span></div><div class="detail-field-value">Bright Indirect</div></div>
+            <div class="detail-field"><div class="detail-field-label">Water <span class="verify-badge verified"><span class="vb-dot"></span>Verified</span></div><div class="detail-field-value">Medium</div></div>
+            <div class="detail-field"><div class="detail-field-label">Humidity <span class="verify-badge estimated"><span class="vb-dot"></span>Est.</span></div><div class="detail-field-value green">High</div></div>
+            <div class="detail-field"><div class="detail-field-label">Drought <span class="verify-badge estimated"><span class="vb-dot"></span>Est.</span></div><div class="detail-field-value gold">Medium</div></div>
+            <div class="detail-field"><div class="detail-field-label">Temp <span class="verify-badge verified"><span class="vb-dot"></span>Verified</span></div><div class="detail-field-value">18–30°C</div></div>
+            <div class="detail-field"><div class="detail-field-label">Fertilize <span class="verify-badge estimated"><span class="vb-dot"></span>Est.</span></div><div class="detail-field-value">Monthly</div></div>
+            <div class="detail-field"><div class="detail-field-label">Growth <span class="verify-badge estimated"><span class="vb-dot"></span>Est.</span></div><div class="detail-field-value green">High</div></div>
+            <div class="detail-field"><div class="detail-field-label">Beginner <span class="verify-badge estimated"><span class="vb-dot"></span>Est.</span></div><div class="detail-field-value">Yes</div></div>
+          </div>
+
+          <div class="detail-section-title">Safety <span class="verify-badge verified"><span class="vb-dot"></span>ASPCA</span></div>
+          <div class="safety-tags">
+            <span class="safety-tag danger">⚠ Toxic to cats</span>
+            <span class="safety-tag danger">⚠ Toxic to dogs</span>
+            <span class="safety-tag safe">✓ Safe for kids</span>
+            <span class="safety-tag warn">Irritant sap</span>
+          </div>
+
+          <div class="detail-section-title">Placement</div>
+          <div class="detail-grid">
+            <div class="detail-field"><div class="detail-field-label">Best spots</div><div class="detail-field-value">Floor, shelf</div></div>
+            <div class="detail-field"><div class="detail-field-label">Clearance</div><div class="detail-field-value">60cm</div></div>
+            <div class="detail-field"><div class="detail-field-label">Mess <span class="verify-badge estimated"><span class="vb-dot"></span>Est.</span></div><div class="detail-field-value gold">Medium</div></div>
+            <div class="detail-field"><div class="detail-field-label">Pests <span class="verify-badge estimated"><span class="vb-dot"></span>Est.</span></div><div class="detail-field-value gold">Medium</div></div>
+          </div>
+
+          <div class="detail-section-title">Appearance</div>
+          <div class="detail-grid">
+            <div class="detail-field"><div class="detail-field-label">Leaf size</div><div class="detail-field-value">Giant (&gt;15in)</div></div>
+            <div class="detail-field"><div class="detail-field-label">Colors</div><div class="detail-field-value">Deep green</div></div>
+            <div class="detail-field"><div class="detail-field-label">Flowering <span class="verify-badge verified"><span class="vb-dot"></span>Verified</span></div><div class="detail-field-value">Rare indoors</div></div>
+            <div class="detail-field"><div class="detail-field-label">Fragrance</div><div class="detail-field-value">None</div></div>
+          </div>
+
+          <div style="padding: 14px 0 6px; display: flex; gap: 10px;">
+            <button class="save-btn" style="flex:1; padding: 10px; font-size: 12px;">Save Plant</button>
+            <span style="display: flex; align-items: center; font-size: 13px; color: var(--text-dim);">$35–$65</span>
+          </div>
+        </div>
+      </div>
+      <div class="annotation">
+        <strong>Verification rules:</strong> Toxicity = always ASPCA (non-negotiable). Light/water/temp = Trefle API. Claude fills qualitative enums only (humidity, drought, growth, etc). Numerical precision fields (pH, exact temp) blocked from Claude entirely.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- SECTION 5: DESIGN RULES -->
+<!-- ===================================================================== -->
+<div class="screen-section">
+  <div class="section-label">Design Rules — Locked</div>
+  <div class="section-title">What stays, what changed, what's never shown</div>
+
+  <div class="rules-grid">
+    <div class="rule-card">
+      <div class="rule-card-title" style="color: var(--green-light);">✓ Kept as-is</div>
+      <div class="rule-card-body">Green color palette<br>FloraMind logo + branding<br>Card layout structure<br>Care level badges (Easy/Moderate/Hard)<br>Sun + water icons<br>Two-tab layout<br>"Flora Assistant" identity</div>
+    </div>
+    <div class="rule-card">
+      <div class="rule-card-title" style="color: var(--gold);">✕ Changed</div>
+      <div class="rule-card-body">"Room View" → <strong>My Space</strong><br>"Design Space" → <strong>Green Space</strong><br>Dots → <strong>light condition badges</strong><br>"for this View" → <strong>for This Space</strong><br>"Add to Design" → <strong>Save Plant</strong><br>"AI Design Expert" → <strong>Plant Expert</strong><br>"Recommendation Summary" → <strong>Your Plant Matches</strong><br>"4 Matches" → <strong>4 Plants Found</strong></div>
+    </div>
+    <div class="rule-card">
+      <div class="rule-card-title" style="color: var(--blue-soft);">⚡ Interactions</div>
+      <div class="rule-card-body">Zone selection → <strong>clickable cards</strong><br>Pending zones → <strong>chips at completion</strong><br>Clarifications → <strong>quick-reply buttons</strong><br>Follow-ups → <strong>suggestion pills</strong><br>Context reset → <strong>no button, LLM detects</strong><br>Image upload → <strong>one per conversation</strong><br>Safety info → <strong>visible on every card</strong></div>
+    </div>
+    <div class="rule-card">
+      <div class="rule-card-title" style="color: var(--red-soft);">🔒 Data verification</div>
+      <div class="rule-card-body">Toxicity → <strong>ASPCA only (non-negotiable)</strong><br>Light/water/temp → <strong>Trefle API (verified)</strong><br>Qualitative enums → <strong>Claude (estimated)</strong><br>pH, exact temp → <strong>NEVER from Claude</strong><br>FloraMind fields → <strong>no badge (we define)</strong><br>Detail view → <strong>shows verified vs estimated</strong><br>Card → <strong>safety tags always visible</strong></div>
+    </div>
+  </div>
+
+  <div class="annotation design-note" style="margin-top: 24px; max-width: 700px;">
+    <strong>Theme system:</strong> Light is default — calm, clean, botanical. Dark for night/OLED preference. Warm for an earthy, organic feel. All three maintain the same green-primary accent. Switch between them in the bar at the top of this page.
+  </div>
+</div>
+
+<script>
+function setTheme(theme) {
+  document.documentElement.setAttribute('data-theme', theme);
+  document.querySelectorAll('.theme-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('btn-' + theme).classList.add('active');
+}
+</script>
+
+</body>
+</html>

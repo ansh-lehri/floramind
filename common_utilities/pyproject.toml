@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "common-utilities"
+version = "0.1.1"
+description = "Common utilities (config_loader, logger, etc.)"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{ name = "Ansh Lehri" }]
+
+[tool.setuptools.packages.find]
+where = ["."]
